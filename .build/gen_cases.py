@@ -9,6 +9,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import i18n  # noqa: E402
 import l10n  # noqa: E402
+import price_data  # noqa: E402
 import shell  # noqa: E402
 from gen_pages import aiq_block, out, write  # noqa: E402
 
@@ -51,6 +52,11 @@ SIZES_CHART = "(min-width: 1280px) 1152px, 90vw"
 # /work/'s composed grid (2026-12-03): the feature and the wide tiles take 7 of 12
 # columns (about 670px of 1152), the narrow ones 5 (about 480px); one column below 1000px.
 SIZES_WORK_WIDE = "(min-width: 1000px) 670px, 90vw"
+# Which of the three website steps a site like each case starts at (2026-12-04): the step whose
+# features it has. Toni's is pages and languages with no custom feature; the others carry a
+# phone panel, stock, bookings, search or lead handling. Today's price, never what anyone paid.
+CASE_TIER = {"toni-konstruksion": 1}
+CASE_TIER_DEFAULT = 2
 SIZES_WORK_NARROW = "(min-width: 1000px) 480px, 90vw"
 
 
@@ -167,6 +173,9 @@ def client_page(c, nxt, posts, band, lang):
                       for p in c["started"])
     built = NL.join(f'            <li>{shell.localise_html(b, lang)}</li>'
                     for b in c["built"])
+    price = price_data.money(price_data.PRICES["site"][CASE_TIER.get(c["slug"], CASE_TIER_DEFAULT)], lang)
+    case_price = (ch.CASE_PRICE.replace("{site}", c["site"]).replace("{price}", "<b>" + price + "</b>") +
+                  f' <a href="{shell.localise("/prices/", lang)}#build">{ch.CASE_PRICE_LINK} {shell.ARROW}</a>')
     changed = NL.join(f'          <p>{shell.localise_html(p, lang)}</p>'
                       for p in c["changed_blocks"])
     svc = NL.join(f'              <li><a href="{shell.localise(h, lang)}">{t}</a></li>'
@@ -242,6 +251,7 @@ def client_page(c, nxt, posts, band, lang):
           <ul>
 {built}
           </ul>
+          <p class="case-price">{case_price}</p>
 {shell.updated("clients", lang)}
         </div>
 

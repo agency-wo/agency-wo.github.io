@@ -462,10 +462,28 @@ SEO and local search
 ## Custom software, Durres and Tirana
 https://minarankstudio.com/systems/
 
-Right now the system is a notebook.
-We build the software a business actually runs on. Stock,
-jobs, who owes you what, and the month's numbers, in one place you can open
-at the counter or on your phone.
+We build software for your stock, jobs, customers and money.
+One place you can open at the counter or on your phone, where the month's numbers are already added up.
+Tick what applies; the WhatsApp message below lists it.
+What gets in the way
+Stock I have to count
+Who owes me, and how much
+Jobs in a notebook
+Payroll by hand
+A website that is out of step
+Your trade
+A shop
+A workshop or repairs
+An office or services
+Something else
+Who would use it
+Just me
+2 to 5 people
+More than 5
+Your message
+We reply with what it would take, and the price comes after we look.
+Send it on WhatsApp
+or by email
 Every business already has a system. It holds together until
 the day you need a number quickly and the only way to get it is to stop and
 count. Right now that system is a notebook by the till, a spreadsheet
@@ -495,26 +513,6 @@ already keep.
 "The website says we have it. We sold it 3 weeks ago."
 Somebody spends an evening making 2 lists agree, or the customer
 finds out first.
-Tick what applies; the WhatsApp message below lists it.
-What gets in the way
-Stock I have to count
-Who owes me, and how much
-Jobs in a notebook
-Payroll by hand
-A website that is out of step
-Your trade
-A shop
-A workshop or repairs
-An office or services
-Something else
-Who would use it
-Just me
-2 to 5 people
-More than 5
-Your message
-We reply with what it would take, and the price comes after we look.
-Send it on WhatsApp
-or by email
 What we build
 Start from that list and the software stops being mysterious. People call
 it a CRM, which just means one place that holds everything the business
@@ -572,7 +570,7 @@ know.
 Do I own it?
 Yes. The code is yours, it runs on your accounts, and it is documented
 so somebody else could take it over.
-Updated 3 December 2026
+Updated 4 December 2026
 Running today
 One full operations system in a Durres watch shop. Two shops publishing
 their own websites from a phone. One till wired to a website. All of it
@@ -651,6 +649,7 @@ The site looks after itself. Add a watch and the product pages, the shop list, t
 A system for the workbench and the counter: repair jobs, stock, the money kept in 5 separate lines, and a reference library that works with no signal in a back room.
 A link between the two, so a watch sold over the counter stops being offered on the website about a minute later, without anyone touching a computer.
 The logo: IGLISI and WATCH in serif capitals with a small gold diamond between them, drawn to read in white on the shop's dark header.
+A site like watch.al starts at €1,600 today. How the price is made
 Updated 3 December 2026
 Iglisi Watch, watch.al
 What we did
@@ -720,6 +719,7 @@ What we built
 A site built around the clothes and the shop itself, photographed, rather than around stock imagery.
 Albanian, English and Italian, with a language switch that works even with JavaScript turned off.
 A panel where she adds, edits and removes pieces from her phone. No content system to license, no monthly fee, nobody to call.
+A site like victoriaboutique.org starts at €1,600 today. How the price is made
 Updated 3 December 2026
 Victoria Boutique, victoriaboutique.org
 What we did
@@ -751,6 +751,7 @@ What we built
 A hand-built site in Albanian, Italian and English, with the fonts served from its own domain so nothing waits on anybody else.
 Product pages that hand off to WhatsApp with the item already named in the message, so the owner isn't asking which one you mean.
 The same phone panel, so stock and prices stay current.
+A site like intimobruna.com starts at €1,600 today. How the price is made
 Updated 3 December 2026
 Intimo Bruna, intimobruna.com
 What we did
@@ -781,6 +782,7 @@ What we built
 A site that sells a system rather than a service, so the firm is not competing on hourly rate.
 A guarantee stated plainly on the page instead of buried in terms.
 A path from enquiry to booked visit that is short enough to survive a customer who is cold and annoyed.
+A site like proaffy.com starts at €1,600 today. How the price is made
 Updated 3 December 2026
 ProAffy, proaffy.com
 What we did
@@ -813,6 +815,7 @@ Search that keeps its state in the address bar, a shortlist that leaves as a Wha
 4 calculators and 5 buyer guides per language, where every figure either carries a dated source or is shown as unconfirmed and kept out of the total.
 An office system where saving a listing writes a commit, so the record of who changed which price, and when, is the repository itself.
 The logo: CENSUS in spaced capitals over a thin rule, with PROPERTIES and DURRËS set small at either end of it, kept as vector files so it prints as sharply as it shows on a screen.
+A site like censusproperties.com starts at €1,600 today. How the price is made
 Updated 3 December 2026
 Census Properties, censusproperties.com
 What we did
@@ -847,6 +850,7 @@ A request that gathers the dates, the guests and the age of each child, then ope
 A walking route to the beach drawn from map data when the site is built, and a street map that loads nothing at all until somebody asks for it.
 A weight budget the build refuses to go over, and not one request to anybody else on any page.
 The logo: a roof over the V, the F's stem rising into a flagpole, and two waves under the name. A smaller version without the roof and the waves stays legible as a 16 px browser icon.
+A site like vilaflamuri.com starts at €1,600 today. How the price is made
 Updated 3 December 2026
 Vila Flamuri, vilaflamuri.com
 What we did
@@ -880,6 +884,7 @@ A laser page made from the company's own footage, 4 clips and 5 photographs, wit
 A hero film from the owner's drone flight, cut and compressed for phones.
 A company profile PDF in each language.
 The old site's pages send their visitors to the matching page of the new one.
+A site like tonikonstruksion.al starts at €800 today. How the price is made
 Updated 3 December 2026
 Toni Konstruksion, tonikonstruksion.al
 What we did
@@ -5118,7 +5123,7 @@ What happens if we outgrow you?
 It happens, and it is the good kind of problem. When a business
 needs specialists we do not have, we say so rather
 than stretch and hope. Handing over cleanly is part of the job.
-Updated 3 December 2026
+Updated 4 December 2026
 
 ## Prices 2027: websites, SEO, logos, catalogues
 https://minarankstudio.com/prices/
@@ -5215,7 +5220,7 @@ Does another language add to the price?
 Yes. Each one is written rather than run through a translator, and each has its own pages for Google to find.
 Can I start small and add features later?
 Yes. A site of five pages can take a second language, a panel or a booking request later on, and then you pay for what is added.
-Updated 3 December 2026
+Updated 4 December 2026
 Also
 What moves a website's price
 The work behind these prices
@@ -5278,7 +5283,7 @@ The person who answers your first message is the person who writes the
 code. No account manager relaying it, and no junior practising on your site.
 What does it cost?
 A website starts at €400, and at €1,600 with custom features. SEO is €700, one time, a logo €120 and a catalogue €40 a page, and the prices page says what each buys. Four things decide where a website lands: how many pages, how many languages, whether it has to hold stock, bookings or payments, and whether the photographs and text already exist. The exact price comes with the plan, before any work starts. Meta ads start at €400 a month.
-Updated 3 December 2026
+Updated 4 December 2026
 Studio
 minarank studio, Durres, Albania
 info@minarankstudio.com
@@ -5384,7 +5389,7 @@ That's the whole form.
 Sent. That's all we needed.
 It goes to a person before it goes to you.
 Expect the PDF within 24 hours.
-Updated 3 December 2026
+Updated 4 December 2026
 What we don't need
 No password, no analytics access, and no call first.
 The address is the whole ask.
@@ -5661,7 +5666,7 @@ Which modules?
 SD, MM, PP and FI, with SD and FI the deepest.
 In which languages?
 English and Italian, in writing and on calls, and he has worked with Italian clients before.
-Updated 3 December 2026
+Updated 4 December 2026
 The rate
 €20 an hour, remote. An 8-hour day is €160.
 Also

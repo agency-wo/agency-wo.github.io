@@ -1096,3 +1096,38 @@ button.btn:disabled:hover { background: none; color: var(--ink); }
 .proof .stat-l { display: flex; align-items: center; gap: 10px; }
 .proof .stat-l::before { content: ""; flex: none; width: 22px; height: 4px; background: var(--red); }
 .proof .stat-strip li + li .stat-l::before { background: var(--slate); }
+
+.page-head.has-side { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: var(--s-6) var(--s-8); align-items: center; }
+.has-side .page-title { font-size: clamp(2rem, 3.3vw, 3rem); }
+.has-side .standfirst { max-width: 46ch; }
+.ph-side { min-width: 0; }
+.side-build { align-self: start; padding: var(--s-5); background: var(--paper); border: 1px solid var(--rule);
+  border-radius: 18px; }
+.side-build .side-h { margin: 0 0 var(--s-4); font-weight: 700; }
+.side-build .tb { margin: 0; }
+
+.page-head.has-side:has(.side-build) { align-items: start; }
+.has-side:has(.side-build) .ph-main { padding-top: var(--s-6); }
+@media (max-width: 999px) {
+  .page-head.has-side { grid-template-columns: 1fr; }
+}
+
+details.faq-item > summary { display: flex; justify-content: space-between; align-items: center;
+  gap: var(--s-4); min-height: 44px; list-style: none; cursor: pointer; }
+details.faq-item > summary::-webkit-details-marker { display: none; }
+details.faq-item > summary::after { content: ""; flex: none; width: 11px; height: 11px; margin-right: 6px;
+  border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg) translateY(-3px); }
+details.faq-item[open] > summary::after { transform: rotate(-135deg) translateY(-3px); }
+details.faq-item > summary .faq-q { margin: 0; }
+details.faq-item > summary:hover .faq-q { color: var(--red); }
+details.faq-item > summary:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+details.faq-item > p { margin-top: var(--s-3); }
+@media (prefers-reduced-motion: no-preference) {
+  details.faq-item > summary::after { transition: transform 200ms var(--ease-rise); }
+}
+
+.case-price { margin: var(--s-5) 0; padding: var(--s-3) var(--s-4); border-left: 3px solid var(--red);
+  background: var(--surface); }
+.case-price b { font-family: var(--font-display); font-weight: 500; font-size: 1.25em; }
+.case-price a { margin-left: 6px; font-weight: 600; white-space: nowrap; }

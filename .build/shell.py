@@ -846,6 +846,15 @@ def head(page, lang):
             f'{NL}  <link rel="alternate" type="application/rss+xml" '
             f'href="{SITE}/feed.xml">')
     og_w, og_h = OG_SIZE[lang]
+    og_src, og_alt = og_image(lang), ch(lang).OG_ALT
+    # A main page with its own card (2026-12-04): its top, photographed at 1200x630 in its
+    # language, so a link shared on WhatsApp shows that page and not the site's one card.
+    # Taken by hand from the local build with the WhatsApp button hidden (the recipe is in
+    # assets/og/page/README.txt); JPEG, so check 49 trusts the stated size.
+    _slug = page["url"].strip("/").replace("/", "-")
+    _card = f"/assets/og/page/{_slug}-{lang}.jpg"
+    if _slug and os.path.exists(os.path.join(ROOT, _card.lstrip("/"))):
+        og_src, og_alt, og_w, og_h = _card, page["title"], 1200, 630
     # A sheet of the page's own, after the shared three. /prices/ is the one page
     # that has one, so the homepage's 200 KB does not carry the board.
     own_css = (f'{NL}  <link rel="stylesheet" href="{stamped(page["css"])}">'
@@ -866,10 +875,10 @@ def head(page, lang):
   <meta property="og:title" content="{page["title"]}">
   <meta property="og:description" content="{page.get("og_desc", page["description"])}">
   <meta property="og:url" content="{url}">
-  <meta property="og:image" content="{asset(og_image(lang))}">
+  <meta property="og:image" content="{asset(og_src)}">
   <meta property="og:image:width" content="{og_w}">
   <meta property="og:image:height" content="{og_h}">
-  <meta property="og:image:alt" content="{ch(lang).OG_ALT}">
+  <meta property="og:image:alt" content="{og_alt}">
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">

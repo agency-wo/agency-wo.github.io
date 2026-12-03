@@ -123,11 +123,11 @@ def render(rec, en_rec, hub_title, lang):
     items = []
     for q, en_q in zip(rec["faq"], en_rec["faq"]):
         items.append(
-            f'            <div class="faq-item">\n'
-            f'              <h3 class="faq-q" id="{slugify(en_q["q"], "q-")}">'
-            f'{html.escape(q["q"])}</h3>\n'
+            f'            <details class="faq-item">\n'
+            f'              <summary><h3 class="faq-q" id="{slugify(en_q["q"], "q-")}">'
+            f'{html.escape(q["q"])}</h3></summary>\n'
             f'              <p>{shell.localise_html(q["a"], lang)}</p>\n'
-            f'            </div>')
+            f'            </details>')
 
     body = f'''
       <header class="page-head">

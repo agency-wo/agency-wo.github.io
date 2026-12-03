@@ -71,7 +71,7 @@ PAGES = [
     # -------------------------------------------------------------- SYSTEMS --
     {
         "url": "/systems/",
-     "src": "ea48338b",
+     "src": "ae5b7678",
         "nav": "Software me porosi",
         # 38 characters against the 52 the title budget leaves once shell.head
         # appends " · minarank studio".
@@ -91,11 +91,8 @@ PAGES = [
                            "dhe faqes, dhe sisteme të plota pune për biznese të "
                            "vogla.",
         },
-        "h1": "Tani për tani sistemi është një fletore.",
-        "standfirst": "Ndërtojmë software-in mbi të cilin funksionon vërtet" + NL +
-                      "një biznes. Stoku, punët, kush të ka borxh dhe sa, dhe numrat e "
-                      "muajit, në një" + NL +
-                      "vend të vetëm që e hap te banaku ose në telefon.",
+        "h1": "Ndërtojmë programe për gjendjen, punët, klientët dhe paratë.",
+        "standfirst": "Një vend i vetëm që e hap te banaku ose në telefon, ku shifrat e muajit janë tashmë të mbledhura.",
         "blocks": [
             ("lead", "Çdo biznes ka tashmë një sistem. Mban derisa vjen dita kur të "
                      "duhet" + NL +

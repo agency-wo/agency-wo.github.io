@@ -118,7 +118,8 @@ everything checkable is checked by `verify.py`, which fails the build.
     `/prices/`, not on the board).
     Also 2026-12-03: the Google Business Profile on its own from 80, one time (a board extra;
     SEO at 700 already includes it); a deposit set per project, written beside the price (no
-    figure). Changes after delivery 25 an hour, only when the client asks, never a
+    figure). Each /work/ case says what a site like it starts at today (gen_cases.CASE_TIER), never what
+    the client paid. Changes after delivery 25 an hour, only when the client asks, never a
     subscription (the owner: "25 per hour whenever requested ... not constant like a subscripiton");
     SAP ABAP development 20 an hour, 160 for an 8-hour day (/sap/, under custom software, not a
     sixth service in rule 28; the developer is never named, his Italian clients may be mentioned, the owner later that day).

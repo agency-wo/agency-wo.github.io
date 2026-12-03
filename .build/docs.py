@@ -83,11 +83,8 @@ PAGES = [
                            "panels, till and website links, and full operations "
                            "systems for small businesses.",
         },
-        "h1": "Right now the system is a notebook.",
-        "standfirst": "We build the software a business actually runs on. Stock," + NL +
-                      "jobs, who owes you what, and the month's numbers, in one place "
-                      "you can open" + NL +
-                      "at the counter or on your phone.",
+        "h1": "We build software for your stock, jobs, customers and money.",
+        "standfirst": "One place you can open at the counter or on your phone, where the month's numbers are already added up.",
         "blocks": [
             ("lead", "Every business already has a system. It holds together until" + NL +
                      "the day you need a number quickly and the only way to get it is "

@@ -33,6 +33,9 @@ from gen_pages import (FIGS, CONTACT_PATTERN, Contents, aiq_block, form_source, 
 FIG_FOR = {"/systems/": "ledger", "/audit/": "scorecard"}
 # A page with parts no other page has gets its own stylesheet, so the rest do not carry it.
 CSS_FOR = {"/sap/": "/css/tools.css", "/systems/": "/css/tools.css"}
+# Pages whose task builder (and the line introducing it) sits in the hero's right half, beside
+# the headline, the way /prices/ opens on its board (2026-12-04, the owner picked it).
+BUILDER_IN_HEAD = ("/systems/",)
 
 # The section photograph, keyed by URL for the same reason FIG_FOR is. Only
 # /systems/ takes one: it is the fifth service, and the other four live in
@@ -468,11 +471,11 @@ def faq_section(indent, rec, en_rec, lang, toc, heading=None,
         rows.append(f'{ipad}  <p class="eyebrow">{fill(eyebrow, lang)}</p>')
     rows.append(f'{ipad}  <h2{hid}>{h}</h2>')
     for (q, a), (en_q, _en_a) in zip(rec["faq"], en_rec["faq"]):
-        rows.append(ipad + '  <div class="faq-item">')
-        rows.append(f'{ipad}    <h3 class="faq-q" id="{slugify(en_q, "q-")}">'
-                    f'{txt(inner + 6, q, lang)}</h3>')
+        rows.append(ipad + '  <details class="faq-item">')
+        rows.append(f'{ipad}    <summary><h3 class="faq-q" id="{slugify(en_q, "q-")}">'
+                    f'{txt(inner + 6, q, lang)}</h3></summary>')
         rows.append(f'{ipad}    <p>{txt(inner + 6, a, lang)}</p>')
-        rows.append(ipad + "  </div>")
+        rows.append(ipad + "  </details>")
     # Optional, like wrap and eyebrow above and for the third time for the same
     # reason: one caller needs something the others do not. The homepage's FAQ
     # is the last thing in its <main> and heads itself "Before you send
@@ -796,11 +799,26 @@ def render(rec, en_rec, lang):
     # keeps every class name out of docs.py, which is the point of the split.
     prose_class = "prose" if rec.get("aside") else "studio-prose"
 
+    side = None
+    body_blocks, en_body_blocks = rec["blocks"], en_rec["blocks"]
+    if rec["url"] in BUILDER_IN_HEAD:
+        k = next(i for i, b in enumerate(rec["blocks"]) if b[0] == "builder")
+        intro = rec["blocks"][k - 1][1]
+        side = NL.join(['        <div class="ph-side side-build">',
+                        f'          <p class="side-h">{fill(intro, lang)}</p>',
+                        block(10, rec["blocks"][k], lang),
+                        '        </div>'])
+        body_blocks = rec["blocks"][:k - 1] + rec["blocks"][k + 1:]
+        en_body_blocks = en_rec["blocks"][:k - 1] + en_rec["blocks"][k + 1:]
     parts = ["",
-             '      <header class="page-head">',
-             shell.crumbs(lang, rec["nav"]),
+             '      <header class="page-head%s">' % (" has-side" if side else "")]
+    if side:
+        parts.append('        <div class="ph-main">')
+    parts += [shell.crumbs(lang, rec["nav"]),
              f'        <h1 class="page-title">{fill(rec["h1"], lang)}</h1>',
              f'        <p class="standfirst">{txt(10, rec["standfirst"], lang)}</p>']
+    if side:
+        parts += ['        </div>', side]
     # /sap/ (2026-12-03): the one action in the head panel, then the words an SAP
     # manager scans for. The button opens WhatsApp with the meeting request written.
     if rec.get("hero_cta"):
@@ -822,7 +840,7 @@ def render(rec, en_rec, lang):
     form_last = rec["url"] in FORM_LAST
     if rec.get("form") and not form_last:
         chunks.append(audit_section(rec, lang))
-    chunks += blocks(10, rec["blocks"], en_rec["blocks"], lang, toc)
+    chunks += blocks(10, body_blocks, en_body_blocks, lang, toc)
     if rec.get("faq"):
         chunks += ["", faq_section(10, rec, en_rec, lang, toc)]
     # After the questions, which on /audit/ are headed "Before you send it" and

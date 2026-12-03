@@ -414,12 +414,13 @@ def signature_side(svc, lang):
         clients = {c["slug"]: c for c in i18n.load("clients", "CLIENTS", lang)}
         phones = (("vila-flamuri", "vila-flamuri"), ("iglisi", "iglisi-watch"), ("victoria", "victoria-boutique"))
         tiles = []
-        for img, slug in phones:
+        for n, (img, slug) in enumerate(phones):
             c = clients[slug]
+            fp = ' fetchpriority="high"' if n == 1 else ""      # the middle one is the largest
             tiles.append(
                 f'            <li><a href="{shell.localise("/work/" + slug + "/", lang)}">'
                 f'<img src="{shell.stamped("/assets/phones/" + img + "-phone.webp")}" width="480" height="1039" '
-                f'alt="{attr(c["name"])}, {c["site"]}" loading="lazy" decoding="async">'
+                f'alt="{attr(c["name"])}, {c["site"]}" decoding="async"{fp}>'
                 f'<span>{c["name"]}</span></a></li>')
         prices = next(r for r in i18n.load("docs", "PAGES", lang) if r["url"] == "/prices/")
         board = prices["board"]
@@ -553,10 +554,10 @@ def render(svc, en_svc, posts, lang):
     a('          <section class="faq" data-reveal-group>\n')
     a(f'            <h2 id="{q_id}">{c.QUESTIONS}</h2>\n')
     for (q, ans), (en_q, _en_ans) in zip(svc["faq"], en_svc["faq"]):
-        a('            <div class="faq-item">\n')
-        a(f'              <h3 class="faq-q" id="{slugify(en_q, "q-")}">{q}</h3>\n')
+        a('            <details class="faq-item">\n')
+        a(f'              <summary><h3 class="faq-q" id="{slugify(en_q, "q-")}">{q}</h3></summary>\n')
         a(f'              <p>{shell.localise_html(ans, lang)}</p>\n')
-        a('            </div>\n')
+        a('            </details>\n')
     a('          </section>\n')
     # Last thing in the prose column, under the questions and above nothing.
     # The copy on this page is content.py's, so that is the file whose commit

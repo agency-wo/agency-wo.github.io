@@ -71,7 +71,7 @@ PAGES = [
     # -------------------------------------------------------------- SYSTEMS --
     {
         "url": "/systems/",
-     "src": "ea48338b",
+     "src": "ae5b7678",
         "nav": "Software su misura",
         # 37 characters against the 52 the title budget leaves once shell.head
         # appends " · minarank studio".
@@ -90,11 +90,8 @@ PAGES = [
                            "tra cassa e sito, e sistemi gestionali completi per "
                            "piccole attività.",
         },
-        "h1": "In questo momento il sistema è un quaderno.",
-        "standfirst": "Costruiamo il software su cui un'attività lavora" + NL +
-                      "davvero. Magazzino, lavori, chi ti deve cosa, e i numeri del "
-                      "mese, in un posto solo" + NL +
-                      "che apri al bancone o dal telefono.",
+        "h1": "Costruiamo software per magazzino, lavori, clienti e soldi.",
+        "standfirst": "Un posto solo che apri al bancone o dal telefono, dove i numeri del mese sono già sommati.",
         "blocks": [
             ("lead", "Ogni attività ha già un sistema. Regge fino al giorno in cui ti "
                      "serve" + NL +

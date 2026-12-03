@@ -259,6 +259,10 @@ WA_PAGE = "Hello {brand}, I'm writing from the {page} page."
 # /sap/'s button and task builder (2026-12-03): a meeting with the SAP consultant.
 WA_MEETING = "Hello {brand}, I would like to book a meeting with the SAP consultant."
 # /systems/'s task builder and /meta-ads/'s budget band (2026-12-03).
+# Each case's price line (2026-12-04): today's starting price for a site with those features,
+# never what the client paid (rule 25).
+CASE_PRICE = "A site like {site} starts at {price} today."
+CASE_PRICE_LINK = "How the price is made"
 WA_SYSTEMS = "Hello {brand}, I would like to talk about software for my business."
 WA_ADS = "Hello {brand}, I would like to run Meta ads for my business."
 MAIL_SUBJECT = "Enquiry from the {page} page"

@@ -55,6 +55,8 @@ SRC = {
     "REPLY_NOTE": "a2ac906b",
     "WA_PAGE": "620088c8",
     "WA_MEETING": "2c347d7f",
+    "CASE_PRICE_LINK": "db34cfa5",
+    "CASE_PRICE": "472d0b9f",
     "WA_ADS": "07dd9f8d",
     "WA_SYSTEMS": "a886152a",
     "MAIL_SUBJECT": "ab915a6b",
@@ -379,6 +381,10 @@ WA_PAGE = "Ciao {brand}, ti scrivo dalla pagina: {page}."
 # /sap/'s button and task builder (2026-12-03): a meeting with the SAP consultant.
 WA_MEETING = "Ciao {brand}, vorrei prenotare un incontro con il consulente SAP."
 # /systems/'s task builder and /meta-ads/'s budget band (2026-12-03).
+# Each case's price line (2026-12-04): today's starting price for a site with those features,
+# never what the client paid (rule 25).
+CASE_PRICE = "Un sito come {site} oggi parte da {price}."
+CASE_PRICE_LINK = "Come si forma il prezzo"
 WA_SYSTEMS = "Ciao {brand}, vorrei parlare di un software per la mia attività."
 WA_ADS = "Ciao {brand}, vorrei fare campagne Meta per la mia attività."
 MAIL_SUBJECT = "Richiesta dalla pagina: {page}"
