@@ -617,7 +617,7 @@ PAGES = [
     # --------------------------------------------------------------- PRICES --
     {
         "url": "/prices/",
-     "src": "3e25dd58",
+     "src": "b6ba7af6",
         "nav": "Prezzi",
         "title": "Prezzi 2027: siti web, SEO, loghi, cataloghi",
         "description": "I prezzi del 2027, in euro: siti web da 400 €, con funzioni su "
@@ -641,13 +641,14 @@ PAGES = [
                          "in quella lingua.",
                          []),
                         ("Fatto per il tuo mestiere",
-                         "Fino a tre lingue, con funzioni costruite su come "
-                         "lavori:",
-                         ["un pannello sul telefono",
-                          "richieste di prenotazione",
-                          "una ricerca con filtri",
-                          "una mappa o un calcolatore",
-                          "un magazzino che segue il bancone"])],
+                         "Fino a tre lingue, con funzioni che abbiamo già "
+                         "costruito per altri mestieri:",
+                         ["un negozio con un pannello sul telefono",
+                          "un sito immobiliare con ricerca e mappa",
+                          "richieste di prenotazione per appartamenti",
+                          "un sistema per riparazioni e magazzino",
+                          "un profilo aziendale con un PDF",
+                          "un'app per corsi con lezioni e test"])],
               "none": "Nessun sito",
               "add_h": "Da aggiungere",
               "adds": [("SEO",
@@ -770,6 +771,23 @@ PAGES = [
                "href=\"/blog/a-product-catalogue-before-print/\">Cosa deve "
                "contenere l'elenco prodotti</a> prima di iniziare è la parte "
                "da leggere per prima."),
+              ("h2",
+               "Cos'altro costruiamo, e a quale prezzo?"),
+              ("ul",
+               ["<strong>Automazioni, da 400 € l'una.</strong> Una richiesta "
+                "dal tuo sito arriva nella tua email, in un foglio o in un "
+                "promemoria, e offerte, report o aggiornamenti del magazzino "
+                "non si copiano più a mano.",
+                "<strong>Un assistente AI, da 900 €.</strong> Risponde ai "
+                "visitatori con i tuoi prezzi, orari e servizi, dice quando non "
+                "lo sa, e passa la chat al tuo WhatsApp.",
+                "<strong>Un CRM semplice, da 1.200 €.</strong> Ogni richiesta "
+                "in un solo elenco sul telefono, ognuna con il suo stato e un "
+                "promemoria per il passo successivo. Nessun canone mensile.",
+                "<strong>Traduzioni che mantengono l'impaginazione, 8 € a "
+                "pagina.</strong> Manuali, cataloghi, menu e listini in "
+                "albanese, italiano o inglese, con l'aspetto di prima. Così "
+                "abbiamo portato in albanese più di 100 manuali tecnici."]),
               ("h2",
                "Cosa ha un prezzo solo dopo aver guardato?"),
               ("p",

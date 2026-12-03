@@ -112,7 +112,10 @@ everything checkable is checked by `verify.py`, which fails the build.
     400 a month, a logo 120, a catalogue 40 a page. Always "from", highest first,
     never an upper limit, the same in every language. The home FAQ, the service
     pages, `/start/` and the cost posts may repeat them and must agree with it. No
-    figure for AI search or software, and never what a named client paid.
+    figure for AI search or custom software (`/systems/`), and never what a named client paid.
+    Added the same day, the owner approving the plan: automations from 400 each, an AI assistant
+    from 900, a simple CRM from 1,200, translation with the layout kept 8 a page (prose on
+    `/prices/`, not on the board).
 26. **Say what we do:** on-page and off-page SEO, and Google Business
     Profile. All three are gated as present on `/seo/`.
 

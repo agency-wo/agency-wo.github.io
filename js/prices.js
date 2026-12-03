@@ -27,6 +27,28 @@
   var barM = $(".pb-bar span");
   var shown = 0, raf = 0;
 
+  /* On a phone the steps stand side by side with only their price and name, and the
+     picked one's words open here, under them. A copy, so it is hidden from screen
+     readers: they already hear the words through each step's own label. */
+  var stairs = $(".pb-stairs");
+  var detail = document.createElement("div");
+  detail.className = "pb-detail";
+  detail.setAttribute("aria-hidden", "true");
+  stairs.parentNode.insertBefore(detail, stairs.nextSibling);
+  function unfold() {
+    var steps = $$(".pb-step");
+    var on = steps.filter(function (el) { return $("input", el).checked; })[0];
+    detail.textContent = "";
+    detail.hidden = !on;
+    if (!on) return;
+    detail.style.setProperty("--at", steps.indexOf(on));
+    Array.prototype.forEach.call(on.querySelectorAll(".pb-text, .pb-li"), function (el) {
+      var c = el.cloneNode(true);
+      c.removeAttribute("id");
+      detail.appendChild(c);
+    });
+  }
+
   function set(text) { totalN.textContent = text; if (bar) bar.textContent = text; }
 
   /* the total counts from the figure on screen to the new one */
@@ -78,6 +100,7 @@
       rows.push(row(name, shownCost));
       text.push("- " + name + ": " + shownCost);
     });
+    unfold();
 
     lines.textContent = "";
     if (!rows.length) rows.push(row(d.empty, ""));

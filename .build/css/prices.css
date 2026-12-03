@@ -139,16 +139,50 @@
   .pb-live .pb-grid { grid-template-columns: 1fr; }
   .pb-live .pb-sum { position: static; }
 }
+/* the picked step's words, opened under the steps on a phone (js/prices.js fills it) */
+.pb-detail { display: none; }
+
 @media (max-width: 720px) {
   .pb { padding-bottom: var(--s-8); }
-  /* largest first on a phone, where the steps cannot climb sideways */
+  /* without the script: a priced list, largest first */
   .pb-stairs { grid-template-columns: 1fr; padding-top: var(--s-5); background: none; }
   .pb-step:nth-child(n) { min-height: 0; margin-left: 0; border: 1px solid var(--edge); }
   .pb-step:nth-child(1) { order: 3; } .pb-step:nth-child(2) { order: 2; } .pb-step:nth-child(3) { order: 1; }
   .pb-step:nth-child(n + 1):not(:nth-child(3)) { border-top: 0; }
   .pb-price { font-size: 2.75rem; margin-bottom: var(--s-3); }
   .pb-step::after { right: 24px; bottom: auto; top: 24px; }
-  .pb-add { padding: var(--s-4); gap: 0 var(--s-3); }
+
+  /* awake: the steps climb again, as on a desktop. Three short columns hold the price
+     and the name, smallest on the left; the picked one's words open in .pb-detail
+     under them, in the same ink, so step and words read as one shape. (2026-12-03:
+     stacked, the three took 911 px and the choice sat under a long list.) */
+  .pb-live .pb-stairs { grid-template-columns: 1fr 1.06fr 1.14fr; padding-top: var(--s-6);
+    background: repeating-linear-gradient(to top, var(--rule) 0 1px, transparent 1px 32px); }
+  .pb-live .pb-step:nth-child(n) { order: 0; border: 1px solid var(--edge); padding: 12px 10px 14px; }
+  .pb-live .pb-step + .pb-step { margin-left: -1px; }
+  .pb-live .pb-step:nth-child(1) { min-height: 124px; }
+  .pb-live .pb-step:nth-child(2) { min-height: 154px; }
+  .pb-live .pb-step:nth-child(3) { min-height: 184px; }
+  .pb-live .pb-step.is-on { border-color: var(--ink); }
+  .pb-live .pb-step .pb-price { font-size: min(5.8vw, 1.8rem); margin: 4px 0 var(--s-2); }
+  .pb-live .pb-step.is-on .pb-price { transform: none; }
+  .pb-live .pb-step .pb-name { font-size: var(--fs-small); line-height: 1.3; margin: 0; }
+  .pb-live .pb-step :is(.pb-text, .pb-li) { position: absolute; width: 1px; height: 1px; margin: 0;
+    padding: 0; border: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .pb-live .pb-step::after { right: 10px; top: auto; bottom: calc(100% + 4px); width: 7px; height: 19px; }
+  .pb-live .pb-detail { display: block; padding: var(--s-4) var(--s-4) var(--s-2);
+    background: var(--ink); color: var(--paper); }
+  .pb-live .pb-detail[hidden] { display: none; }
+  .pb-detail .pb-text { display: block; margin-bottom: var(--s-2); }
+  .pb-detail .pb-li { border-color: #39404D; }
+
+  /* the extras: name and price on one line, the words under both */
+  .pb-add { padding: var(--s-4); gap: 4px var(--s-3); }
+  .pb-add > span:not(.pb-cost) { display: contents; }
+  .pb-add .pb-name { grid-column: 1; grid-row: 1; margin: 0; }
+  .pb-add .pb-cost { grid-column: 2; grid-row: 1; display: flex; align-items: baseline; gap: 5px; }
+  .pb-add .pb-cost .pb-price { display: inline; font-size: 1.5rem; }
+  .pb-add .pb-text { grid-column: 1 / -1; grid-row: 2; max-width: none; }
   .pb-live .pb-add { padding-left: 60px; }
   .pb-live .pb-add::before { left: var(--s-4); }
   .pb-live .pb-add::after { left: 25px; }

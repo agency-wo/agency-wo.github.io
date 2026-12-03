@@ -670,13 +670,14 @@ PAGES = [
                          "the people who search in them.",
                          []),
                         ("Made for your trade",
-                         "Up to three languages, with features built for how "
-                         "you work:",
-                         ["a panel on your phone",
-                          "booking requests",
-                          "search with filters",
-                          "a map or a calculator",
-                          "stock that follows the counter"])],
+                         "Up to three languages, with features we have already "
+                         "built for other trades:",
+                         ["a shop with a panel on your phone",
+                          "a property site with search and a map",
+                          "booking requests for apartments",
+                          "a repair and stock system",
+                          "a company profile with a PDF",
+                          "a course app with lessons and tests"])],
               "none": "No website",
               "add_h": "Add to it",
               "adds": [("SEO",
@@ -795,6 +796,22 @@ PAGES = [
                "href=\"/blog/a-product-catalogue-before-print/\">What the "
                "product list has to hold</a> before we start is the part worth "
                "reading first."),
+              ("h2",
+               "What else do we build, and for how much?"),
+              ("ul",
+               ["<strong>Automations, from €400 each.</strong> A request from "
+                "your site lands in your email, a sheet or a reminder, and "
+                "offers, reports or stock updates stop being copied by hand.",
+                "<strong>An AI assistant, from €900.</strong> It answers "
+                "visitors from your own prices, hours and services, says so "
+                "when it does not know, and hands the chat to your WhatsApp.",
+                "<strong>A simple CRM, from €1,200.</strong> Every enquiry in "
+                "one list on your phone, each with its status and a reminder "
+                "for the next step. No monthly fee.",
+                "<strong>Translation with the layout kept, €8 a page.</strong> "
+                "Manuals, catalogues, menus and price lists in Albanian, "
+                "Italian or English, looking as they did. We have put more than 100 "
+                "technical manuals into Albanian this way."]),
               ("h2",
                "What do we price after looking?"),
               ("p",

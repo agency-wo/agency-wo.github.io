@@ -604,7 +604,7 @@ PAGES = [
     # --------------------------------------------------------------- PRICES --
     {
         "url": "/prices/",
-     "src": "3e25dd58",
+     "src": "b6ba7af6",
         "nav": "Çmimet",
         "title": "Çmimet 2027: faqe interneti, SEO, logo, katalogë",
         "description": "Çmimet e vitit 2027, në euro: faqe interneti nga 400 €, me "
@@ -628,13 +628,14 @@ PAGES = [
                          "kërkojnë në atë gjuhë.",
                          []),
                         ("E bërë për zanatin tënd",
-                         "Deri në tri gjuhë, me funksione të ndërtuara sipas "
-                         "punës sate:",
-                         ["një panel në telefon",
-                          "kërkesa rezervimi",
-                          "kërkim me filtra",
-                          "një hartë ose një llogaritës",
-                          "gjendje që ndjek banakun"])],
+                         "Deri në tri gjuhë, me funksione që i kemi ndërtuar "
+                         "tashmë për zanate të tjera:",
+                         ["një dyqan me panel në telefon",
+                          "një faqe për prona, me kërkim dhe hartë",
+                          "kërkesa rezervimi për apartamente",
+                          "një sistem për riparime dhe gjendje",
+                          "një profil kompanie me PDF",
+                          "një aplikacion për kurse, me mësime dhe teste"])],
               "none": "Pa faqe interneti",
               "add_h": "Shto",
               "adds": [("SEO",
@@ -755,6 +756,23 @@ PAGES = [
                "href=\"/blog/a-product-catalogue-before-print/\">Çfarë duhet të "
                "ketë lista e produkteve</a> para se të nisim është pjesa që ia "
                "vlen të lexohet e para."),
+              ("h2",
+               "Çfarë tjetër ndërtojmë, dhe me çfarë çmimi?"),
+              ("ul",
+               ["<strong>Automatizime, nga 400 € secili.</strong> Një kërkesë "
+                "nga faqja jote vjen në email, në një tabelë ose në një "
+                "kujtesë, dhe ofertat, raportet ose ndryshimet e gjendjes nuk "
+                "kopjohen më me dorë.",
+                "<strong>Një asistent AI, nga 900 €.</strong> U përgjigjet "
+                "vizitorëve me çmimet, oraret dhe shërbimet e tua, e thotë kur "
+                "nuk e di, dhe ia kalon bisedën WhatsApp-it tënd.",
+                "<strong>Një CRM i thjeshtë, nga 1.200 €.</strong> Çdo kërkesë "
+                "në një listë të vetme në telefon, secila me statusin e saj dhe "
+                "një kujtesë për hapin tjetër. Asnjë tarifë mujore.",
+                "<strong>Përkthime që e ruajnë faqosjen, 8 € për faqe.</strong> "
+                "Manuale, katalogë, menu dhe lista çmimesh në shqip, italisht "
+                "ose anglisht, siç ishin. Kështu kemi sjellë në shqip më shumë "
+                "se 100 manuale teknike."]),
               ("h2",
                "Çfarë e çmojmë pasi të kemi parë?"),
               ("p",
