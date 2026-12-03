@@ -34,7 +34,7 @@ SERVICES = [
     # ------------------------------------------------------------------ SEO --
     {
         "slug": "seo",
-        "src": "4d1d9b57",
+        "src": "473b85c5",
         "nav": "SEO",
         "schema_name": "Ottimizzazione per i motori di ricerca e ricerca locale",
         # 23 characters, the same as the English, and 41 with the suffix
@@ -171,11 +171,11 @@ SERVICES = [
              "impossibili le correzioni necessarie lo diciamo subito, invece "
              "di farti pagare ogni mese un lavoro che non ci lascia fare."),
             ("Quanto costa?",
-             "Dipende da in quanti posti devi essere trovato, da quanti "
-             "servizi vogliono una pagina propria, e da quante lingue. Un "
-             "negozio, una città, una lingua è l'estremo piccolo. Più "
-             "filiali in tre lingue no. Il numero lo hai dopo che abbiamo "
-             "guardato, non prima."),
+             "700 €, una volta sola. Comprende i difetti del sito, quello che "
+             "dice ogni pagina, e la scheda Google. Più filiali in tre lingue "
+             "sono un lavoro più grande, e quel numero lo hai dopo che abbiamo "
+             "guardato. <a href=\"/prices/\">Tutti i prezzi</a> stanno su una "
+             "pagina."),
             ("Lavorate solo a Durazzo?",
              "Durazzo è dove siamo e dove sono i nostri clienti, per questo "
              "le prove su questo sito vengono da qui. Il lavoro però si fa "
@@ -360,7 +360,7 @@ SERVICES = [
     # ---------------------------------------------------------- WEB DESIGN --
     {
         "slug": "web-design",
-        "src": "6581f8e0",
+        "src": "0bbe5b47",
         "nav": "Siti web",
         "schema_name": "Progettazione e sviluppo di siti web",
         # 28 characters. National, for the reason the English gives: Durazzo,
@@ -385,12 +385,11 @@ SERVICES = [
                 "decorazione, e il modo in cui è costruito fissa il tetto di "
                 "tutto quello che vorrai fare dopo.",
         "sections": [
-            # No figure here either: rule 25 publishes no minimum budget in any
-            # language, and the answer names what moves the price instead.
+            # The figures are /prices/'s, the same in every language (rule 25).
             ("Quanto costa un sito?", [
-                "<p>Un sito nostro costa da 300 a 1.200 €, secondo pagine, lingue e "
-                "funzioni su misura. <a href=\"/prices/\">I prezzi 2027</a> dicono cosa "
-                "compri a ogni estremo, e <a href=\"/start/\">dirci cosa deve fare il "
+                "<p>Un sito nostro parte da 400 €, e da 1.600 € con funzioni "
+                "fatte per il tuo mestiere. <a href=\"/prices/\">I prezzi "
+                "2027</a> dicono cosa compri con ognuno, e <a href=\"/start/\">dirci cosa deve fare il "
                 "sito</a> ti dà quello esatto. I nostri non hanno licenze del tema né "
                 "canoni mensili, quindi non si rinnova niente nell'anno 2.</p>",
             ]),
@@ -471,8 +470,9 @@ SERVICES = [
              "account, pagamenti o magazzino in tempo reale, costruiamo anche "
              "quello."),
             ("Quanto costa?",
-             "Da 300 € per circa cinque pagine in una lingua, fino a 1.200 € per tre "
-             "lingue con funzioni fatte per il tuo mestiere. Lo spostano il numero "
+             "Da 1.600 € con funzioni fatte per il tuo mestiere, da 800 € con "
+             "più pagine o lingue, e da 400 € per circa cinque pagine in una "
+             "lingua. Lo spostano il numero "
              "di pagine, il numero di lingue, e se il sito deve reggere magazzino, "
              "prenotazioni o pagamenti. Non si comincia finché il numero non è per "
              "iscritto."),
@@ -496,7 +496,7 @@ SERVICES = [
     # ------------------------------------------------------------ META ADS --
     {
         "slug": "meta-ads",
-        "src": "a322b4e3",
+        "src": "5055967c",
         # In glossary.KEEP_ENGLISH, and identical in all 3 languages.
         "nav": "Meta ads",
         "schema_name": "Pubblicità su Meta",
@@ -602,8 +602,8 @@ SERVICES = [
              "ogni mese."),
             ("Quanto costa?",
              "Due numeri, tenuti separati apposta. Quello che paghi a noi "
-             "per gestirle è una quota fissa, decisa da quante campagne e "
-             "quante lingue. Quello che paghi a Meta è il tuo budget, non "
+             "per gestirle è una quota fissa, da 400 € al mese, decisa da "
+             "quante campagne e quante lingue. Quello che paghi a Meta è il tuo budget, non "
              "passa mai da noi, e non ne prendiamo mai una percentuale."),
             ("Potete fare annunci in italiano?",
              "Sì. L'annuncio, la pagina su cui atterra e la risposta devono "

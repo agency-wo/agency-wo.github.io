@@ -105,11 +105,13 @@ everything checkable is checked by `verify.py`, which fails the build.
     2026. Rankings move, so it will look different when you check."
 24. **The stated page weight must be the measured page weight.** The gate
     compares any "under N KB" claim against the real total.
-25. **Published prices are the owner's, in euros, and live on `/prices/`** (owner,
-    2026-12-03; until then no figure was published). Websites 300 to 1,200, a logo
-    40, a catalogue 40 a page, for 2027. The home FAQ, `/web-design/`, `/start/` and
-    the website-cost post may repeat them and must agree with it. No figure for SEO,
-    AI search, Meta ads or software, and never what a named client paid.
+25. **Published prices are the owner's, in euros without VAT, and live on
+    `/prices/`** (owner, 2026-12-03). For 2027: websites from 400 (basic), 800 (more
+    pages or languages) and 1,600 (custom features), SEO 700 one time, Meta ads from
+    400 a month, a logo 120, a catalogue 40 a page. Always "from", highest first,
+    never an upper limit, the same in every language. The home FAQ, the service
+    pages, `/start/` and the cost posts may repeat them and must agree with it. No
+    figure for AI search or software, and never what a named client paid.
 26. **Say what we do:** on-page and off-page SEO, and Google Business
     Profile. All three are gated as present on `/seo/`.
 

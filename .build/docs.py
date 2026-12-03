@@ -640,146 +640,180 @@ PAGES = [
     },
 
     # --------------------------------------------------------------- PRICES --
-    # The owner's figures for 2027, all in euros (2026-12-03): websites 300 to 1,200 by custom
-    # features, a logo 40, a catalogue 40 a page. The three bands inside the website range and
-    # what each holds are ours. Rule 25 says where else a figure may appear. No Offer and no
-    # FAQPage node: neither is in Google's Search Gallery for a service.
+    # The owner's figures for 2027, all in euros and without VAT (2026-12-03): websites from 400
+    # (basic) to from 1,600 (custom features), SEO 700 one time, Meta ads from 400 a month, a
+    # catalogue 40 a page. Ours: the middle step of 800 and the logo at 120. Highest first and no
+    # upper limit, so nothing says what the largest job was. Rule 25 says where else a figure may
+    # appear. No Offer and no FAQPage node: neither is in Google's Search Gallery for a service.
     {
         "url": "/prices/",
         "nav": "Prices",
-        "title": "Prices 2027: websites, logos, catalogues",
-        "description": "Prices for 2027, in euros: websites from €300 to €1,200, a logo €40, a "
-        "catalogue €40 a page. What each price buys, and which custom features "
-        "move it.",
-        "og_desc": "Websites €300 to €1,200, a logo €40, a catalogue €40 a page.",
-        "h1": "What websites, logos and catalogues cost in 2027.",
-        "standfirst": "Everything here is in euros. The range for a website is wide because "
-        "the work is, so this page says what each end buys.",
-        "blocks": [
-            ("lead",
-             "A website from us costs €300 to €1,200. A logo is €40. A catalogue is "
-             "€40 a page."),
-            ("h2",
-             "What does a website cost?"),
-            ("p",
-             "It depends on pages, languages and, most of all, custom features. A "
-             "site that shows what you sell sits near the bottom. One that takes "
-             "booking requests, searches listings or is updated from your phone sits "
-             "near the top. The exact figure is in writing before any work starts."),
-            ("ledger",
-             [
-                 ("€300 to €500",
-                  "A small site in one language, about five pages: what you sell, where "
-                  "you are, when you are open, and a button that opens WhatsApp."),
-                 ("€500 to €800",
-                  "More pages or more languages. Each service or product gets a page of "
-                  "its own, and Albanian, Italian and English are each written for the "
-                  "people who search in them."),
-                 ("€800 to €1,200",
-                  "Features made for your trade: a panel on your phone, a booking "
-                  "request, search with filters, a map, a calculator."),
-             ]),
-            ("p",
-             "A site that needs several of those features at once gets its own "
-             "quote. So does a program that runs the counter behind it, which is <a "
-             "href=\"/systems/\">custom software</a>."),
-            ("h2",
-             "Which custom features have we already built?"),
-            ("p",
-             "These are all live on clients' sites, so you can try one before you "
-             "ask for something like it."),
-            ("ul",
-             [
-                 "<strong>A panel on the owner's phone.</strong> <a "
-                 "href=\"/work/victoria-boutique/\">Victoria Boutique</a> and <a "
-                 "href=\"/work/intimo-bruna/\">Intimo Bruna</a> add, change and remove "
-                 "pieces themselves.",
-                 "<strong>Orders by WhatsApp.</strong> On Intimo Bruna's product pages "
-                 "the chat opens with the item already named.",
-                 "<strong>Booking requests.</strong> <a href=\"/work/vila-flamuri/\">Vila "
-                 "Flamuri</a> asks for the dates, the guests and the children's ages, "
-                 "then writes the message for them.",
-                 "<strong>Search, a map and a shortlist.</strong> <a "
-                 "href=\"/work/census-properties/\">Census Properties</a> has all three, "
-                 "with prices in euro, lek or dollars.",
-                 "<strong>Calculators.</strong> Census Properties carries 4 in each "
-                 "language, and every figure in them is either dated or marked "
-                 "unconfirmed.",
-                 "<strong>Stock that matches the counter.</strong> A watch sold in the "
-                 "shop leaves <a href=\"/work/iglisi-watch/\">Iglisi Watch</a>'s site "
-                 "about a minute later.",
-                 "<strong>Project pages, film and a company profile.</strong> <a "
-                 "href=\"/work/toni-konstruksion/\">Toni Konstruksion</a> shows its "
-                 "buildings with their areas, opens on its own drone film and has a PDF "
-                 "in each language.",
-             ]),
-            ("h2",
-             "What does a logo cost?"),
-            ("p",
-             "A logo costs €40. You get vector files that print sharply at any size, "
-             "and a smaller version that stays readable in a browser tab. <a "
-             "href=\"/blog/what-a-small-business-logo-has-to-do/\">The tests a logo "
-             "has to pass</a> are written out, with three we drew."),
-            ("h2",
-             "What does a catalogue cost?"),
-            ("p",
-             "A catalogue costs €40 a page, laid out from your product list and your "
-             "photographs. You get a file for the printer and a lighter PDF for "
-             "phones."),
-            ("ul",
-             [
-                 "<strong>8 pages:</strong> €320",
-                 "<strong>12 pages:</strong> €480",
-                 "<strong>20 pages:</strong> €800",
-             ]),
-            ("p",
-             "Printing is paid to your printer. <a "
-             "href=\"/blog/a-product-catalogue-before-print/\">What the product list "
-             "has to hold</a> before we start is the part worth reading first."),
-            ("h2",
-             "What do we price after looking?"),
-            ("p",
-             "<a href=\"/seo/\">SEO</a>, <a href=\"/geo/\">AI search</a> and <a "
-             "href=\"/meta-ads/\">Meta ads</a> move with your competitors, your towns "
-             "and your languages, so one figure for everybody would be wrong for "
-             "most. <a href=\"/audit/\">The free audit</a> comes first and the price "
-             "comes with it."),
-        ],
+        "title": "Prices 2027: websites, SEO, logos, catalogues",
+        "description": "Prices for 2027, in euros: websites from €400, with custom "
+             "features from €1,600, SEO €700 one time, Meta ads from €400 a "
+             "month, a logo €120.",
+        "og_desc": "Websites from €400, SEO €700 one time, Meta ads from €400 a "
+             "month, a logo €120.",
+        "h1": "What websites, SEO, logos and catalogues cost in 2027.",
+        "standfirst": "Everything here is in euros and without VAT. Next to each price "
+             "is what it buys.",
+        "blocks": [("lead",
+               "A website with features made for your trade starts at €1,600, "
+               "and a simple one at €400. SEO is €700, one time. Meta ads "
+               "start at €400 a month, a logo is €120 and a catalogue is €40 a "
+               "page."),
+              ("h2",
+               "What does a website cost?"),
+              ("p",
+               "There are three kinds of site, and the largest comes first. "
+               "What moves a site from one to the next is custom features, "
+               "then languages, then pages. The exact figure is in writing "
+               "before any work starts."),
+              ("ledger",
+               [("From €1,600",
+                 "Features made for your trade, in up to three languages: a "
+                 "panel on your phone, booking requests, search with filters, "
+                 "a map, a calculator, stock that follows the counter."),
+                ("From €800",
+                 "A page of its own for each service or product, and more than "
+                 "one language. Albanian, Italian and English are each written "
+                 "for the people who search in them."),
+                ("From €400",
+                 "About five pages in one language: what you sell, where you "
+                 "are, when you are open, and a button that opens WhatsApp.")]),
+              ("p",
+               "A program that runs the counter behind the site is <a "
+               "href=\"/systems/\">custom software</a>, and it has a quote of "
+               "its own."),
+              ("h2",
+               "What is in every price?"),
+              ("ul",
+               ["<strong>The figure in writing</strong> before any work starts.",
+                "<strong>Three rounds of changes.</strong> Send everything you "
+                "want changed in one message, three times. A fourth round gets "
+                "a price before we start it.",
+                "<strong>No monthly fee</strong> for the site. The domain "
+                "renews once a year.",
+                "<strong>It is your property.</strong> The domain, the code and the content are yours."]),
+              ("h2",
+               "What do you send us?"),
+              ("p",
+               "The delivery date counts from the day all of these have "
+               "arrived."),
+              ("ul",
+               ["<strong>The text,</strong> or the facts we write it from: "
+                "services, prices, hours, contacts.",
+                "<strong>Photographs</strong> of your place, your work and "
+                "your products.",
+                "<strong>Your logo file,</strong> if you have one.",
+                "<strong>Access to the domain,</strong> if you already own it.",
+                "<strong>One person who decides,</strong> so every change "
+                "comes from one place."]),
+              ("h2",
+               "Which custom features have we already built?"),
+              ("p",
+               "These are all live on clients' sites, so you can try one "
+               "before you ask for something like it."),
+              ("ul",
+               ["<strong>A panel on the owner's phone.</strong> <a "
+                "href=\"/work/victoria-boutique/\">Victoria Boutique</a> and <a "
+                "href=\"/work/intimo-bruna/\">Intimo Bruna</a> add, change and "
+                "remove pieces themselves.",
+                "<strong>Orders by WhatsApp.</strong> On Intimo Bruna's "
+                "product pages the chat opens with the item already named.",
+                "<strong>Booking requests.</strong> <a "
+                "href=\"/work/vila-flamuri/\">Vila Flamuri</a> asks for the "
+                "dates, the guests and the children's ages, then writes the "
+                "message for them.",
+                "<strong>Search, a map and a shortlist.</strong> <a "
+                "href=\"/work/census-properties/\">Census Properties</a> has all "
+                "three, with prices in euro, lek or dollars.",
+                "<strong>Calculators.</strong> Census Properties carries 4 in "
+                "each language, and every figure in them is either dated or "
+                "marked unconfirmed.",
+                "<strong>Stock that matches the counter.</strong> A watch sold "
+                "in the shop leaves <a href=\"/work/iglisi-watch/\">Iglisi "
+                "Watch</a>'s site about a minute later.",
+                "<strong>Project pages, film and a company profile.</strong> "
+                "<a href=\"/work/toni-konstruksion/\">Toni Konstruksion</a> "
+                "shows its buildings with their areas, opens on its own drone "
+                "film and has a PDF in each language."]),
+              ("h2",
+               "What does SEO cost from us?"),
+              ("p",
+               "SEO is €700, one time. It covers the faults on the site, what "
+               "each page says, and your Google Business Profile with its "
+               "categories, services, hours and photographs. <a "
+               "href=\"/seo/\">How that work is done</a> has its own page."),
+              ("p",
+               "It does not repeat by the month. New pages and more writing "
+               "get a quote when you want them."),
+              ("h2",
+               "What do Meta ads cost?"),
+              ("p",
+               "Running them starts at €400 a month. What you pay Meta is your "
+               "own budget: it goes from you to Meta and never passes through "
+               "us."),
+              ("h2",
+               "What does a logo cost?"),
+              ("p",
+               "A logo costs €120. You get vector files that print sharply at "
+               "any size, and a smaller version that stays readable in a "
+               "browser tab. <a "
+               "href=\"/blog/what-a-small-business-logo-has-to-do/\">The tests a "
+               "logo has to pass</a> are written out, with three we drew."),
+              ("h2",
+               "What does a catalogue cost?"),
+              ("p",
+               "A catalogue costs €40 a page, laid out from your product list "
+               "and your photographs. You get a file for the printer and a "
+               "lighter PDF for phones."),
+              ("ul",
+               ["<strong>8 pages:</strong> €320",
+                "<strong>12 pages:</strong> €480",
+                "<strong>20 pages:</strong> €800"]),
+              ("p",
+               "Printing is paid to your printer. <a "
+               "href=\"/blog/a-product-catalogue-before-print/\">What the "
+               "product list has to hold</a> before we start is the part worth "
+               "reading first."),
+              ("h2",
+               "What do we price after looking?"),
+              ("p",
+               "<a href=\"/geo/\">AI search</a> and <a href=\"/systems/\">custom "
+               "software</a> depend on what already exists, so one figure for "
+               "everybody would be wrong for most. <a href=\"/audit/\">The free "
+               "audit</a> comes first and the price comes with it.")],
         "faq_h": "Questions about the prices",
-        "faq": [
-            ("Is there a monthly fee?",
-             "No, not for the site. The domain renews once a year, in your name, and "
-             "that is usually the only bill that comes back."),
-            ("When do I know the exact price?",
-             "Before we begin. The plan and the figure arrive together on one page, "
-             "and we start when you have said yes to both."),
-            ("Does another language add to the price?",
-             "Yes. Each one is written rather than run through a translator, and "
-             "each has its own pages for Google to find."),
-            ("Can I start small and add features later?",
-             "Yes. A site of five pages can take a second language, a panel or a "
-             "booking request later on, and then you pay for what is added."),
-        ],
+        "faq": [("Is there a monthly fee?",
+               "No, not for the site. The domain renews once a year, in your "
+               "name, and that is usually the only bill that comes back."),
+              ("When do I know the exact price?",
+               "Before we begin. The plan and the figure arrive together on "
+               "one page, and we start when you have said yes to both."),
+              ("Is VAT included?",
+               "No. The prices are without VAT."),
+              ("Does another language add to the price?",
+               "Yes. Each one is written rather than run through a translator, "
+               "and each has its own pages for Google to find."),
+              ("Can I start small and add features later?",
+               "Yes. A site of five pages can take a second language, a panel "
+               "or a booking request later on, and then you pay for what is "
+               "added.")],
         "aside": ("At a glance",
-         [
-             ("Prices in euros",
-              [
-                  ("p",
-                   "Website: €300 to €1,200<br>Logo: €40<br>Catalogue: €40 a page"),
-              ]),
-             ("Also",
-              [
-                  ("links",
-                   [
-                       ("/blog/what-a-website-costs-in-albania/",
-                        "What moves a website's price"),
-                       ("/work/",
-                        "The work behind these prices"),
-                       ("/start/",
-                        "Start a project"),
-                   ]),
-              ]),
-         ]),
+              [("Prices in euros, without VAT",
+                [("p",
+                  "Website with custom features: from €1,600<br>Website: from "
+                  "€400<br>SEO: €700, one time<br>Meta ads: from €400 a "
+                  "month<br>Logo: €120<br>Catalogue: €40 a page")]),
+               ("Also",
+                [("links",
+                  [("/blog/what-a-website-costs-in-albania/",
+                    "What moves a website's price"),
+                   ("/work/",
+                    "The work behind these prices"),
+                   ("/start/",
+                    "Start a project")])])]),
         "cta": "Which of these do you need?",
         "cta_note": "Tell us what it has to do, and the exact price comes back with the "
         "plan.",
@@ -932,13 +966,13 @@ PAGES = [
              "code. No account manager relaying it, and no junior practising on "
              "your site."),
             ("What does it cost?",
-             "A website runs from €300 to €1,200, a logo is €40 and a catalogue €40 "
-             "a page, and <a href=\"/prices/\">the prices page</a> says what each "
-             "buys. Four things place a website inside that range: how many pages, "
+             "A website starts at €400, and at €1,600 with custom features. "
+             "SEO is €700, one time, a logo €120 and a catalogue €40 a page, "
+             "and <a href=\"/prices/\">the prices page</a> says what each buys. "
+             "Four things decide where a website lands: how many pages, "
              "how many languages, whether it has to hold stock, bookings or "
              "payments, and whether the photographs and text already exist. The "
-             "exact price comes with the plan, before any work starts. Meta ads are "
-             "a flat fee."),
+             "exact price comes with the plan, before any work starts. Meta ads start at €400 a month."),
         ],
         "aside": ("Details", [
             ("Studio", [

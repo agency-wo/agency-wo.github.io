@@ -1651,7 +1651,7 @@ POSTS = [
     },
     {
         "slug": "what-a-website-costs-in-albania",
-        "src": "68d981c2",
+        "src": "9b4a553c",
         "date": "2026-08-21",
         "updated": "2026-12-03",
         "topic": "Faqe interneti",
@@ -1660,21 +1660,23 @@ POSTS = [
 
         "title": "Sa kushton një faqe interneti në Shqipëri në 2027",
         "h1": "Sa kushton një faqe këtu, dhe çfarë e lëviz numrin.",
-        "summary": "Intervali ynë për 2027, dhe katër gjërat që vendosin ku bie një faqe "
-                   "brenda tij.",
-        "standfirst": "Tonat shkojnë nga 300 deri në 1.200 €. Këto janë katër gjërat që e "
+        "summary": "Çmimet tona për 2027, dhe katër gjërat që vendosin ku bie "
+                   "një faqe.",
+        "standfirst": "Tonat nisin nga 400 €, dhe nga 1.600 € me funksione me "
+                      "porosi. Këto janë katër gjërat që e "
                       "lëvizin vërtet shifrën, që ta dish afërsisht ku je para se t'i kërkosh "
                       "kujtdo.",
-        "description": "Sa kushton një faqe interneti në Shqipëri në 2027: tonat shkojnë nga "
-                       "300 deri në 1.200 €, dhe e vendosin faqet, gjuhët, rezervimet ose "
-                       "gjendja, dhe fotot.",
+        "description": "Sa kushton një faqe interneti në Shqipëri në 2027: nga "
+                       "400 €, me funksione me porosi nga 1.600 €. E vendosin "
+                       "faqet, gjuhët, gjendja dhe fotot.",
         "og_desc": "Katër gjëra vendosin sa kushton një faqe. Sa i bukur "
                    "është dizajni nuk është një prej tyre.",
 
         "body": [
-            ("Pse përgjigjja është një interval", [
-                "<p>Mes 300 dhe 1.200 € ka dy punë të ndryshme. Poshtë janë disa faqe "
-                "që thonë kush je. Lart janë funksione të bëra për një zanat të vetëm, "
+            ("Pse çmimet janë tri", [
+                "<p>Nga 400, nga 800 dhe nga 1.600 € nisin tri punë të "
+                "ndryshme. E para janë disa faqe që thonë kush je. E fundit ka "
+                "funksione të bëra për një zanat të vetëm, "
                 "dhe <a href=\"/prices/\">lista e plotë për 2027</a> i emëron ato që i "
                 "kemi ndërtuar tashmë.</p>",
                 "<p>Për ta ditur ku bie jotja duhet parë çfarë shet dhe kë ke përballë. "
@@ -1708,14 +1710,14 @@ POSTS = [
                 "licencohet asgjë muaj për muaj, ndaj poshtë çmimit nuk "
                 "mbetet një tarifë përgjithmonë.</p>",
             ]),
-            ("Pyetja pas pyetjes", [
-                "<p>Ajo që zakonisht nënkuptohet është nëse ia del të "
-                "fillosh fare. Gati gjithmonë përgjigjja është po, sepse "
-                "gjëja e parë që ia vlen të bëhet nuk kushton asgjë.</p>",
-                "<p>Plotëso skedën e Google si duhet, në çdo gjuhë që "
-                "përdorin klientët e tu. Është një pasdite, dhe është ajo që "
-                "vendos nëse të merr në telefon dikush 400 metra larg apo "
-                "dyqani në fund të rrugës.</p>",
+            ("Çfarë blen çmimi", [
+                "<p>Dy oferta për të njëjtin numër faqesh mund të jenë shumë "
+                "larg, dhe arsyeja nuk janë faqet. Ndryshimi është nëse "
+                "tekstet i përgjigjen asaj që shkruan bota, nëse faqja hapet "
+                "shpejt në telefon, dhe nëse arrin ta gjejë gjë.</p>",
+                "<p>Prandaj krahaso punën para shifrave. Kërkoji secilit një "
+                "faqe që ka bërë, hape në telefonin tënd, dhe pyet me cilin "
+                "kërkim e gjejnë njerëzit.</p>",
             ]),
             ("Çfarë vjen para se të zotohesh", [
                 "<p>Një plan i shkruar: çfarë do të ndryshonim, në çfarë "
@@ -1729,16 +1731,15 @@ POSTS = [
                   "të themi cila nga të katërtat po ta ngre numrin.",
         "faq": [
             ("A më jep një interval afërsisht tani?",
-             "Po: nga 300 deri në 1.200 €, dhe katër gjërat më sipër thonë cili skaj "
-             "është i yti. Ajo që mund të bëjmë brenda 24 orëve është të shohim "
+             "Po: nga 400 €, nga 800 €, ose nga 1.600 € me funksione me "
+             "porosi, dhe katër gjërat më sipër thonë cili është i yti. Ajo që mund të bëjmë brenda 24 orëve është të shohim "
              "faqen tënde, konkurrentët dhe çfarë shkruan bota, dhe të kthehemi me "
              "numrin e saktë dhe arsyetimin pas tij."),
-            ("A është një faqe më e lirë një faqe më e keqe?",
-             "Jo domosdoshmërisht. Një e lirë që hapet shpejt, thotë çfarë "
-             "shet dhe përgjigjet në gjuhën e klientit ia kalon një të "
-             "shtrenjtë që nuk bën as njërën as tjetrën. Ajo që liria "
-             "zakonisht të kushton është pjesa që nuk e sheh: shpejtësia, "
-             "struktura, dhe nëse arrin ta gjejë gjë."),
+            ("Pse një faqe kushton katër herë sa një tjetër?",
+             "Sepse bën një punë tjetër. E vogla thotë kush je. E madhja merr "
+             "rezervime, mban gjendjen ose përgjigjet në tri gjuhë, dhe secila "
+             "nga këto duhet ndërtuar, provuar dhe shkruar. Shpejtësia dhe të "
+             "gjendurit janë në të dyja."),
             ("A paguaj çdo muaj?",
              "Jo neve, për vetë faqen. Nuk ka licencë dhe nuk ka tarifë "
              "platforme poshtë saj. Domeni kushton diçka një herë në vit dhe "
@@ -3414,35 +3415,37 @@ POSTS = [
 
     {
         "slug": "what-seo-costs-in-albania",
-        "src": "6ec85917",
+        "src": "ac8a560c",
         "date": "2026-08-22",
-        "updated": "2026-08-22",
+        "updated": "2026-12-03",
         "topic": "Kërkim lokal",
         "work": None,
         "service": ("/seo/", "SEO dhe kërkim lokal"),
 
         "title": "Sa kushton SEO në Shqipëri",
-        "h1": "Askush nuk publikon një shifër, ja si ndërtohet ajo.",
+        "h1": "E jona është 700 €, një herë. Ja si ndërtohet çdo çmim SEO.",
         "summary": "Çfarë blejnë vërtet ato para, pse e njëjta punë kuotohet "
                    "në tri mënyra, dhe pyetja që të tregon nëse një ofertë "
                    "është serioze.",
         "standfirst": "Shkruar për dikë që ka pyetur dy agjenci dhe ka marrë "
                       "dy shifra pa asgjë në mes për t'i krahasuar.",
-        "description": "Sa kushton SEO në Shqipëri: si ndërtohet një ofertë, "
-                       "çfarë paguan një tarifë mujore, dhe si dallohet një "
-                       "shifër serioze nga një e shpikur.",
+        "description": "Sa kushton SEO në Shqipëri: nga ne 700 €, një herë. Si "
+                       "ndërtohen ofertat e tjera, çfarë paguan një tarifë "
+                       "mujore, dhe si duket një shifër e shpikur.",
         "og_desc": "Dy oferta, asnjë mënyrë për t'i krahasuar. Ja çfarë "
                    "qëndron pas secilës shifër.",
 
         "body": [
-            ("Pse askush nuk publikon një çmim", [
+            ("Pse pak veta publikojnë një çmim", [
                 "<p>Sepse puna nuk është një gjë e vetme. Të rregullosh një "
                 "dyqan që pozicionohet tashmë dhe të nisësh një biznes që "
                 "nuk është indeksuar kurrë kanë të njëjtin emër dhe "
                 "pothuajse asgjë tjetër.</p>",
-                "<p>Një numër i publikuar do të ishte i gabuar për shumicën "
-                "e lexuesve në një drejtim ose në tjetrin, prandaj sektori "
-                "nuk publikon asgjë dhe të gjithë mendojnë më të keqen.</p>",
+                "<p>Pjesa e parë është gati e njëjta për të gjithë, ndaj ajo "
+                "mund të ketë një çmim. <a href=\"/prices/\">I yni është 700 €, "
+                "vetëm një herë</a>. Ajo që vjen më pas varet nga biznesi, "
+                "prandaj pjesa më e madhe e sektorit nuk publikon asgjë dhe të "
+                "gjithë mendojnë më të keqen.</p>",
             ]),
             ("Tri format e një oferte", [
                 "<p>Një projekt i vetëm, një tarifë mujore, ose një tarifë "
@@ -5297,24 +5300,25 @@ POSTS = [
     },
     {
         "slug": "what-seo-costs-in-italy",
-        "src": "55ba3d9d",
+        "src": "73e0a352",
         "date": "2026-08-30",
-        "updated": "2026-08-30",
+        "updated": "2026-12-03",
         "topic": "Kërkim lokal",
         "work": None,
         "service": ("/seo/", "SEO dhe kërkim lokal"),
 
         "title": "Sa kushton SEO në Itali",
-        "h1": "Askush nuk e jep dot një çmim të ndershëm pa parë më parë.",
+        "h1": "Puna e parë ka një çmim. Për të tjerat duhet parë më parë.",
         "summary": "Çfarë e lëviz vërtet çmimin e punës për kërkimin në Itali, dhe pyetjet që "
                    "tregojnë nëse një ofertë është menduar.",
-        "standfirst": "Katër gjëra e vendosin shifrën. Një studio që hedh një çmim pa njohur "
-                      "asnjërën prej tyre ka hamendësuar.",
-        "description": "Çfarë e përcakton koston e SEO për një biznes të vogël në Itali, si "
-                       "lexohet një ofertë, dhe çfarë duhet të të pyesë një studio para se të "
-                       "thotë ndonjë shifër.",
-        "og_desc": "Katër gjëra e vendosin shifrën, dhe një ofertë e dhënë para se t'i njohësh "
-                   "është hamendje.",
+        "standfirst": "Nga ne kushton 700 €, vetëm një herë. Katër gjëra e "
+                      "vendosin çdo shifër më të lartë, dhe një studio që e "
+                      "hedh pa i njohur ka hamendësuar.",
+        "description": "Sa kushton SEO në Itali: nga ne 700 €, një herë. Çfarë "
+                       "e rrit një ofertë, si lexohet ajo, dhe çfarë duhet të "
+                       "të pyesë më parë një studio.",
+        "og_desc": "SEO nga ne kushton 700 €, vetëm një herë. Katër gjëra "
+                   "vendosin çfarë vjen më pas.",
 
         "body": [
             ("Çfarë e lëviz vërtet shifrën", [
@@ -5322,17 +5326,17 @@ POSTS = [
                 "që do. Nëse faqja që ke riparohet apo duhet rindërtuar. Dhe sa gjuhë "
                 "boton, sepse secila është shkrim më vete dhe një gjë më shumë për t'u "
                 "mbajtur e përditësuar.</p>",
-                "<p>Ndrysho njërën nga ato të katra dhe shifra lëviz shumë. Prandaj <a "
-                "href=\"/prices/\">lista jonë e çmimeve</a> mbulon faqet, logot dhe "
-                "katalogët, dhe jo punën për kërkimin.</p>",
+                "<p>Ndrysho njërën nga ato të katra dhe shifra lëviz shumë. Prandaj <a href=\"/prices/\">lista jonë e çmimeve</a> ka një "
+                "çmim të vetëm për SEO, atë të punës së parë, dhe asnjë mujor.</p>",
             ]),
-            ("Pse nuk shkruajmë një çmim nisjeje", [
-                "<p>Një minimum i botuar për SEO bën një nga dy gjërat. Ose është aq i "
-                "ulët sa nuk do të thotë asgjë, dhe çdo ofertë e vërtetë del sipër, ose "
-                "është aq i lartë sa largon biznese që do t'i kishim ndihmuar me pak. "
-                "Në të dyja rastet shërben për t'i shmangur bisedën.</p>",
-                "<p>Ajo që themi është se puna e parë që këshillojmë shumë shpesh është "
-                "falas, dhe themi cilat pjesë janë të tilla para se të flitet për para.</p>",
+            ("Pse çmimi i shkruar vlen për një punë", [
+                "<p>Puna e parë është gati e njëjta për të gjithë: difektet e "
+                "faqes, çfarë thotë çdo nënfaqe, dhe profili i Google. Ajo "
+                "mund të ketë një çmim, dhe i yni është 700 €, vetëm një herë. "
+                "Të konkurrosh mbi fjalët muaj pas muaji jo, sepse varet nga "
+                "kush rri tashmë mbi ty.</p>",
+                "<p>Një pjesë e punës së parë nuk kushton asgjë, dhe themi "
+                "cila është para se të flitet për para.</p>",
             ]),
             ("Si lexohet një ofertë që e ke tashmë në dorë", [
                 "<p>Pyet çfarë ndodh muajin e parë dhe çfarë ndodh të gjashtin, dhe shih "
@@ -5361,9 +5365,10 @@ POSTS = [
              "krahasosh është puna dhe çfarë të mbetet në fund, jo kodi postar nga i "
              "cili u bë."),
             ("Punoni me tarifë mujore apo me projekt?",
-             "Ekzistojnë të dyja, dhe cila të leverdis varet nëse puna ka një fund. Një "
-             "rindërtim mbaron. Të konkurrosh mbi fjalët jo, sepse edhe bizneset sipër "
-             "teje vazhdojnë të punojnë."),
+             "Një herë, për punën që ka një fund: 700 € paguhen vetëm një "
+             "herë. Të konkurrosh mbi fjalët nuk mbaron, sepse edhe bizneset "
+             "sipër teje vazhdojnë të punojnë, ndaj ajo merr ofertë pas "
+             "auditimit."),
             ("Çfarë më mbetet nëse ndalemi?",
              "Domeni, kodi dhe çdo llogari, në emrin tënd që ditën e parë. Është e "
              "vetmja marrëveshje që të lë të lirë të ikësh nga ne pa i kërkuar leje "

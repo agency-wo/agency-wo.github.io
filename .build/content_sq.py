@@ -36,7 +36,7 @@ SERVICES = [
     # ------------------------------------------------------------------ SEO --
     {
         "slug": "seo",
-        "src": "4d1d9b57",
+        "src": "473b85c5",
         "nav": "SEO",
         "schema_name": "Optimizim për motorët e kërkimit dhe kërkim lokal",
         # 21 characters, 2 fewer than the English.
@@ -159,10 +159,10 @@ SERVICES = [
              "bën të pamundura rregullimet e nevojshme, e themi menjëherë, në "
              "vend që të të faturojmë çdo muaj një punë që s'na lë ta bëjmë."),
             ("Sa kushton?",
-             "Varet nga sa vende duhet të gjendesh, sa shërbime duan një "
-             "faqe të vetën, dhe sa gjuhë. Një dyqan, një qytet, një gjuhë "
-             "është skaji i vogël. Disa degë në tre gjuhë jo. Numrin e merr "
-             "pasi të kemi parë, jo para."),
+             "700 €, vetëm një herë. Përfshin difektet e faqes, çfarë thotë "
+             "çdo nënfaqe, dhe profilin e Google. Disa degë në tri gjuhë janë "
+             "punë më e madhe, dhe atë numër e merr pasi të kemi parë. <a "
+             "href=\"/prices/\">Të gjitha çmimet</a> janë në një faqe."),
             ("A punoni vetëm në Durrës?",
              "Durrësi është aty ku jemi dhe ku janë klientët tanë, prandaj "
              "provat në këtë faqe vijnë nga këtu. Puna vetë bëhet nga "
@@ -340,7 +340,7 @@ SERVICES = [
     # ---------------------------------------------------------- WEB DESIGN --
     {
         "slug": "web-design",
-        "src": "6581f8e0",
+        "src": "0bbe5b47",
         "nav": "Faqe interneti",
         "schema_name": "Dizajn dhe zhvillim faqesh interneti",
         # 33 characters. National, because sq/blog/web-design-tirana already
@@ -367,12 +367,11 @@ SERVICES = [
                 "është zbukurim, dhe mënyra si është ndërtuar vendos tavanin e "
                 "gjithçkaje që mund të duash të bësh më vonë.",
         "sections": [
-            # No figure here either: rule 25 publishes no minimum budget in any
-            # language, and the answer names what moves the price instead.
+            # The figures are /prices/'s, the same in every language (rule 25).
             ("Sa kushton një faqe interneti?", [
-                "<p>Një faqe interneti nga ne kushton nga 300 deri në 1.200 €, sipas "
-                "faqeve, gjuhëve dhe funksioneve me porosi. <a href=\"/prices/\">Çmimet e "
-                "2027</a> thonë çfarë merr në çdo skaj, dhe <a href=\"/start/\">po të na "
+                "<p>Një faqe interneti nga ne nis nga 400 €, dhe nga 1.600 € me "
+                "funksione të bëra për zanatin tënd. <a href=\"/prices/\">Çmimet "
+                "e 2027</a> thonë çfarë merr me secilin, dhe <a href=\"/start/\">po të na "
                 "thuash çfarë duhet të bëjë faqja</a> merr atë të saktin. Tonat nuk "
                 "kanë licencë teme dhe as tarifë mujore, ndaj s'ka çfarë rinovohet në "
                 "vitin 2.</p>",
@@ -453,8 +452,9 @@ SERVICES = [
              "vërtet nevojë për llogari, pagesa ose stok në kohë reale, e "
              "ndërtojmë edhe atë."),
             ("Sa kushton?",
-             "Nga 300 € për rreth pesë faqe në një gjuhë, deri në 1.200 € për tri "
-             "gjuhë me funksione të bëra për zanatin tënd. E lëvizin numri i faqeve, "
+             "Nga 1.600 € me funksione të bëra për zanatin tënd, nga 800 € me "
+             "më shumë faqe ose gjuhë, dhe nga 400 € për rreth pesë faqe në "
+             "një gjuhë. E lëvizin numri i faqeve, "
              "numri i gjuhëve, dhe nëse faqja duhet të mbajë gjendje, rezervime ose "
              "pagesa. Asgjë nuk nis derisa numri të jetë me shkrim."),
             ("A punoni jashtë Durrësit?",
@@ -476,7 +476,7 @@ SERVICES = [
     # ------------------------------------------------------------ META ADS --
     {
         "slug": "meta-ads",
-        "src": "a322b4e3",
+        "src": "5055967c",
         # In glossary.KEEP_ENGLISH, and identical in all 3 languages.
         "nav": "Meta ads",
         "schema_name": "Reklamim në Meta",
@@ -575,7 +575,7 @@ SERVICES = [
              "dorëzojmë, dhe të themi çfarë të kontrollosh çdo muaj."),
             ("Sa kushton?",
              "Dy numra, të mbajtur ndarë me qëllim. Ajo që na paguan neve "
-             "për t'i administruar është një tarifë fikse, e vendosur nga sa "
+             "për t'i administruar është një tarifë fikse, nga 400 € në muaj, e vendosur nga sa "
              "fushata dhe sa gjuhë. Ajo që i paguan Metas është buxheti yt, "
              "nuk kalon kurrë nga ne, dhe nuk marrim kurrë përqindje prej "
              "tij."),

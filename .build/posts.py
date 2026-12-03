@@ -1630,20 +1630,22 @@ POSTS = [
 
         "title": "What a website costs in Albania in 2027",
         "h1": "What a website costs here, and what moves the number.",
-        "summary": "Our range for 2027, and the four things that decide where a site lands "
-                   "inside it.",
-        "standfirst": "Ours run from €300 to €1,200. These are the four things that actually "
-                      "move the figure, so you can work out roughly where you sit before you "
+        "summary": "Our prices for 2027, and the four things that decide where "
+                   "a site lands.",
+        "standfirst": "Ours start at €400, and at €1,600 with custom features. "
+                      "These are the four things that actually move the figure, so you can work out roughly where you sit before you "
                       "ask anyone.",
-        "description": "What a website costs in Albania in 2027: ours run from €300 to €1,200, "
-                       "and pages, languages, bookings or stock, and photographs decide where.",
+        "description": "What a website costs in Albania in 2027: ours start at "
+                       "€400, and at €1,600 with custom features. Pages, "
+                       "languages, stock and photographs decide.",
         "og_desc": "Four things decide what a website costs. How clever the "
                    "design looks is not one of them.",
 
         "body": [
-            ("Why the answer is a range", [
-                "<p>Between €300 and €1,200 is two different jobs. The bottom is a few "
-                "pages that say who you are. The top has features made for one trade, "
+            ("Why there are three prices", [
+                "<p>€400, €800 and €1,600 start three different jobs. The "
+                "first is a few pages that say who you are. The last has "
+                "features made for one trade, "
                 "and <a href=\"/prices/\">the full list for 2027</a> names the ones we "
                 "have already built.</p>",
                 "<p>Where yours sits takes a look at what you sell and who you are up "
@@ -1676,14 +1678,14 @@ POSTS = [
                 "Nothing here is licensed by the month, so no fee sits "
                 "underneath the price forever.</p>",
             ]),
-            ("The question behind the question", [
-                "<p>What people usually mean is whether they can afford to "
-                "start at all. Nearly always the answer is yes, because the "
-                "first thing worth doing costs nothing.</p>",
-                "<p>Fill in the Google Business Profile properly, in every "
-                "language your customers use. That is an afternoon, and it "
-                "is what decides whether somebody 400 metres away rings you "
-                "or the shop down the road.</p>",
+            ("What the price is buying", [
+                "<p>Two quotes for the same number of pages can sit far apart, "
+                "and the pages are not the reason. The difference is whether "
+                "the words answer what people type, whether it opens fast on a "
+                "phone, and whether anything can find it.</p>",
+                "<p>So compare the work before the figures. Ask each of them "
+                "for a site they built, open it on your own phone, and ask "
+                "which search people find it with.</p>",
             ]),
             ("What arrives before you commit", [
                 "<p>A written plan: what we would change, in what order, why "
@@ -1699,16 +1701,16 @@ POSTS = [
                   "number.",
         "faq": [
             ("Can you give me a rough range right now?",
-             "Yes: €300 to €1,200, and the four things above say which end is yours. "
+             "Yes: from €400, from €800, or from €1,600 with custom features, "
+             "and the four things above say which is yours. "
              "What we can do inside a day is look at your site, your competitors and "
              "what people are typing, and come back with the exact number and the "
              "working behind it."),
-            ("Is a cheaper site a worse site?",
-             "Not automatically. A cheap one that loads fast, says what you "
-             "sell and answers in your customer's language beats an "
-             "expensive one that does neither. What cheap usually costs you "
-             "is the part you cannot see: speed, structure, and whether "
-             "anything can find it."),
+            ("Why does one site cost four times another?",
+             "Because it does a different job. The small one says who you are. "
+             "The large one takes bookings, keeps stock or answers in three "
+             "languages, and each of those has to be built, tested and "
+             "written. Speed and being found belong in both."),
             ("Do I pay every month?",
              "Not to us, for the site itself. There is no licence and no "
              "platform fee underneath it. A domain name costs something once "
@@ -3370,34 +3372,35 @@ POSTS = [
     {
         "slug": "what-seo-costs-in-albania",
         "date": "2026-08-22",
-        "updated": "2026-08-22",
+        "updated": "2026-12-03",
         "topic": "Local search",
         "work": None,
         "service": ("/seo/", "SEO and local search"),
 
         "title": "What SEO costs in Albania",
-        "h1": "Nobody publishes a number, so here is how the number is "
-              "built.",
+        "h1": "Ours is €700, one time. Here is how any SEO price is built.",
         "summary": "What the money actually buys, why the same work is "
                    "quoted three ways, and the question that tells you "
                    "whether a quote is serious.",
         "standfirst": "Written for somebody who has asked two agencies and "
                       "received two figures with nothing in between to "
                       "compare.",
-        "description": "What SEO costs in Albania: how quotes are built, "
-                       "what a monthly fee is paying for, and how to tell a "
-                       "serious number from an invented one.",
+        "description": "What SEO costs in Albania: ours is €700, one time. How "
+                       "other quotes are built, what a monthly fee pays for, "
+                       "and how to spot an invented number.",
         "og_desc": "Two quotes, no way to compare them. Here is what sits "
                    "behind each figure.",
 
         "body": [
-            ("Why nobody publishes a price", [
+            ("Why few publish a price", [
                 "<p>Because the work is not one thing. Fixing a shop that "
                 "already ranks and starting a business that has never been "
                 "indexed share a name and almost nothing else.</p>",
-                "<p>A published number would be wrong for most readers in "
-                "one direction or the other, so the industry publishes "
-                "nothing and everybody assumes the worst.</p>",
+                "<p>The first part of it is nearly the same everywhere, so "
+                "that part can have a price. <a href=\"/prices/\">Ours is €700, "
+                "one time</a>. What comes after depends on the business, so "
+                "most of the trade prints nothing and everybody assumes the "
+                "worst.</p>",
             ]),
             ("The three shapes a quote comes in", [
                 "<p>A one off project, a monthly retainer, or an hourly "
@@ -5250,22 +5253,23 @@ POSTS = [
     {
         "slug": "what-seo-costs-in-italy",
         "date": "2026-08-30",
-        "updated": "2026-08-30",
+        "updated": "2026-12-03",
         "topic": "Local search",
         "work": None,
         "service": ("/seo/", "SEO and local search"),
 
         "title": "What SEO costs in Italy",
-        "h1": "Nobody can quote this honestly without looking first.",
+        "h1": "The first job has a price. The rest needs a look first.",
         "summary": "What actually moves the price of search work in Italy, and the questions "
                    "that tell you whether a quote was thought about.",
-        "standfirst": "Four things decide the number. A studio that names a price before knowing "
-                      "any of them has guessed.",
-        "description": "What drives the cost of SEO for a small business in Italy, how to read a "
-                       "quote, and which questions a studio should ask you before it names any "
-                       "number at all.",
-        "og_desc": "Four things decide the number, and a quote given before knowing them is a "
-                   "guess.",
+        "standfirst": "Ours is €700, one time. Four things decide any larger "
+                      "number, and a studio that names one without them has "
+                      "guessed.",
+        "description": "What SEO costs in Italy: ours is €700, one time. What "
+                       "drives a larger quote, how to read one, and which "
+                       "questions a studio should ask you first.",
+        "og_desc": "SEO from us is €700, one time. Four things decide what "
+                   "comes after it.",
 
         "body": [
             ("What actually moves the number", [
@@ -5273,17 +5277,18 @@ POSTS = [
                 "sits on the words you want. Whether the site you have can be repaired or "
                 "has to be rebuilt. And how many languages you publish, because each one is "
                 "a separate piece of writing and a separate thing to keep current.</p>",
-                "<p>Change any of those four and the figure moves a long way. That is "
-                "why <a href=\"/prices/\">our price list</a> covers websites, logos and "
-                "catalogues, and not search work.</p>",
+                "<p>Change any of those four and the figure moves a long way. "
+                "That is why <a href=\"/prices/\">our price list</a> has one SEO "
+                "price, for the first job, and none by the month.</p>",
             ]),
-            ("Why we will not print a starting price", [
-                "<p>A published floor for search work does one of two things. Either it "
-                "is low enough to be meaningless and every real quote lands above it, "
-                "or it is high enough to send away businesses we could have helped "
-                "cheaply. Both are a way of avoiding the conversation.</p>",
-                "<p>What we will say is that the first work we recommend is very often "
-                "free, and we say which parts those are before any money is discussed.</p>",
+            ("Why the printed price is for one job", [
+                "<p>The first job is nearly the same for everybody: the faults "
+                "on the site, what each page says, and the Google Business "
+                "Profile. That can have a price, and ours is €700, one time. "
+                "Competing for words month after month cannot, because it "
+                "depends on who already sits above you.</p>",
+                "<p>Some of the first work costs nothing at all, and we say "
+                "which parts those are before any money is discussed.</p>",
             ]),
             ("How to read a quote you have been given", [
                 "<p>Ask what happens in month one and what happens in month six, and see "
@@ -5313,9 +5318,9 @@ POSTS = [
              "is the work and what you own at the end, not the postcode it was done "
              "from."),
             ("Do you charge monthly or per project?",
-             "Both exist, and which one suits you depends on whether the work has an "
-             "end. A rebuild ends. Competing for words does not, because the businesses "
-             "above you keep working too."),
+             "Once, for work that has an end: the €700 is paid one time. "
+             "Competing for words has no end, because the businesses above you "
+             "keep working too, so that is quoted after the audit."),
             ("What do I own if we stop?",
              "The domain, the code and every account, in your name from day one. That is "
              "the only arrangement that leaves you free to walk away from us without "

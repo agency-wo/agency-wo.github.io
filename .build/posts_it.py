@@ -1665,7 +1665,7 @@ POSTS = [
     },
     {
         "slug": "what-a-website-costs-in-albania",
-        "src": "68d981c2",
+        "src": "9b4a553c",
         "date": "2026-08-21",
         "updated": "2026-12-03",
         "topic": "Siti web",
@@ -1674,21 +1674,23 @@ POSTS = [
 
         "title": "Quanto costa un sito in Albania nel 2027",
         "h1": "Quanto costa un sito qui, e cosa sposta il numero.",
-        "summary": "La nostra forbice per il 2027, e le quattro cose che decidono dove "
-                   "cade un sito al suo interno.",
-        "standfirst": "I nostri vanno da 300 a 1.200 €. Queste sono le quattro cose che "
+        "summary": "I nostri prezzi per il 2027, e le quattro cose che "
+                   "decidono dove cade un sito.",
+        "standfirst": "I nostri partono da 400 €, e da 1.600 € con funzioni su "
+                      "misura. Queste sono le quattro cose che "
                       "spostano davvero la cifra, così capisci più o meno dove sei prima di "
                       "chiedere a chiunque.",
-        "description": "Quanto costa un sito in Albania nel 2027: i nostri vanno da 300 a "
-                       "1.200 €, e decidono pagine, lingue, prenotazioni o magazzino, e foto.",
+        "description": "Quanto costa un sito in Albania nel 2027: i nostri "
+                       "partono da 400 €, da 1.600 € con funzioni su misura. "
+                       "Decidono pagine, lingue, magazzino e foto.",
         "og_desc": "Quattro cose decidono quanto costa un sito. Quanto è "
                    "bello il design non è una di quelle.",
 
         "body": [
-            ("Perché la risposta è una forbice", [
-                "<p>Tra 300 e 1.200 € ci sono due lavori diversi. In basso, poche "
-                "pagine che dicono chi sei. In alto, funzioni fatte per un solo "
-                "mestiere, e <a href=\"/prices/\">l'elenco completo per il 2027</a> "
+            ("Perché i prezzi sono tre", [
+                "<p>Da 400, da 800 e da 1.600 € partono tre lavori diversi. Il "
+                "primo sono poche pagine che dicono chi sei. L'ultimo ha "
+                "funzioni fatte per un solo mestiere, e <a href=\"/prices/\">l'elenco completo per il 2027</a> "
                 "nomina quelle che abbiamo già costruito.</p>",
                 "<p>Per sapere dove cade il tuo bisogna vedere cosa vendi e chi hai "
                 "davanti. Guardare non si paga, ed è l'unico modo per darti un prezzo "
@@ -1720,15 +1722,15 @@ POSTS = [
                 "se lo aspetta. Qui non si licenzia niente al mese, quindi "
                 "sotto al prezzo non resta una quota per sempre.</p>",
             ]),
-            ("La domanda dietro la domanda", [
-                "<p>Quello che di solito si intende è se ci si può "
-                "permettere di iniziare. Quasi sempre la risposta è sì, "
-                "perché la prima cosa che vale la pena fare non costa "
-                "niente.</p>",
-                "<p>Compila la scheda Google per bene, in ogni lingua che "
-                "usano i tuoi clienti. È un pomeriggio, ed è quello che "
-                "decide se ti chiama chi sta a 400 metri o il negozio in "
-                "fondo alla strada.</p>",
+            ("Cosa compra il prezzo", [
+                "<p>Due preventivi per lo stesso numero di pagine possono "
+                "essere molto lontani, e il motivo non sono le pagine. La "
+                "differenza è se i testi rispondono a quello che la gente "
+                "scrive, se il sito si apre in fretta sul telefono, e se "
+                "qualcosa riesce a trovarlo.</p>",
+                "<p>Quindi confronta il lavoro prima delle cifre. Chiedi a "
+                "ognuno un sito che ha fatto, aprilo sul tuo telefono, e "
+                "chiedi con quale ricerca la gente lo trova.</p>",
             ]),
             ("Cosa arriva prima di impegnarti", [
                 "<p>Un piano scritto: cosa cambieremmo, in che ordine, "
@@ -1742,16 +1744,15 @@ POSTS = [
                   "diciamo quale delle quattro sta guidando il tuo numero.",
         "faq": [
             ("Mi dai una fascia indicativa adesso?",
-             "Sì: da 300 a 1.200 €, e le quattro cose qui sopra dicono quale estremo "
-             "è il tuo. Quello che possiamo fare in un giorno è guardare il tuo "
+             "Sì: da 400 €, da 800 €, o da 1.600 € con funzioni su misura, e "
+             "le quattro cose qui sopra dicono qual è il tuo. Quello che possiamo fare in un giorno è guardare il tuo "
              "sito, i tuoi concorrenti e cosa scrive la gente, e tornare con il "
              "numero esatto e il ragionamento dietro."),
-            ("Un sito che costa meno è un sito peggiore?",
-             "Non per forza. Uno economico che si carica in fretta, dice "
-             "cosa vendi e risponde nella lingua del cliente batte uno caro "
-             "che non fa né l'una né l'altra. Quello che il risparmio di "
-             "solito ti costa è la parte che non vedi: velocità, struttura, "
-             "e se qualcosa riesce a trovarlo."),
+            ("Perché un sito costa quattro volte un altro?",
+             "Perché fa un lavoro diverso. Quello piccolo dice chi sei. Quello "
+             "grande prende prenotazioni, tiene il magazzino o risponde in tre "
+             "lingue, e ognuna di queste cose va costruita, provata e scritta. "
+             "La velocità e il farsi trovare stanno in tutti e due."),
             ("Pago ogni mese?",
              "Non a noi, per il sito. Non c'è licenza e non c'è quota di "
              "piattaforma sotto. Il dominio costa qualcosa una volta l'anno "
@@ -3440,35 +3441,38 @@ POSTS = [
 
     {
         "slug": "what-seo-costs-in-albania",
-        "src": "6ec85917",
+        "src": "ac8a560c",
         "date": "2026-08-22",
-        "updated": "2026-08-22",
+        "updated": "2026-12-03",
         "topic": "Ricerca locale",
         "work": None,
         "service": ("/seo/", "SEO e ricerca locale"),
 
         "title": "Quanto costa la SEO in Albania",
-        "h1": "Nessuno pubblica una cifra, quindi ecco come si costruisce.",
+        "h1": "La nostra è 700 €, una volta. Ecco come si costruisce ogni "
+              "prezzo SEO.",
         "summary": "Cosa compra davvero quel denaro, perché lo stesso lavoro "
                    "viene preventivato in tre modi, e la domanda che ti dice "
                    "se un preventivo è serio.",
         "standfirst": "Scritto per chi ha chiesto a due agenzie e si è "
                       "ritrovato due numeri senza niente in mezzo da "
                       "confrontare.",
-        "description": "Quanto costa la SEO in Albania: come si costruisce "
-                       "un preventivo, cosa paga un canone mensile, e come "
-                       "distinguere una cifra seria da una inventata.",
+        "description": "Quanto costa la SEO in Albania: da noi 700 €, una "
+                       "volta. Come si costruiscono gli altri preventivi, cosa "
+                       "paga un canone, e come si vede una cifra inventata.",
         "og_desc": "Due preventivi, nessun modo di confrontarli. Ecco cosa "
                    "c'è dietro ogni cifra.",
 
         "body": [
-            ("Perché nessuno pubblica un prezzo", [
+            ("Perché in pochi pubblicano un prezzo", [
                 "<p>Perché il lavoro non è una cosa sola. Sistemare un "
                 "negozio che già si posiziona e far partire un'attività mai "
                 "indicizzata condividono il nome e quasi nient'altro.</p>",
-                "<p>Un numero pubblicato sarebbe sbagliato per quasi tutti "
-                "in una direzione o nell'altra, quindi il settore non "
-                "pubblica niente e tutti pensano al peggio.</p>",
+                "<p>La prima parte è quasi uguale per tutti, quindi quella può "
+                "avere un prezzo. <a href=\"/prices/\">Il nostro è 700 €, una "
+                "volta sola</a>. Quello che viene dopo dipende dall'attività, "
+                "quindi quasi tutto il settore non pubblica niente e tutti "
+                "pensano al peggio.</p>",
             ]),
             ("Le tre forme di un preventivo", [
                 "<p>Un progetto una tantum, un canone mensile, o una tariffa "
@@ -5343,24 +5347,25 @@ POSTS = [
     },
     {
         "slug": "what-seo-costs-in-italy",
-        "src": "55ba3d9d",
+        "src": "73e0a352",
         "date": "2026-08-30",
-        "updated": "2026-08-30",
+        "updated": "2026-12-03",
         "topic": "Ricerca locale",
         "work": None,
         "service": ("/seo/", "SEO e ricerca locale"),
 
         "title": "Quanto costa la SEO in Italia",
-        "h1": "Nessuno può fare un prezzo onesto senza aver guardato.",
+        "h1": "Il primo lavoro ha un prezzo. Per il resto bisogna guardare.",
         "summary": "Cosa sposta davvero il prezzo del lavoro sulla ricerca in Italia, e le "
                    "domande che dicono se un preventivo è ragionato.",
-        "standfirst": "Quattro cose decidono la cifra. Uno studio che spara un prezzo senza "
-                      "conoscerne nemmeno una ha tirato a indovinare.",
-        "description": "Cosa determina il costo della SEO per una piccola impresa in Italia, come "
-                       "si legge un preventivo, e cosa dovrebbe chiederti uno studio prima di fare "
-                       "qualsiasi cifra.",
-        "og_desc": "Quattro cose decidono la cifra, e un preventivo fatto prima di conoscerle "
-                   "è una scommessa.",
+        "standfirst": "Da noi costa 700 €, una volta sola. Quattro cose "
+                      "decidono ogni cifra più alta, e uno studio che la spara "
+                      "senza conoscerle ha tirato a indovinare.",
+        "description": "Quanto costa la SEO in Italia: da noi 700 €, una "
+                       "volta. Cosa fa salire un preventivo, come si legge, e "
+                       "cosa dovrebbe chiederti prima uno studio.",
+        "og_desc": "La SEO da noi costa 700 €, una volta sola. Quattro cose "
+                   "decidono quello che viene dopo.",
 
         "body": [
             ("Cosa sposta davvero la cifra", [
@@ -5368,17 +5373,18 @@ POSTS = [
                 "seduta sulle parole che vuoi. Se il sito che hai si ripara o va rifatto. E "
                 "quante lingue pubblichi, perché ognuna è un lavoro di scrittura a sé e una "
                 "cosa in più da tenere aggiornata.</p>",
-                "<p>Cambia una di quelle quattro e la cifra si muove parecchio. Per "
-                "questo <a href=\"/prices/\">il nostro listino</a> copre siti, loghi e "
-                "cataloghi, e non il lavoro sulla ricerca.</p>",
+                "<p>Cambia una di quelle quattro e la cifra si muove parecchio. Per questo <a href=\"/prices/\">il nostro listino</a> ha un "
+                "solo prezzo per la SEO, quello del primo lavoro, e nessuno al "
+                "mese.</p>",
             ]),
-            ("Perché non scriviamo un prezzo di partenza", [
-                "<p>Un minimo pubblicato per la SEO fa una di due cose. O è talmente "
-                "basso da non voler dire niente, e ogni preventivo vero finisce sopra, "
-                "oppure è alto abbastanza da mandare via imprese che avremmo aiutato "
-                "con poco. In tutti e due i casi serve a evitare la conversazione.</p>",
-                "<p>Quello che diciamo è che il primo lavoro che consigliamo molto spesso è "
-                "gratis, e diciamo quali parti lo sono prima di parlare di soldi.</p>",
+            ("Perché il prezzo scritto vale per un lavoro", [
+                "<p>Il primo lavoro è quasi uguale per tutti: i difetti del "
+                "sito, quello che dice ogni pagina, e la scheda Google. Quello "
+                "può avere un prezzo, e il nostro è 700 €, una volta sola. "
+                "Competere sulle parole mese dopo mese no, perché dipende da "
+                "chi ti sta già sopra.</p>",
+                "<p>Una parte del primo lavoro non costa niente, e diciamo "
+                "quale prima di parlare di soldi.</p>",
             ]),
             ("Come si legge un preventivo che hai già in mano", [
                 "<p>Chiedi cosa succede il primo mese e cosa succede il sesto, e guarda se "
@@ -5407,9 +5413,10 @@ POSTS = [
              "devi confrontare è il lavoro e cosa resta tuo alla fine, non il codice "
              "postale da cui è stato fatto."),
             ("Lavorate a canone o a progetto?",
-             "Esistono tutti e due, e quale ti conviene dipende da se il lavoro ha una "
-             "fine. Un rifacimento finisce. Competere sulle parole no, perché anche le "
-             "imprese sopra di te continuano a lavorare."),
+             "Una volta, per il lavoro che ha una fine: i 700 € si pagano una "
+             "volta sola. Competere sulle parole non finisce, perché anche le "
+             "imprese sopra di te continuano a lavorare, e quello ha un "
+             "preventivo dopo l'audit."),
             ("Cosa resta mio se ci fermiamo?",
              "Il dominio, il codice e ogni account, a tuo nome dal primo giorno. È "
              "l'unico accordo che ti lascia libero di andartene da noi senza dover "

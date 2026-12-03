@@ -118,11 +118,10 @@ SERVICES = [
              "impossible we'll say so straight away, rather than bill you monthly for "
              "work it won't let us do."),
             ("What does this cost?",
-             "It moves with how many places you need to be found in, how "
-             "many services want a page of their own, and how many "
-             "languages. One shop, one city, one language is the small end. "
-             "Several branches in three languages is not. You get the number "
-             "after we look, not before."),
+             "€700, one time. That covers the faults on the site, what each "
+             "page says, and the Google Business Profile. Several branches in "
+             "three languages is a larger job, and you get that number after "
+             "we look. <a href=\"/prices/\">All the prices</a> are on one page."),
             ("Do you only work in Durres?",
              "Durres is where we are and where our clients are, which is why "
              "the proof on this site comes from here. The work itself is "
@@ -306,14 +305,13 @@ SERVICES = [
                 "and let somebody act. Everything after that is decoration, and the way "
                 "it's built sets the ceiling on everything you might want to do later.",
         "sections": [
-            # The question a shop owner types before any other, and rule 25
-            # says no minimum budget is published, so the answer names what
-            # moves the price and hands the reader to the one page that can
-            # give him a number. That is where /start/ is earned here.
+            # The question a shop owner types before any other. The figures are
+            # /prices/'s (rule 25); the exact one comes from /start/, and that is
+            # where the link is earned here.
             ("How much does a website cost?", [
-                "<p>A website from us costs €300 to €1,200, by pages, languages and "
-                "custom features. <a href=\"/prices/\">The 2027 prices</a> say what each "
-                "end buys, and <a href=\"/start/\">telling us what the site has to do</a> "
+                "<p>A website from us starts at €400, and one with features made "
+                "for your trade at €1,600. <a href=\"/prices/\">The 2027 "
+                "prices</a> say what each one buys, and <a href=\"/start/\">telling us what the site has to do</a> "
                 "gets you the exact one. Ours carry no theme licence and no monthly "
                 "fee, so nothing renews in year 2.</p>",
             ]),
@@ -380,9 +378,9 @@ SERVICES = [
              "project genuinely needs accounts, payments or live stock we build that "
              "too."),
             ("What does this cost?",
-             "From €300 for about five pages in one language, up to €1,200 for three "
-             "languages with features made for your trade. What moves it is the "
-             "number of pages, the number of languages, and whether the site has to "
+             "From €1,600 with features made for your trade, from €800 with "
+             "more pages or languages, and from €400 for about five pages in "
+             "one language. What moves it is the number of pages, the number of languages, and whether the site has to "
              "hold stock, bookings or payments. Nothing starts until the number is "
              "in writing."),
             ("Do you work outside Durres?",
@@ -488,9 +486,8 @@ SERVICES = [
              "If you want it hands-off we'll set it up, hand it over, and tell you what "
              "to check each month."),
             ("What does this cost?",
-             "Two numbers, kept separate on purpose. What you pay us to run "
-             "it is a flat fee, decided by how many campaigns and how many "
-             "languages. What you pay Meta is your budget, it never passes "
+             "Two numbers, kept separate on purpose. What you pay us to run it is a flat fee, from €400 a month, "
+             "decided by how many campaigns and how many languages. What you pay Meta is your budget, it never passes "
              "through us, and we never take a cut of it."),
             ("Can you run ads in Italian?",
              "Yes. The ad, the page it lands on and the reply all have to be "

@@ -126,7 +126,7 @@ TRADES = [
 ]
 
 PAGE = {
-    "src": "e7ff4140",
+    "src": "9dc004b6",
 
     # 43 characters against the 52 the title budget leaves once gen_home.py has
     # put "minarank studio ·" in front of it. Follows the English (2026-11-22:
@@ -333,8 +333,9 @@ PAGE = {
     "faq_go": "Chiedi il tuo audit gratuito",
     "faq": [
         ("Quanto costa?",
-         "I siti vanno da 300 a 1.200 €, un logo costa 40 € e un catalogo 40 € a "
-         "pagina. <a href=\"/prices/\">I prezzi 2027</a> dicono cosa li sposta."),
+         "I siti partono da 400 €, e da 1.600 € con funzioni su misura. La SEO "
+         "costa 700 €, una volta sola. <a href=\"/prices/\">I prezzi 2027</a> "
+         "dicono cosa compri con ognuno."),
         ("Quanto ci mette a funzionare?",
          "Due orologi, che vanno a velocità diverse. Una scheda sulla mappa" + NL +
          "può muoversi entro un mese. La ricerca normale è molto più lenta, ed" + NL +
