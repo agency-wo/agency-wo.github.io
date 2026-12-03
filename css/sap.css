@@ -5,6 +5,8 @@
   text-decoration: none; background: var(--ink); color: var(--paper); border: 2px solid var(--ink);
   transition: background 160ms ease, border-color 160ms ease; }
 .go-wa:hover { background: var(--red); border-color: var(--red); color: var(--paper); }
+
+.prose a.go-wa, .prose a.go-wa:hover { color: var(--paper); text-decoration: none; }
 .go-wa:focus-visible { outline-offset: 4px; }
 .go-wa .arrow { color: currentColor; }
 .tags { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: var(--s-5) 0 0;
