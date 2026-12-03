@@ -604,7 +604,7 @@ PAGES = [
     # --------------------------------------------------------------- PRICES --
     {
         "url": "/prices/",
-     "src": "1d88adb1",
+     "src": "3e25dd58",
         "nav": "Çmimet",
         "title": "Çmimet 2027: faqe interneti, SEO, logo, katalogë",
         "description": "Çmimet e vitit 2027, në euro: faqe interneti nga 400 €, me "
@@ -614,36 +614,59 @@ PAGES = [
              "në muaj, një logo 120 €.",
         "h1": "Sa kushtojnë faqet e internetit, SEO, logot dhe katalogët në "
              "2027.",
-        "standfirst": "Këtu gjithçka është në euro dhe pa TVSH. Pranë çdo çmimi është "
-             "shkruar çfarë merr.",
-        "blocks": [("lead",
-               "Një faqe interneti me funksione të bëra për zanatin tënd nis "
-               "nga 1.600 €, dhe një e thjeshtë nga 400 €. SEO kushton 700 €, "
-               "vetëm një herë. Meta ads nisin nga 400 € në muaj, një logo "
-               "kushton 120 € dhe një katalog 40 € për çdo faqe të tij."),
-              ("h2",
-               "Sa kushton një faqe interneti nga ne?"),
-              ("p",
-               "Llojet e faqeve janë tri, dhe më e madhja vjen e para. Nga "
-               "njëra te tjetra të çojnë funksionet me porosi, pastaj gjuhët, "
-               "pastaj nënfaqet. Shifra e saktë jepet me shkrim para se të "
-               "nisë puna."),
-              ("ledger",
-               [("Nga 1.600 €",
-                 "Funksione të bëra për zanatin tënd, deri në tri gjuhë: një "
-                 "panel në telefon, kërkesa rezervimi, kërkim me filtra, një "
-                 "hartë, një llogaritës, gjendje që ndjek banakun."),
-                ("Nga 800 €",
-                 "Një faqe për çdo shërbim ose produkt, dhe më shumë se një "
-                 "gjuhë. Shqipja, italishtja e anglishtja shkruhen secila për "
-                 "ata që kërkojnë në atë gjuhë."),
-                ("Nga 400 €",
-                 "Rreth pesë nënfaqe në një gjuhë: çfarë shet, ku je, kur je "
-                 "hapur, dhe një buton që hap WhatsApp-in.")]),
-              ("p",
-               "Një program që drejton banakun pas faqes është <a "
-               "href=\"/systems/\">software me porosi</a>, dhe ka ofertën e vet."),
-              ("h2",
+        "standfirst": "Këtu gjithçka është në euro. Zgjidh çfarë të duhet dhe çmimi "
+             "mblidhet teksa zgjedh.",
+        "board": {"h": "Çfarë të duhet?",
+              "site_h": "Një faqe interneti",
+              "tiers": [("Një faqe e thjeshtë",
+                         "Rreth pesë nënfaqe në një gjuhë: çfarë shet, ku je, "
+                         "kur je hapur, dhe një buton që hap WhatsApp-in.",
+                         []),
+                        ("Më shumë nënfaqe ose gjuhë",
+                         "Një faqe për çdo shërbim ose produkt. Shqipja, "
+                         "italishtja e anglishtja shkruhen secila për ata që "
+                         "kërkojnë në atë gjuhë.",
+                         []),
+                        ("E bërë për zanatin tënd",
+                         "Deri në tri gjuhë, me funksione të ndërtuara sipas "
+                         "punës sate:",
+                         ["një panel në telefon",
+                          "kërkesa rezervimi",
+                          "kërkim me filtra",
+                          "një hartë ose një llogaritës",
+                          "gjendje që ndjek banakun"])],
+              "none": "Pa faqe interneti",
+              "add_h": "Shto",
+              "adds": [("SEO",
+                        "një herë",
+                        "Difektet e faqes, çfarë thotë çdo nënfaqe, dhe "
+                        "profili yt i Google."),
+                       ("Një logo",
+                        "",
+                        "Skedarë vektorialë për shtyp, dhe një version i vogël "
+                        "për skedën e shfletuesit."),
+                       ("Një katalog",
+                        "për faqe",
+                        "I faqosur nga lista e produkteve dhe fotot e tua, për "
+                        "shtypshkronjën dhe për telefonin."),
+                       ("Meta ads",
+                        "në muaj",
+                        "Administrimi. Buxheti shkon nga ti te Meta dhe nuk "
+                        "kalon kurrë nga ne.")],
+              "from": "nga",
+              "pages": "{n} faqe",
+              "pages_l": "Numri i faqeve",
+              "sum_h": "Projekti yt",
+              "empty": "Ende asgjë.",
+              "total": "Nga {n}",
+              "month": "dhe nga {n} në muaj",
+              "month_only": "Nga {n} në muaj",
+              "note": "Shifra e saktë jepet me shkrim para se të nisë puna.",
+              "wa": "Dërgoje në WhatsApp",
+              "mail": "ose me email",
+              "hi": "Përshëndetje minarank studio, dua një çmim për:",
+              "subject": "Çmim për një projekt"},
+        "blocks": [("h2",
                "Çfarë përfshin çdo çmim?"),
               ("ul",
                ["<strong>Shifra me shkrim</strong> para se të nisë puna.",
@@ -652,7 +675,8 @@ PAGES = [
                 "katërt merr një çmim para se ta nisim.",
                 "<strong>Asnjë tarifë mujore</strong> për faqen. Domeni "
                 "rinovohet një herë në vit.",
-                "<strong>Është pronë e jotja.</strong> Domeni, kodi dhe përmbajtja janë të tuat."]),
+                "<strong>Është pronë e jotja.</strong> Domeni, kodi dhe "
+                "përmbajtja janë të tuat."]),
               ("h2",
                "Çfarë na dërgon ti?"),
               ("p",
@@ -708,12 +732,6 @@ PAGES = [
                "Nuk përsëritet çdo muaj. Faqet e reja dhe tekstet e tjera "
                "marrin ofertë kur i do."),
               ("h2",
-               "Sa kushtojnë Meta ads?"),
-              ("p",
-               "Administrimi nis nga 400 € në muaj. Ajo që i paguan Metas "
-               "është buxheti yt: shkon nga ti te Meta dhe nuk kalon kurrë nga "
-               "ne."),
-              ("h2",
                "Sa kushton një logo?"),
               ("p",
                "Një logo kushton 120 €. Merr skedarë vektorialë, që shtypen "
@@ -752,8 +770,6 @@ PAGES = [
               ("Kur e di çmimin e saktë?",
                "Para se të fillojmë. Plani dhe shifra vijnë bashkë në një "
                "faqe, dhe nisim kur t'u kesh thënë po të dyjave."),
-              ("A përfshihet TVSH-ja?",
-               "Jo. Çmimet janë pa TVSH."),
               ("A e rrit çmimin një gjuhë tjetër?",
                "Po. Çdo gjuhë shkruhet, nuk kalohet në përkthyes automatik, "
                "dhe secila ka faqet e veta që Google t'i gjejë."),
@@ -762,12 +778,7 @@ PAGES = [
                "të dytë, një panel ose një kërkesë rezervimi, dhe atëherë "
                "paguan atë që shtohet.")],
         "aside": ("Në pak fjalë",
-              [("Çmimet në euro, pa TVSH",
-                [("p",
-                  "Faqe me funksione me porosi: nga 1.600 €<br>Faqe interneti: "
-                  "nga 400 €<br>SEO: 700 €, një herë<br>Meta ads: nga 400 € në "
-                  "muaj<br>Logo: 120 €<br>Katalog: 40 € për faqe")]),
-               ("Shih edhe",
+              [("Shih edhe",
                 [("links",
                   [("/blog/what-a-website-costs-in-albania/",
                     "Çfarë e lëviz çmimin e një faqeje"),

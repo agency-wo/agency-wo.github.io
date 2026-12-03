@@ -84,6 +84,96 @@ FORM_LAST = ("/audit/",)
 FORM_SOURCE = {"/start/": "start-audit", "/audit/": "audit-page"}
 
 
+# The figures on /prices/, in euros, and nowhere else as numbers (rule 25). docs*.py
+# holds the words around them; js/prices.js reads them off data-cost and adds.
+# (cost, per, from): per is how it repeats, from says it is a starting price.
+PRICES = {"site": (400, 800, 1600),
+          "adds": ((700, "once", False), (120, "once", False),
+                   (40, "page", False), (400, "month", True))}
+SITE_PICKED = 2                 # the step that is picked when the page opens
+PAGES_RANGE = (4, 80, 12)       # catalogue pages: least, most, shown first
+MONEY = {"en": ("€{n}", ","), "it": ("{n} €", "."), "sq": ("{n} €", ".")}
+
+
+def money(n, lang):
+    pattern, sep = MONEY[lang]
+    return pattern.replace("{n}", f"{n:,}".replace(",", sep))
+
+
+def board(rec, lang):
+    """The price board: three steps, four extras and a running total.
+
+    Not a <form>: rule 20 keeps one ask per page and nothing here takes anything
+    from the visitor. Every figure and sentence is in the markup; without
+    js/prices.js the inputs and the total stay out of sight and what is left is a
+    priced list (rule 32)."""
+    b = rec["board"]
+    t = lambda s: fill(s, lang)                                      # noqa: E731
+    q = lambda s: fill(s, lang).replace('"', "&quot;")               # noqa: E731
+    attrs = {"money": MONEY[lang][0], "sep": MONEY[lang][1], "from": b["from"],
+             "pages": b["pages"], "total": b["total"], "month": b["month"],
+             "month-only": b["month_only"], "empty": b["empty"], "hi": b["hi"],
+             "subject": b["subject"], "see": b["sum_h"]}
+    data = "".join(f' data-{k}="{q(v)}"' for k, v in attrs.items())
+    R = [f'      <div class="pb" id="build" data-pb{data}>',
+         f'        <h2>{t(b["h"])}</h2>',
+         '        <div class="pb-grid">',
+         '          <div class="pb-pick">',
+         '            <fieldset>',
+         f'              <legend id="pb-site-h">{t(b["site_h"])}</legend>',
+         '              <div class="pb-stairs">']
+    for i, ((name, text, items), cost) in enumerate(zip(b["tiers"], PRICES["site"])):
+        on = " checked" if i == SITE_PICKED else ""
+        R += [f'                <label class="pb-step" for="pb-s{i + 1}" data-cost="{cost}" data-from="1">',
+              f'                  <input id="pb-s{i + 1}" type="radio" name="pb-site" aria-describedby="pb-s{i + 1}-d"{on}>',
+              f'                  <span class="pb-from">{t(b["from"])}</span>',
+              f'                  <span class="pb-price">{money(cost, lang)}</span>',
+              f'                  <span class="pb-name">{t(name)}</span>',
+              f'                  <span class="pb-text" id="pb-s{i + 1}-d">{t(text)}</span>']
+        R += [f'                  <span class="pb-li">{t(x)}</span>' for x in items]
+        R.append('                </label>')
+    R += ['              </div>',
+          f'              <label class="pb-none" for="pb-s0"><input id="pb-s0" type="radio" name="pb-site" aria-describedby="pb-site-h">{t(b["none"])}</label>',
+          '            </fieldset>',
+          '            <fieldset>',
+          f'              <legend>{t(b["add_h"])}</legend>']
+    for i, ((name, unit, text), (cost, per, frm)) in enumerate(zip(b["adds"], PRICES["adds"])):
+        lead = f'<span class="pb-from">{t(b["from"])}</span> ' if frm else ""
+        tail = f'<span class="pb-unit">{t(unit)}</span>' if unit else ""
+        flag = ' data-from="1"' if frm else ""
+        R += ['              <div class="pb-row">',
+              f'                <label class="pb-add" for="pb-a{i + 1}" data-cost="{cost}" data-per="{per}"{flag}>',
+              f'                  <input id="pb-a{i + 1}" type="checkbox" aria-describedby="pb-a{i + 1}-d">',
+              f'                  <span><span class="pb-name">{t(name)}</span><span class="pb-text" id="pb-a{i + 1}-d">{t(text)}</span></span>',
+              f'                  <span class="pb-cost">{lead}<span class="pb-price">{money(cost, lang)}</span>{tail}</span>',
+              '                </label>']
+        if per == "page":
+            lo, hi, at = PAGES_RANGE
+            R += ['                <div class="pb-range">',
+                  f'                  <label for="pb-pages">{t(b["pages_l"])}</label>',
+                  f'                  <input id="pb-pages" type="range" aria-describedby="pb-pages-n" min="{lo}" max="{hi}" step="2" value="{at}">',
+                  f'                  <output id="pb-pages-n" for="pb-pages">{t(b["pages"]).replace("{n}", str(at))}</output>',
+                  '                </div>']
+        R.append('              </div>')
+    R += ['            </fieldset>',
+          '          </div>',
+          '          <div class="pb-sum" id="your-project">',
+          f'            <p class="pb-sum-h">{t(b["sum_h"])}</p>',
+          '            <ul class="pb-lines"></ul>',
+          '            <p class="pb-total" aria-live="polite"><span class="pb-total-n"></span>'
+          '<span class="pb-total-m"></span></p>',
+          f'            <p class="pb-note">{t(b["note"])}</p>',
+          f'            <p class="pb-go"><a class="cta" href="{shell.wa_audit_href(lang)}" target="_blank" '
+          f'rel="noopener noreferrer">{t(b["wa"])} {shell.ARROW}</a></p>',
+          f'            <p class="pb-mail"><a href="mailto:{shell.EMAIL}">{t(b["mail"])}</a></p>',
+          '          </div>',
+          '        </div>',
+          '        <a class="pb-bar" href="#your-project"><b></b><span></span></a>',
+          '      </div>',
+          f'      <script src="{shell.stamped("/js/prices.js")}" defer></script>']
+    return NL.join(R)
+
+
 # ----------------------------------------------------------- copy, filled ---
 
 def enc(text, safe=""):
@@ -647,6 +737,8 @@ def render(rec, en_rec, lang):
          "description": rec["description"],
          "og_desc": rec.get("og_desc", rec["description"]),
          "jsonld": LD[rec["url"]](rec, lang)}
+    if rec.get("board"):
+        p["css"] = "/css/prices.css"
 
     # .studio-prose is the wider column, and the page that gets it is the page
     # with nothing beside it. Deriving the class from the absence of an aside
@@ -659,8 +751,10 @@ def render(rec, en_rec, lang):
              f'        <h1 class="page-title">{fill(rec["h1"], lang)}</h1>',
              f'        <p class="standfirst">{txt(10, rec["standfirst"], lang)}</p>',
              "      </header>",
-             "",
-             '      <div class="grid">',
+             ""]
+    if rec.get("board"):
+        parts += [board(rec, lang), ""]
+    parts += ['      <div class="grid">',
              f'        <div class="{prose_class}">']
 
     chunks = []

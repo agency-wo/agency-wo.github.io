@@ -825,6 +825,10 @@ def head(page, lang):
             f'{NL}  <link rel="alternate" type="application/rss+xml" '
             f'href="{SITE}/feed.xml">')
     og_w, og_h = OG_SIZE[lang]
+    # A sheet of the page's own, after the shared three. /prices/ is the one page
+    # that has one, so the homepage's 200 KB does not carry the board.
+    own_css = (f'{NL}  <link rel="stylesheet" href="{stamped(page["css"])}">'
+               if page.get("css") else "")
     return f'''<!DOCTYPE html>
 <html lang="{i18n.HTML_LANG[lang]}">
 <head>
@@ -855,7 +859,7 @@ def head(page, lang):
   <link rel="preload" href="/assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{stamped("/css/tokens.css")}">
   <link rel="stylesheet" href="{stamped("/css/fonts.css")}">
-  <link rel="stylesheet" href="{stamped("/css/main.css")}">
+  <link rel="stylesheet" href="{stamped("/css/main.css")}">{own_css}
 
 {ld}</head>
 <body>

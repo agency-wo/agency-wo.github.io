@@ -34,6 +34,7 @@
   <link rel="stylesheet" href="/css/tokens.css?v=96ddd9bd">
   <link rel="stylesheet" href="/css/fonts.css?v=be58daa6">
   <link rel="stylesheet" href="/css/main.css?v=c5bf7d1a">
+  <link rel="stylesheet" href="/css/prices.css?v=ba46195b">
 
 
   <script type="application/ld+json">
@@ -124,35 +125,101 @@
           <span aria-current="page">Prezzi</span>
         </nav>
         <h1 class="page-title">Quanto costano siti, SEO, loghi e cataloghi nel 2027.</h1>
-        <p class="standfirst">Qui è tutto in euro, IVA esclusa. Accanto a ogni prezzo c'è quello che compri.</p>
+        <p class="standfirst">Qui è tutto in euro. Scegli cosa ti serve e il prezzo si somma mentre scegli.</p>
       </header>
     </div>
     </div>
 
     <div class="wrap">
 
+      <div class="pb" id="build" data-pb data-money="{n} €" data-sep="." data-from="da" data-pages="{n} pagine" data-total="Da {n}" data-month="e da {n} al mese" data-month-only="Da {n} al mese" data-empty="Ancora niente." data-hi="Ciao minarank studio, vorrei un prezzo per:" data-subject="Prezzo per un progetto" data-see="Il tuo progetto">
+        <h2>Cosa ti serve?</h2>
+        <div class="pb-grid">
+          <div class="pb-pick">
+            <fieldset>
+              <legend id="pb-site-h">Un sito web</legend>
+              <div class="pb-stairs">
+                <label class="pb-step" for="pb-s1" data-cost="400" data-from="1">
+                  <input id="pb-s1" type="radio" name="pb-site" aria-describedby="pb-s1-d">
+                  <span class="pb-from">da</span>
+                  <span class="pb-price">400 €</span>
+                  <span class="pb-name">Un sito semplice</span>
+                  <span class="pb-text" id="pb-s1-d">Circa cinque pagine in una lingua: cosa vendi, dove sei, quando sei aperto, e un pulsante che apre WhatsApp.</span>
+                </label>
+                <label class="pb-step" for="pb-s2" data-cost="800" data-from="1">
+                  <input id="pb-s2" type="radio" name="pb-site" aria-describedby="pb-s2-d">
+                  <span class="pb-from">da</span>
+                  <span class="pb-price">800 €</span>
+                  <span class="pb-name">Più pagine o più lingue</span>
+                  <span class="pb-text" id="pb-s2-d">Una pagina per ogni servizio o prodotto. Albanese, italiano e inglese sono scritti ognuno per chi cerca in quella lingua.</span>
+                </label>
+                <label class="pb-step" for="pb-s3" data-cost="1600" data-from="1">
+                  <input id="pb-s3" type="radio" name="pb-site" aria-describedby="pb-s3-d" checked>
+                  <span class="pb-from">da</span>
+                  <span class="pb-price">1.600 €</span>
+                  <span class="pb-name">Fatto per il tuo mestiere</span>
+                  <span class="pb-text" id="pb-s3-d">Fino a tre lingue, con funzioni costruite su come lavori:</span>
+                  <span class="pb-li">un pannello sul telefono</span>
+                  <span class="pb-li">richieste di prenotazione</span>
+                  <span class="pb-li">una ricerca con filtri</span>
+                  <span class="pb-li">una mappa o un calcolatore</span>
+                  <span class="pb-li">un magazzino che segue il bancone</span>
+                </label>
+              </div>
+              <label class="pb-none" for="pb-s0"><input id="pb-s0" type="radio" name="pb-site" aria-describedby="pb-site-h">Nessun sito</label>
+            </fieldset>
+            <fieldset>
+              <legend>Da aggiungere</legend>
+              <div class="pb-row">
+                <label class="pb-add" for="pb-a1" data-cost="700" data-per="once">
+                  <input id="pb-a1" type="checkbox" aria-describedby="pb-a1-d">
+                  <span><span class="pb-name">SEO</span><span class="pb-text" id="pb-a1-d">I difetti del sito, quello che dice ogni pagina, e la tua scheda Google.</span></span>
+                  <span class="pb-cost"><span class="pb-price">700 €</span><span class="pb-unit">una volta</span></span>
+                </label>
+              </div>
+              <div class="pb-row">
+                <label class="pb-add" for="pb-a2" data-cost="120" data-per="once">
+                  <input id="pb-a2" type="checkbox" aria-describedby="pb-a2-d">
+                  <span><span class="pb-name">Un logo</span><span class="pb-text" id="pb-a2-d">File vettoriali per la stampa, e una versione piccola per la scheda del browser.</span></span>
+                  <span class="pb-cost"><span class="pb-price">120 €</span></span>
+                </label>
+              </div>
+              <div class="pb-row">
+                <label class="pb-add" for="pb-a3" data-cost="40" data-per="page">
+                  <input id="pb-a3" type="checkbox" aria-describedby="pb-a3-d">
+                  <span><span class="pb-name">Un catalogo</span><span class="pb-text" id="pb-a3-d">Impaginato dal tuo elenco prodotti e dalle tue foto, per il tipografo e per il telefono.</span></span>
+                  <span class="pb-cost"><span class="pb-price">40 €</span><span class="pb-unit">a pagina</span></span>
+                </label>
+                <div class="pb-range">
+                  <label for="pb-pages">Numero di pagine</label>
+                  <input id="pb-pages" type="range" aria-describedby="pb-pages-n" min="4" max="80" step="2" value="12">
+                  <output id="pb-pages-n" for="pb-pages">12 pagine</output>
+                </div>
+              </div>
+              <div class="pb-row">
+                <label class="pb-add" for="pb-a4" data-cost="400" data-per="month" data-from="1">
+                  <input id="pb-a4" type="checkbox" aria-describedby="pb-a4-d">
+                  <span><span class="pb-name">Meta ads</span><span class="pb-text" id="pb-a4-d">La gestione. Il budget va da te a Meta e non passa mai da noi.</span></span>
+                  <span class="pb-cost"><span class="pb-from">da</span> <span class="pb-price">400 €</span><span class="pb-unit">al mese</span></span>
+                </label>
+              </div>
+            </fieldset>
+          </div>
+          <div class="pb-sum" id="your-project">
+            <p class="pb-sum-h">Il tuo progetto</p>
+            <ul class="pb-lines"></ul>
+            <p class="pb-total" aria-live="polite"><span class="pb-total-n"></span><span class="pb-total-m"></span></p>
+            <p class="pb-note">La cifra esatta è per iscritto prima che inizi il lavoro.</p>
+            <p class="pb-go"><a class="cta" href="https://wa.me/355675716090?text=Ciao%20minarank%20studio%2C%20vorrei%20l%27audit%20gratuito.%20Il%20mio%20sito%20%C3%A8%3A%20" target="_blank" rel="noopener noreferrer">Mandalo su WhatsApp <svg class="arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9L9 3M9 3H4M9 3V8" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></p>
+            <p class="pb-mail"><a href="mailto:info@minarankstudio.com">oppure per email</a></p>
+          </div>
+        </div>
+        <a class="pb-bar" href="#your-project"><b></b><span></span></a>
+      </div>
+      <script src="/js/prices.js?v=f47d07ac" defer></script>
+
       <div class="grid">
         <div class="prose">
-          <p class="lead">Un sito con funzioni fatte per il tuo mestiere parte da 1.600 €, uno semplice da 400 €. La SEO costa 700 €, una volta sola. Le Meta ads partono da 400 € al mese, un logo costa 120 € e un catalogo 40 € a pagina.</p>
-
-          <h2 id="s-what-does-a-website-cost">Quanto costa un sito web?</h2>
-          <p>I tipi di sito sono tre, e il più grande viene per primo. A far passare da uno all'altro sono le funzioni su misura, poi le lingue, poi le pagine. La cifra esatta è per iscritto prima di cominciare.</p>
-          <ol class="ledger" data-reveal-group>
-            <li>
-              <h3 id="h-from-1-600">Da 1.600 €</h3>
-              <p>Funzioni fatte per il tuo mestiere, fino a tre lingue: un pannello sul telefono, richieste di prenotazione, una ricerca con filtri, una mappa, un calcolatore, un magazzino che segue il bancone.</p>
-            </li>
-            <li>
-              <h3 id="h-from-800">Da 800 €</h3>
-              <p>Una pagina per ogni servizio o prodotto, e più di una lingua. Albanese, italiano e inglese sono scritti ognuno per chi cerca in quella lingua.</p>
-            </li>
-            <li>
-              <h3 id="h-from-400">Da 400 €</h3>
-              <p>Circa cinque pagine in una lingua: cosa vendi, dove sei, quando sei aperto, e un pulsante che apre WhatsApp.</p>
-            </li>
-          </ol>
-          <p>Un programma che gestisce il bancone dietro al sito è <a href="/it/systems/">software su misura</a>, e ha un preventivo suo.</p>
-
           <h2 id="s-what-is-in-every-price">Cosa c'è in ogni prezzo?</h2>
           <ul>
             <li><strong>La cifra per iscritto</strong> prima che inizi il lavoro.</li>
@@ -187,9 +254,6 @@
           <p>La SEO costa 700 €, una volta sola. Comprende i difetti del sito, quello che dice ogni pagina, e la tua scheda Google con categorie, servizi, orari e foto. <a href="/it/seo/">Come si fa quel lavoro</a> ha una pagina sua.</p>
           <p>Non si ripete ogni mese. Pagine nuove e altri testi hanno un preventivo quando li vuoi.</p>
 
-          <h2 id="s-what-do-meta-ads-cost">Quanto costano le Meta ads?</h2>
-          <p>Gestirle parte da 400 € al mese. Quello che paghi a Meta è il tuo budget: va da te a Meta e non passa mai da noi.</p>
-
           <h2 id="s-what-does-a-logo-cost">Quanto costa un logo?</h2>
           <p>Un logo costa 120 €. Ricevi i file vettoriali, nitidi in stampa a qualsiasi misura, e una versione più piccola che resta leggibile nella scheda del browser. <a href="/it/blog/what-a-small-business-logo-has-to-do/">Le prove che un logo deve superare</a> sono scritte per esteso, con tre disegnati da noi.</p>
 
@@ -216,10 +280,6 @@
               <p>Prima di cominciare. Il piano e la cifra arrivano insieme su una pagina, e partiamo quando hai detto di sì a tutti e due.</p>
             </div>
             <div class="faq-item">
-              <h3 class="faq-q" id="q-is-vat-included">L'IVA è compresa?</h3>
-              <p>No. I prezzi sono IVA esclusa.</p>
-            </div>
-            <div class="faq-item">
               <h3 class="faq-q" id="q-does-another-language-add-to-the-price">Un'altra lingua fa salire il prezzo?</h3>
               <p>Sì. Ogni lingua è scritta, non passata in un traduttore, e ognuna ha le sue pagine che Google può trovare.</p>
             </div>
@@ -235,22 +295,16 @@
           <nav class="side-block side-toc" aria-labelledby="toc-h">
             <p class="side-h" id="toc-h">In questa pagina</p>
             <ul class="side-list">
-              <li><a href="#s-what-does-a-website-cost">Quanto costa un sito web?</a></li>
               <li><a href="#s-what-is-in-every-price">Cosa c'è in ogni prezzo?</a></li>
               <li><a href="#s-what-do-you-send-us">Cosa ci mandi tu?</a></li>
               <li><a href="#s-which-custom-features-have-we-already">Quali funzioni su misura abbiamo già costruito?</a></li>
               <li><a href="#s-what-does-seo-cost-from-us">Quanto costa la SEO da noi?</a></li>
-              <li><a href="#s-what-do-meta-ads-cost">Quanto costano le Meta ads?</a></li>
               <li><a href="#s-what-does-a-logo-cost">Quanto costa un logo?</a></li>
               <li><a href="#s-what-does-a-catalogue-cost">Quanto costa un catalogo?</a></li>
               <li><a href="#s-what-do-we-price-after-looking">Cosa ha un prezzo solo dopo aver guardato?</a></li>
               <li><a href="#s-questions-about-the-prices">Domande sui prezzi</a></li>
             </ul>
           </nav>
-          <div class="side-block">
-            <p class="side-h">Prezzi in euro, IVA esclusa</p>
-            <p>Sito con funzioni su misura: da 1.600 €<br>Sito: da 400 €<br>SEO: 700 €, una volta<br>Meta ads: da 400 € al mese<br>Logo: 120 €<br>Catalogo: 40 € a pagina</p>
-          </div>
           <div class="side-block">
             <p class="side-h">Vedi anche</p>
             <ul class="side-list">

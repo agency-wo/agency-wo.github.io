@@ -617,7 +617,7 @@ PAGES = [
     # --------------------------------------------------------------- PRICES --
     {
         "url": "/prices/",
-     "src": "1d88adb1",
+     "src": "3e25dd58",
         "nav": "Prezzi",
         "title": "Prezzi 2027: siti web, SEO, loghi, cataloghi",
         "description": "I prezzi del 2027, in euro: siti web da 400 €, con funzioni su "
@@ -626,38 +626,61 @@ PAGES = [
         "og_desc": "Siti web da 400 €, SEO 700 € una tantum, Meta ads da 400 € al "
              "mese, un logo 120 €.",
         "h1": "Quanto costano siti, SEO, loghi e cataloghi nel 2027.",
-        "standfirst": "Qui è tutto in euro, IVA esclusa. Accanto a ogni prezzo c'è "
-             "quello che compri.",
-        "blocks": [("lead",
-               "Un sito con funzioni fatte per il tuo mestiere parte da 1.600 "
-               "€, uno semplice da 400 €. La SEO costa 700 €, una volta sola. "
-               "Le Meta ads partono da 400 € al mese, un logo costa 120 € e un "
-               "catalogo 40 € a pagina."),
-              ("h2",
-               "Quanto costa un sito web?"),
-              ("p",
-               "I tipi di sito sono tre, e il più grande viene per primo. A "
-               "far passare da uno all'altro sono le funzioni su misura, poi "
-               "le lingue, poi le pagine. La cifra esatta è per iscritto prima "
-               "di cominciare."),
-              ("ledger",
-               [("Da 1.600 €",
-                 "Funzioni fatte per il tuo mestiere, fino a tre lingue: un "
-                 "pannello sul telefono, richieste di prenotazione, una "
-                 "ricerca con filtri, una mappa, un calcolatore, un magazzino "
-                 "che segue il bancone."),
-                ("Da 800 €",
-                 "Una pagina per ogni servizio o prodotto, e più di una "
-                 "lingua. Albanese, italiano e inglese sono scritti ognuno per "
-                 "chi cerca in quella lingua."),
-                ("Da 400 €",
-                 "Circa cinque pagine in una lingua: cosa vendi, dove sei, "
-                 "quando sei aperto, e un pulsante che apre WhatsApp.")]),
-              ("p",
-               "Un programma che gestisce il bancone dietro al sito è <a "
-               "href=\"/systems/\">software su misura</a>, e ha un preventivo "
-               "suo."),
-              ("h2",
+        "standfirst": "Qui è tutto in euro. Scegli cosa ti serve e il prezzo si somma "
+             "mentre scegli.",
+        "board": {"h": "Cosa ti serve?",
+              "site_h": "Un sito web",
+              "tiers": [("Un sito semplice",
+                         "Circa cinque pagine in una lingua: cosa vendi, dove "
+                         "sei, quando sei aperto, e un pulsante che apre "
+                         "WhatsApp.",
+                         []),
+                        ("Più pagine o più lingue",
+                         "Una pagina per ogni servizio o prodotto. Albanese, "
+                         "italiano e inglese sono scritti ognuno per chi cerca "
+                         "in quella lingua.",
+                         []),
+                        ("Fatto per il tuo mestiere",
+                         "Fino a tre lingue, con funzioni costruite su come "
+                         "lavori:",
+                         ["un pannello sul telefono",
+                          "richieste di prenotazione",
+                          "una ricerca con filtri",
+                          "una mappa o un calcolatore",
+                          "un magazzino che segue il bancone"])],
+              "none": "Nessun sito",
+              "add_h": "Da aggiungere",
+              "adds": [("SEO",
+                        "una volta",
+                        "I difetti del sito, quello che dice ogni pagina, e la "
+                        "tua scheda Google."),
+                       ("Un logo",
+                        "",
+                        "File vettoriali per la stampa, e una versione piccola "
+                        "per la scheda del browser."),
+                       ("Un catalogo",
+                        "a pagina",
+                        "Impaginato dal tuo elenco prodotti e dalle tue foto, "
+                        "per il tipografo e per il telefono."),
+                       ("Meta ads",
+                        "al mese",
+                        "La gestione. Il budget va da te a Meta e non passa "
+                        "mai da noi.")],
+              "from": "da",
+              "pages": "{n} pagine",
+              "pages_l": "Numero di pagine",
+              "sum_h": "Il tuo progetto",
+              "empty": "Ancora niente.",
+              "total": "Da {n}",
+              "month": "e da {n} al mese",
+              "month_only": "Da {n} al mese",
+              "note": "La cifra esatta è per iscritto prima che inizi il "
+                      "lavoro.",
+              "wa": "Mandalo su WhatsApp",
+              "mail": "oppure per email",
+              "hi": "Ciao minarank studio, vorrei un prezzo per:",
+              "subject": "Prezzo per un progetto"},
+        "blocks": [("h2",
                "Cosa c'è in ogni prezzo?"),
               ("ul",
                ["<strong>La cifra per iscritto</strong> prima che inizi il "
@@ -667,7 +690,8 @@ PAGES = [
                 "quarto giro ha un prezzo prima che lo cominciamo.",
                 "<strong>Nessun canone mensile</strong> per il sito. Il "
                 "dominio si rinnova una volta l'anno.",
-                "<strong>È tua proprietà.</strong> Il dominio, il codice e i contenuti sono tuoi."]),
+                "<strong>È tua proprietà.</strong> Il dominio, il codice e i "
+                "contenuti sono tuoi."]),
               ("h2",
                "Cosa ci mandi tu?"),
               ("p",
@@ -723,11 +747,6 @@ PAGES = [
                "Non si ripete ogni mese. Pagine nuove e altri testi hanno un "
                "preventivo quando li vuoi."),
               ("h2",
-               "Quanto costano le Meta ads?"),
-              ("p",
-               "Gestirle parte da 400 € al mese. Quello che paghi a Meta è il "
-               "tuo budget: va da te a Meta e non passa mai da noi."),
-              ("h2",
                "Quanto costa un logo?"),
               ("p",
                "Un logo costa 120 €. Ricevi i file vettoriali, nitidi in "
@@ -766,8 +785,6 @@ PAGES = [
               ("Quando so il prezzo esatto?",
                "Prima di cominciare. Il piano e la cifra arrivano insieme su "
                "una pagina, e partiamo quando hai detto di sì a tutti e due."),
-              ("L'IVA è compresa?",
-               "No. I prezzi sono IVA esclusa."),
               ("Un'altra lingua fa salire il prezzo?",
                "Sì. Ogni lingua è scritta, non passata in un traduttore, e "
                "ognuna ha le sue pagine che Google può trovare."),
@@ -776,12 +793,7 @@ PAGES = [
                "seconda lingua, un pannello o una richiesta di prenotazione, e "
                "allora paghi quello che si aggiunge.")],
         "aside": ("In sintesi",
-              [("Prezzi in euro, IVA esclusa",
-                [("p",
-                  "Sito con funzioni su misura: da 1.600 €<br>Sito: da 400 "
-                  "€<br>SEO: 700 €, una volta<br>Meta ads: da 400 € al "
-                  "mese<br>Logo: 120 €<br>Catalogo: 40 € a pagina")]),
-               ("Vedi anche",
+              [("Vedi anche",
                 [("links",
                   [("/blog/what-a-website-costs-in-albania/",
                     "Cosa sposta il prezzo di un sito"),

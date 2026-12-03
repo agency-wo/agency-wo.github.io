@@ -34,6 +34,7 @@
   <link rel="stylesheet" href="/css/tokens.css?v=96ddd9bd">
   <link rel="stylesheet" href="/css/fonts.css?v=be58daa6">
   <link rel="stylesheet" href="/css/main.css?v=c5bf7d1a">
+  <link rel="stylesheet" href="/css/prices.css?v=ba46195b">
 
 
   <script type="application/ld+json">
@@ -124,35 +125,101 @@
           <span aria-current="page">Çmimet</span>
         </nav>
         <h1 class="page-title">Sa kushtojnë faqet e internetit, SEO, logot dhe katalogët në 2027.</h1>
-        <p class="standfirst">Këtu gjithçka është në euro dhe pa TVSH. Pranë çdo çmimi është shkruar çfarë merr.</p>
+        <p class="standfirst">Këtu gjithçka është në euro. Zgjidh çfarë të duhet dhe çmimi mblidhet teksa zgjedh.</p>
       </header>
     </div>
     </div>
 
     <div class="wrap">
 
+      <div class="pb" id="build" data-pb data-money="{n} €" data-sep="." data-from="nga" data-pages="{n} faqe" data-total="Nga {n}" data-month="dhe nga {n} në muaj" data-month-only="Nga {n} në muaj" data-empty="Ende asgjë." data-hi="Përshëndetje minarank studio, dua një çmim për:" data-subject="Çmim për një projekt" data-see="Projekti yt">
+        <h2>Çfarë të duhet?</h2>
+        <div class="pb-grid">
+          <div class="pb-pick">
+            <fieldset>
+              <legend id="pb-site-h">Një faqe interneti</legend>
+              <div class="pb-stairs">
+                <label class="pb-step" for="pb-s1" data-cost="400" data-from="1">
+                  <input id="pb-s1" type="radio" name="pb-site" aria-describedby="pb-s1-d">
+                  <span class="pb-from">nga</span>
+                  <span class="pb-price">400 €</span>
+                  <span class="pb-name">Një faqe e thjeshtë</span>
+                  <span class="pb-text" id="pb-s1-d">Rreth pesë nënfaqe në një gjuhë: çfarë shet, ku je, kur je hapur, dhe një buton që hap WhatsApp-in.</span>
+                </label>
+                <label class="pb-step" for="pb-s2" data-cost="800" data-from="1">
+                  <input id="pb-s2" type="radio" name="pb-site" aria-describedby="pb-s2-d">
+                  <span class="pb-from">nga</span>
+                  <span class="pb-price">800 €</span>
+                  <span class="pb-name">Më shumë nënfaqe ose gjuhë</span>
+                  <span class="pb-text" id="pb-s2-d">Një faqe për çdo shërbim ose produkt. Shqipja, italishtja e anglishtja shkruhen secila për ata që kërkojnë në atë gjuhë.</span>
+                </label>
+                <label class="pb-step" for="pb-s3" data-cost="1600" data-from="1">
+                  <input id="pb-s3" type="radio" name="pb-site" aria-describedby="pb-s3-d" checked>
+                  <span class="pb-from">nga</span>
+                  <span class="pb-price">1.600 €</span>
+                  <span class="pb-name">E bërë për zanatin tënd</span>
+                  <span class="pb-text" id="pb-s3-d">Deri në tri gjuhë, me funksione të ndërtuara sipas punës sate:</span>
+                  <span class="pb-li">një panel në telefon</span>
+                  <span class="pb-li">kërkesa rezervimi</span>
+                  <span class="pb-li">kërkim me filtra</span>
+                  <span class="pb-li">një hartë ose një llogaritës</span>
+                  <span class="pb-li">gjendje që ndjek banakun</span>
+                </label>
+              </div>
+              <label class="pb-none" for="pb-s0"><input id="pb-s0" type="radio" name="pb-site" aria-describedby="pb-site-h">Pa faqe interneti</label>
+            </fieldset>
+            <fieldset>
+              <legend>Shto</legend>
+              <div class="pb-row">
+                <label class="pb-add" for="pb-a1" data-cost="700" data-per="once">
+                  <input id="pb-a1" type="checkbox" aria-describedby="pb-a1-d">
+                  <span><span class="pb-name">SEO</span><span class="pb-text" id="pb-a1-d">Difektet e faqes, çfarë thotë çdo nënfaqe, dhe profili yt i Google.</span></span>
+                  <span class="pb-cost"><span class="pb-price">700 €</span><span class="pb-unit">një herë</span></span>
+                </label>
+              </div>
+              <div class="pb-row">
+                <label class="pb-add" for="pb-a2" data-cost="120" data-per="once">
+                  <input id="pb-a2" type="checkbox" aria-describedby="pb-a2-d">
+                  <span><span class="pb-name">Një logo</span><span class="pb-text" id="pb-a2-d">Skedarë vektorialë për shtyp, dhe një version i vogël për skedën e shfletuesit.</span></span>
+                  <span class="pb-cost"><span class="pb-price">120 €</span></span>
+                </label>
+              </div>
+              <div class="pb-row">
+                <label class="pb-add" for="pb-a3" data-cost="40" data-per="page">
+                  <input id="pb-a3" type="checkbox" aria-describedby="pb-a3-d">
+                  <span><span class="pb-name">Një katalog</span><span class="pb-text" id="pb-a3-d">I faqosur nga lista e produkteve dhe fotot e tua, për shtypshkronjën dhe për telefonin.</span></span>
+                  <span class="pb-cost"><span class="pb-price">40 €</span><span class="pb-unit">për faqe</span></span>
+                </label>
+                <div class="pb-range">
+                  <label for="pb-pages">Numri i faqeve</label>
+                  <input id="pb-pages" type="range" aria-describedby="pb-pages-n" min="4" max="80" step="2" value="12">
+                  <output id="pb-pages-n" for="pb-pages">12 faqe</output>
+                </div>
+              </div>
+              <div class="pb-row">
+                <label class="pb-add" for="pb-a4" data-cost="400" data-per="month" data-from="1">
+                  <input id="pb-a4" type="checkbox" aria-describedby="pb-a4-d">
+                  <span><span class="pb-name">Meta ads</span><span class="pb-text" id="pb-a4-d">Administrimi. Buxheti shkon nga ti te Meta dhe nuk kalon kurrë nga ne.</span></span>
+                  <span class="pb-cost"><span class="pb-from">nga</span> <span class="pb-price">400 €</span><span class="pb-unit">në muaj</span></span>
+                </label>
+              </div>
+            </fieldset>
+          </div>
+          <div class="pb-sum" id="your-project">
+            <p class="pb-sum-h">Projekti yt</p>
+            <ul class="pb-lines"></ul>
+            <p class="pb-total" aria-live="polite"><span class="pb-total-n"></span><span class="pb-total-m"></span></p>
+            <p class="pb-note">Shifra e saktë jepet me shkrim para se të nisë puna.</p>
+            <p class="pb-go"><a class="cta" href="https://wa.me/355675716090?text=P%C3%ABrsh%C3%ABndetje%20minarank%20studio%2C%20dua%20auditimin%20falas.%20Faqja%20ime%20%C3%ABsht%C3%AB%3A%20" target="_blank" rel="noopener noreferrer">Dërgoje në WhatsApp <svg class="arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9L9 3M9 3H4M9 3V8" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></p>
+            <p class="pb-mail"><a href="mailto:info@minarankstudio.com">ose me email</a></p>
+          </div>
+        </div>
+        <a class="pb-bar" href="#your-project"><b></b><span></span></a>
+      </div>
+      <script src="/js/prices.js?v=f47d07ac" defer></script>
+
       <div class="grid">
         <div class="prose">
-          <p class="lead">Një faqe interneti me funksione të bëra për zanatin tënd nis nga 1.600 €, dhe një e thjeshtë nga 400 €. SEO kushton 700 €, vetëm një herë. Meta ads nisin nga 400 € në muaj, një logo kushton 120 € dhe një katalog 40 € për çdo faqe të tij.</p>
-
-          <h2 id="s-what-does-a-website-cost">Sa kushton një faqe interneti nga ne?</h2>
-          <p>Llojet e faqeve janë tri, dhe më e madhja vjen e para. Nga njëra te tjetra të çojnë funksionet me porosi, pastaj gjuhët, pastaj nënfaqet. Shifra e saktë jepet me shkrim para se të nisë puna.</p>
-          <ol class="ledger" data-reveal-group>
-            <li>
-              <h3 id="h-from-1-600">Nga 1.600 €</h3>
-              <p>Funksione të bëra për zanatin tënd, deri në tri gjuhë: një panel në telefon, kërkesa rezervimi, kërkim me filtra, një hartë, një llogaritës, gjendje që ndjek banakun.</p>
-            </li>
-            <li>
-              <h3 id="h-from-800">Nga 800 €</h3>
-              <p>Një faqe për çdo shërbim ose produkt, dhe më shumë se një gjuhë. Shqipja, italishtja e anglishtja shkruhen secila për ata që kërkojnë në atë gjuhë.</p>
-            </li>
-            <li>
-              <h3 id="h-from-400">Nga 400 €</h3>
-              <p>Rreth pesë nënfaqe në një gjuhë: çfarë shet, ku je, kur je hapur, dhe një buton që hap WhatsApp-in.</p>
-            </li>
-          </ol>
-          <p>Një program që drejton banakun pas faqes është <a href="/sq/systems/">software me porosi</a>, dhe ka ofertën e vet.</p>
-
           <h2 id="s-what-is-in-every-price">Çfarë përfshin çdo çmim?</h2>
           <ul>
             <li><strong>Shifra me shkrim</strong> para se të nisë puna.</li>
@@ -187,9 +254,6 @@
           <p>SEO kushton 700 €, vetëm një herë. Përfshin difektet e faqes, çfarë thotë çdo nënfaqe, dhe profilin tënd të Google me kategoritë, shërbimet, oraret dhe fotot. <a href="/sq/seo/">Si bëhet ajo punë</a> ka faqen e vet.</p>
           <p>Nuk përsëritet çdo muaj. Faqet e reja dhe tekstet e tjera marrin ofertë kur i do.</p>
 
-          <h2 id="s-what-do-meta-ads-cost">Sa kushtojnë Meta ads?</h2>
-          <p>Administrimi nis nga 400 € në muaj. Ajo që i paguan Metas është buxheti yt: shkon nga ti te Meta dhe nuk kalon kurrë nga ne.</p>
-
           <h2 id="s-what-does-a-logo-cost">Sa kushton një logo?</h2>
           <p>Një logo kushton 120 €. Merr skedarë vektorialë, që shtypen qartë në çdo madhësi, dhe një version më të vogël që mbetet i lexueshëm në skedën e shfletuesit. <a href="/sq/blog/what-a-small-business-logo-has-to-do/">Provat që duhet të kalojë një logo</a> janë shkruar të plota, me tri që i kemi vizatuar ne.</p>
 
@@ -216,10 +280,6 @@
               <p>Para se të fillojmë. Plani dhe shifra vijnë bashkë në një faqe, dhe nisim kur t'u kesh thënë po të dyjave.</p>
             </div>
             <div class="faq-item">
-              <h3 class="faq-q" id="q-is-vat-included">A përfshihet TVSH-ja?</h3>
-              <p>Jo. Çmimet janë pa TVSH.</p>
-            </div>
-            <div class="faq-item">
               <h3 class="faq-q" id="q-does-another-language-add-to-the-price">A e rrit çmimin një gjuhë tjetër?</h3>
               <p>Po. Çdo gjuhë shkruhet, nuk kalohet në përkthyes automatik, dhe secila ka faqet e veta që Google t'i gjejë.</p>
             </div>
@@ -235,22 +295,16 @@
           <nav class="side-block side-toc" aria-labelledby="toc-h">
             <p class="side-h" id="toc-h">Në këtë faqe</p>
             <ul class="side-list">
-              <li><a href="#s-what-does-a-website-cost">Sa kushton një faqe interneti nga ne?</a></li>
               <li><a href="#s-what-is-in-every-price">Çfarë përfshin çdo çmim?</a></li>
               <li><a href="#s-what-do-you-send-us">Çfarë na dërgon ti?</a></li>
               <li><a href="#s-which-custom-features-have-we-already">Cilat funksione me porosi i kemi ndërtuar tashmë?</a></li>
               <li><a href="#s-what-does-seo-cost-from-us">Sa kushton SEO nga ne?</a></li>
-              <li><a href="#s-what-do-meta-ads-cost">Sa kushtojnë Meta ads?</a></li>
               <li><a href="#s-what-does-a-logo-cost">Sa kushton një logo?</a></li>
               <li><a href="#s-what-does-a-catalogue-cost">Sa kushton një katalog?</a></li>
               <li><a href="#s-what-do-we-price-after-looking">Çfarë e çmojmë pasi të kemi parë?</a></li>
               <li><a href="#s-questions-about-the-prices">Pyetje për çmimet</a></li>
             </ul>
           </nav>
-          <div class="side-block">
-            <p class="side-h">Çmimet në euro, pa TVSH</p>
-            <p>Faqe me funksione me porosi: nga 1.600 €<br>Faqe interneti: nga 400 €<br>SEO: 700 €, një herë<br>Meta ads: nga 400 € në muaj<br>Logo: 120 €<br>Katalog: 40 € për faqe</p>
-          </div>
           <div class="side-block">
             <p class="side-h">Shih edhe</p>
             <ul class="side-list">

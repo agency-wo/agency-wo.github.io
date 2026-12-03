@@ -35,6 +35,7 @@
   <link rel="stylesheet" href="/css/tokens.css?v=96ddd9bd">
   <link rel="stylesheet" href="/css/fonts.css?v=be58daa6">
   <link rel="stylesheet" href="/css/main.css?v=c5bf7d1a">
+  <link rel="stylesheet" href="/css/prices.css?v=ba46195b">
 
 
   <script type="application/ld+json">
@@ -125,35 +126,101 @@
           <span aria-current="page">Prices</span>
         </nav>
         <h1 class="page-title">What websites, SEO, logos and catalogues cost in 2027.</h1>
-        <p class="standfirst">Everything here is in euros and without VAT. Next to each price is what it buys.</p>
+        <p class="standfirst">Everything here is in euros. Pick what you need below and the price adds up as you go.</p>
       </header>
     </div>
     </div>
 
     <div class="wrap">
 
+      <div class="pb" id="build" data-pb data-money="€{n}" data-sep="," data-from="from" data-pages="{n} pages" data-total="From {n}" data-month="and from {n} a month" data-month-only="From {n} a month" data-empty="Nothing picked yet." data-hi="Hello minarank studio, I would like a price for:" data-subject="Price for a project" data-see="Your project">
+        <h2>What do you need?</h2>
+        <div class="pb-grid">
+          <div class="pb-pick">
+            <fieldset>
+              <legend id="pb-site-h">A website</legend>
+              <div class="pb-stairs">
+                <label class="pb-step" for="pb-s1" data-cost="400" data-from="1">
+                  <input id="pb-s1" type="radio" name="pb-site" aria-describedby="pb-s1-d">
+                  <span class="pb-from">from</span>
+                  <span class="pb-price">€400</span>
+                  <span class="pb-name">A simple site</span>
+                  <span class="pb-text" id="pb-s1-d">About five pages in one language: what you sell, where you are, when you are open, and a button that opens WhatsApp.</span>
+                </label>
+                <label class="pb-step" for="pb-s2" data-cost="800" data-from="1">
+                  <input id="pb-s2" type="radio" name="pb-site" aria-describedby="pb-s2-d">
+                  <span class="pb-from">from</span>
+                  <span class="pb-price">€800</span>
+                  <span class="pb-name">More pages or languages</span>
+                  <span class="pb-text" id="pb-s2-d">A page of its own for each service or product. Albanian, Italian and English are each written for the people who search in them.</span>
+                </label>
+                <label class="pb-step" for="pb-s3" data-cost="1600" data-from="1">
+                  <input id="pb-s3" type="radio" name="pb-site" aria-describedby="pb-s3-d" checked>
+                  <span class="pb-from">from</span>
+                  <span class="pb-price">€1,600</span>
+                  <span class="pb-name">Made for your trade</span>
+                  <span class="pb-text" id="pb-s3-d">Up to three languages, with features built for how you work:</span>
+                  <span class="pb-li">a panel on your phone</span>
+                  <span class="pb-li">booking requests</span>
+                  <span class="pb-li">search with filters</span>
+                  <span class="pb-li">a map or a calculator</span>
+                  <span class="pb-li">stock that follows the counter</span>
+                </label>
+              </div>
+              <label class="pb-none" for="pb-s0"><input id="pb-s0" type="radio" name="pb-site" aria-describedby="pb-site-h">No website</label>
+            </fieldset>
+            <fieldset>
+              <legend>Add to it</legend>
+              <div class="pb-row">
+                <label class="pb-add" for="pb-a1" data-cost="700" data-per="once">
+                  <input id="pb-a1" type="checkbox" aria-describedby="pb-a1-d">
+                  <span><span class="pb-name">SEO</span><span class="pb-text" id="pb-a1-d">The faults on the site, what each page says, and your Google Business Profile.</span></span>
+                  <span class="pb-cost"><span class="pb-price">€700</span><span class="pb-unit">one time</span></span>
+                </label>
+              </div>
+              <div class="pb-row">
+                <label class="pb-add" for="pb-a2" data-cost="120" data-per="once">
+                  <input id="pb-a2" type="checkbox" aria-describedby="pb-a2-d">
+                  <span><span class="pb-name">A logo</span><span class="pb-text" id="pb-a2-d">Vector files for print, and a small version for a browser tab.</span></span>
+                  <span class="pb-cost"><span class="pb-price">€120</span></span>
+                </label>
+              </div>
+              <div class="pb-row">
+                <label class="pb-add" for="pb-a3" data-cost="40" data-per="page">
+                  <input id="pb-a3" type="checkbox" aria-describedby="pb-a3-d">
+                  <span><span class="pb-name">A catalogue</span><span class="pb-text" id="pb-a3-d">Laid out from your product list and your photographs, for the printer and for phones.</span></span>
+                  <span class="pb-cost"><span class="pb-price">€40</span><span class="pb-unit">a page</span></span>
+                </label>
+                <div class="pb-range">
+                  <label for="pb-pages">Number of pages</label>
+                  <input id="pb-pages" type="range" aria-describedby="pb-pages-n" min="4" max="80" step="2" value="12">
+                  <output id="pb-pages-n" for="pb-pages">12 pages</output>
+                </div>
+              </div>
+              <div class="pb-row">
+                <label class="pb-add" for="pb-a4" data-cost="400" data-per="month" data-from="1">
+                  <input id="pb-a4" type="checkbox" aria-describedby="pb-a4-d">
+                  <span><span class="pb-name">Meta ads</span><span class="pb-text" id="pb-a4-d">Running them. Your budget goes from you to Meta and never passes through us.</span></span>
+                  <span class="pb-cost"><span class="pb-from">from</span> <span class="pb-price">€400</span><span class="pb-unit">a month</span></span>
+                </label>
+              </div>
+            </fieldset>
+          </div>
+          <div class="pb-sum" id="your-project">
+            <p class="pb-sum-h">Your project</p>
+            <ul class="pb-lines"></ul>
+            <p class="pb-total" aria-live="polite"><span class="pb-total-n"></span><span class="pb-total-m"></span></p>
+            <p class="pb-note">The exact figure is in writing before any work starts.</p>
+            <p class="pb-go"><a class="cta" href="https://wa.me/355675716090?text=Hello%20minarank%20studio%2C%20I%20would%20like%20the%20free%20audit.%20My%20website%20is%3A%20" target="_blank" rel="noopener noreferrer">Send it on WhatsApp <svg class="arrow" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9L9 3M9 3H4M9 3V8" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></p>
+            <p class="pb-mail"><a href="mailto:info@minarankstudio.com">or by email</a></p>
+          </div>
+        </div>
+        <a class="pb-bar" href="#your-project"><b></b><span></span></a>
+      </div>
+      <script src="/js/prices.js?v=f47d07ac" defer></script>
+
       <div class="grid">
         <div class="prose">
-          <p class="lead">A website with features made for your trade starts at €1,600, and a simple one at €400. SEO is €700, one time. Meta ads start at €400 a month, a logo is €120 and a catalogue is €40 a page.</p>
-
-          <h2 id="s-what-does-a-website-cost">What does a website cost?</h2>
-          <p>There are three kinds of site, and the largest comes first. What moves a site from one to the next is custom features, then languages, then pages. The exact figure is in writing before any work starts.</p>
-          <ol class="ledger" data-reveal-group>
-            <li>
-              <h3 id="h-from-1-600">From €1,600</h3>
-              <p>Features made for your trade, in up to three languages: a panel on your phone, booking requests, search with filters, a map, a calculator, stock that follows the counter.</p>
-            </li>
-            <li>
-              <h3 id="h-from-800">From €800</h3>
-              <p>A page of its own for each service or product, and more than one language. Albanian, Italian and English are each written for the people who search in them.</p>
-            </li>
-            <li>
-              <h3 id="h-from-400">From €400</h3>
-              <p>About five pages in one language: what you sell, where you are, when you are open, and a button that opens WhatsApp.</p>
-            </li>
-          </ol>
-          <p>A program that runs the counter behind the site is <a href="/systems/">custom software</a>, and it has a quote of its own.</p>
-
           <h2 id="s-what-is-in-every-price">What is in every price?</h2>
           <ul>
             <li><strong>The figure in writing</strong> before any work starts.</li>
@@ -188,9 +255,6 @@
           <p>SEO is €700, one time. It covers the faults on the site, what each page says, and your Google Business Profile with its categories, services, hours and photographs. <a href="/seo/">How that work is done</a> has its own page.</p>
           <p>It does not repeat by the month. New pages and more writing get a quote when you want them.</p>
 
-          <h2 id="s-what-do-meta-ads-cost">What do Meta ads cost?</h2>
-          <p>Running them starts at €400 a month. What you pay Meta is your own budget: it goes from you to Meta and never passes through us.</p>
-
           <h2 id="s-what-does-a-logo-cost">What does a logo cost?</h2>
           <p>A logo costs €120. You get vector files that print sharply at any size, and a smaller version that stays readable in a browser tab. <a href="/blog/what-a-small-business-logo-has-to-do/">The tests a logo has to pass</a> are written out, with three we drew.</p>
 
@@ -217,10 +281,6 @@
               <p>Before we begin. The plan and the figure arrive together on one page, and we start when you have said yes to both.</p>
             </div>
             <div class="faq-item">
-              <h3 class="faq-q" id="q-is-vat-included">Is VAT included?</h3>
-              <p>No. The prices are without VAT.</p>
-            </div>
-            <div class="faq-item">
               <h3 class="faq-q" id="q-does-another-language-add-to-the-price">Does another language add to the price?</h3>
               <p>Yes. Each one is written rather than run through a translator, and each has its own pages for Google to find.</p>
             </div>
@@ -236,22 +296,16 @@
           <nav class="side-block side-toc" aria-labelledby="toc-h">
             <p class="side-h" id="toc-h">On this page</p>
             <ul class="side-list">
-              <li><a href="#s-what-does-a-website-cost">What does a website cost?</a></li>
               <li><a href="#s-what-is-in-every-price">What is in every price?</a></li>
               <li><a href="#s-what-do-you-send-us">What do you send us?</a></li>
               <li><a href="#s-which-custom-features-have-we-already">Which custom features have we already built?</a></li>
               <li><a href="#s-what-does-seo-cost-from-us">What does SEO cost from us?</a></li>
-              <li><a href="#s-what-do-meta-ads-cost">What do Meta ads cost?</a></li>
               <li><a href="#s-what-does-a-logo-cost">What does a logo cost?</a></li>
               <li><a href="#s-what-does-a-catalogue-cost">What does a catalogue cost?</a></li>
               <li><a href="#s-what-do-we-price-after-looking">What do we price after looking?</a></li>
               <li><a href="#s-questions-about-the-prices">Questions about the prices</a></li>
             </ul>
           </nav>
-          <div class="side-block">
-            <p class="side-h">Prices in euros, without VAT</p>
-            <p>Website with custom features: from €1,600<br>Website: from €400<br>SEO: €700, one time<br>Meta ads: from €400 a month<br>Logo: €120<br>Catalogue: €40 a page</p>
-          </div>
           <div class="side-block">
             <p class="side-h">Also</p>
             <ul class="side-list">

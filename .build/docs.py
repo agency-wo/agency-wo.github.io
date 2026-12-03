@@ -640,11 +640,11 @@ PAGES = [
     },
 
     # --------------------------------------------------------------- PRICES --
-    # The owner's figures for 2027, all in euros and without VAT (2026-12-03): websites from 400
+    # The owner's figures for 2027, all in euros (2026-12-03; VAT is not mentioned, he has none): websites from 400
     # (basic) to from 1,600 (custom features), SEO 700 one time, Meta ads from 400 a month, a
     # catalogue 40 a page. Ours: the middle step of 800 and the logo at 120. Highest first and no
     # upper limit, so nothing says what the largest job was. Rule 25 says where else a figure may
-    # appear. No Offer and no FAQPage node: neither is in Google's Search Gallery for a service.
+    # appear, and gen_docs.PRICES holds the numbers the board adds up. No Offer and no FAQPage node: neither is in Google's Search Gallery for a service.
     {
         "url": "/prices/",
         "nav": "Prices",
@@ -655,37 +655,60 @@ PAGES = [
         "og_desc": "Websites from €400, SEO €700 one time, Meta ads from €400 a "
              "month, a logo €120.",
         "h1": "What websites, SEO, logos and catalogues cost in 2027.",
-        "standfirst": "Everything here is in euros and without VAT. Next to each price "
-             "is what it buys.",
-        "blocks": [("lead",
-               "A website with features made for your trade starts at €1,600, "
-               "and a simple one at €400. SEO is €700, one time. Meta ads "
-               "start at €400 a month, a logo is €120 and a catalogue is €40 a "
-               "page."),
-              ("h2",
-               "What does a website cost?"),
-              ("p",
-               "There are three kinds of site, and the largest comes first. "
-               "What moves a site from one to the next is custom features, "
-               "then languages, then pages. The exact figure is in writing "
-               "before any work starts."),
-              ("ledger",
-               [("From €1,600",
-                 "Features made for your trade, in up to three languages: a "
-                 "panel on your phone, booking requests, search with filters, "
-                 "a map, a calculator, stock that follows the counter."),
-                ("From €800",
-                 "A page of its own for each service or product, and more than "
-                 "one language. Albanian, Italian and English are each written "
-                 "for the people who search in them."),
-                ("From €400",
-                 "About five pages in one language: what you sell, where you "
-                 "are, when you are open, and a button that opens WhatsApp.")]),
-              ("p",
-               "A program that runs the counter behind the site is <a "
-               "href=\"/systems/\">custom software</a>, and it has a quote of "
-               "its own."),
-              ("h2",
+        "standfirst": "Everything here is in euros. Pick what you need below and the "
+             "price adds up as you go.",
+        "board": {"h": "What do you need?",
+              "site_h": "A website",
+              "tiers": [("A simple site",
+                         "About five pages in one language: what you sell, "
+                         "where you are, when you are open, and a button that "
+                         "opens WhatsApp.",
+                         []),
+                        ("More pages or languages",
+                         "A page of its own for each service or product. "
+                         "Albanian, Italian and English are each written for "
+                         "the people who search in them.",
+                         []),
+                        ("Made for your trade",
+                         "Up to three languages, with features built for how "
+                         "you work:",
+                         ["a panel on your phone",
+                          "booking requests",
+                          "search with filters",
+                          "a map or a calculator",
+                          "stock that follows the counter"])],
+              "none": "No website",
+              "add_h": "Add to it",
+              "adds": [("SEO",
+                        "one time",
+                        "The faults on the site, what each page says, and your "
+                        "Google Business Profile."),
+                       ("A logo",
+                        "",
+                        "Vector files for print, and a small version for a "
+                        "browser tab."),
+                       ("A catalogue",
+                        "a page",
+                        "Laid out from your product list and your photographs, "
+                        "for the printer and for phones."),
+                       ("Meta ads",
+                        "a month",
+                        "Running them. Your budget goes from you to Meta and "
+                        "never passes through us.")],
+              "from": "from",
+              "pages": "{n} pages",
+              "pages_l": "Number of pages",
+              "sum_h": "Your project",
+              "empty": "Nothing picked yet.",
+              "total": "From {n}",
+              "month": "and from {n} a month",
+              "month_only": "From {n} a month",
+              "note": "The exact figure is in writing before any work starts.",
+              "wa": "Send it on WhatsApp",
+              "mail": "or by email",
+              "hi": "Hello minarank studio, I would like a price for:",
+              "subject": "Price for a project"},
+        "blocks": [("h2",
                "What is in every price?"),
               ("ul",
                ["<strong>The figure in writing</strong> before any work starts.",
@@ -694,7 +717,8 @@ PAGES = [
                 "a price before we start it.",
                 "<strong>No monthly fee</strong> for the site. The domain "
                 "renews once a year.",
-                "<strong>It is your property.</strong> The domain, the code and the content are yours."]),
+                "<strong>It is your property.</strong> The domain, the code "
+                "and the content are yours."]),
               ("h2",
                "What do you send us?"),
               ("p",
@@ -749,12 +773,6 @@ PAGES = [
                "It does not repeat by the month. New pages and more writing "
                "get a quote when you want them."),
               ("h2",
-               "What do Meta ads cost?"),
-              ("p",
-               "Running them starts at €400 a month. What you pay Meta is your "
-               "own budget: it goes from you to Meta and never passes through "
-               "us."),
-              ("h2",
                "What does a logo cost?"),
               ("p",
                "A logo costs €120. You get vector files that print sharply at "
@@ -791,8 +809,6 @@ PAGES = [
               ("When do I know the exact price?",
                "Before we begin. The plan and the figure arrive together on "
                "one page, and we start when you have said yes to both."),
-              ("Is VAT included?",
-               "No. The prices are without VAT."),
               ("Does another language add to the price?",
                "Yes. Each one is written rather than run through a translator, "
                "and each has its own pages for Google to find."),
@@ -801,12 +817,7 @@ PAGES = [
                "or a booking request later on, and then you pay for what is "
                "added.")],
         "aside": ("At a glance",
-              [("Prices in euros, without VAT",
-                [("p",
-                  "Website with custom features: from €1,600<br>Website: from "
-                  "€400<br>SEO: €700, one time<br>Meta ads: from €400 a "
-                  "month<br>Logo: €120<br>Catalogue: €40 a page")]),
-               ("Also",
+              [("Also",
                 [("links",
                   [("/blog/what-a-website-costs-in-albania/",
                     "What moves a website's price"),
