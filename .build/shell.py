@@ -81,7 +81,11 @@ WORDMARK = "minarank"
 # opposite of the job. Every page derives from this one string, so the local
 # part is a one-line decision and check 50 holds the rest of the repo to it.
 EMAIL = "info@minarankstudio.com"
-WHATSAPP = "355675716090"
+# The owner's Italian mobile since 2026-12-03 ("you can use my italian phone number ...
+# for the website from now on"); it was the Albanian 355675716090, which he cannot
+# answer by call while he is in Italy. Directories and the Business Profile carried
+# the Albanian one on that date (.build/citations.md).
+WHATSAPP = "393522072054"
 # Rule 27 (owner, 2026-10-07): the site names no person and never states how
 # many people work here. There is no founder constant on purpose: a byline, a
 # Person node or a sentence that needs one is the thing the rule forbids, and
@@ -103,6 +107,8 @@ def phone_display():
     against.
     """
     n = WHATSAPP
+    if n.startswith("39"):                      # Italian mobiles: 39 + 3 + 3 + 4
+        return "+%s %s %s %s" % (n[:2], n[2:5], n[5:8], n[8:])
     return "+%s %s %s %s" % (n[:3], n[3:5], n[5:8], n[8:])
 
 # -- sameAs -----------------------------------------------------------------
