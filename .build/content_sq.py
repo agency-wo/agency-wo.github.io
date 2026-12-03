@@ -36,16 +36,14 @@ SERVICES = [
     # ------------------------------------------------------------------ SEO --
     {
         "slug": "seo",
-        "src": "78429d05",
+        "src": "d2d8998c",
         "nav": "SEO",
         "schema_name": "Optimizim për motorët e kërkimit dhe kërkim lokal",
         # 21 characters, 2 fewer than the English.
         "title": "SEO dhe kërkimi lokal në Shqipëri",
-        "h1": "Të të gjejnë ata që ende nuk e dinë emrin tënd.",
+        "h1": "Dyqani yt në hartën e Google, dhe faqja jote në rezultatet poshtë saj.",
         # glossary.TERMS: map listing -> profili në Google.
-        "standfirst": "Dy punë të ndryshme. Profili në Google vendos kush merr "
-                      "telefonatë sot. Rezultatet poshtë vendosin kush "
-                      "gjendet vitin tjetër.",
+        "standfirst": "Profili në Google vendos kush merr telefonatë sot, dhe rezultatet poshtë vendosin kush gjendet vitin tjetër.",
         # 157 characters. Carries all 3 facts gate check 14 looks for on this
         # page: on-page, off-page and the business profile, in the glossary's
         # words.
@@ -172,7 +170,7 @@ SERVICES = [
              "biznese që shesin në Itali."),
         ],
         "fig": "ladder",
-        "sig": {"kind": "proof", "h": "watch.al në Google, qershor deri gusht 2026", "lead": "Para qershorit dyqani nuk kishte faqe interneti. Kjo është Search Console e tij pas profilit, faqes dhe punës mbi faqet.", "caption": "Search Console për watch.al, 2 qershor deri 30 gusht 2026. Me të kuqe klikimet, me gri shfaqjet.", "more": "I gjithë rasti", "phone": {"query": "riparim orësh Durrës", "one": "Harta: profili yt në Google", "two": "Rezultatet: faqja jote", "caption": "Në telefon harta del para çdo faqeje interneti, ndaj profili është zakonisht puna e parë."}},
+        "sig": {"kind": "proof", "h": "watch.al në Google, qershor deri gusht 2026", "lead": "Para qershorit dyqani nuk kishte faqe interneti. Kjo është Search Console e tij pas profilit, faqes dhe punës mbi faqet.", "caption": "Search Console për watch.al, 2 qershor deri 30 gusht 2026.", "more": "I gjithë rasti", "phone": {"query": "riparim orësh Durrës", "one": "Harta: profili yt në Google", "two": "Rezultatet: faqja jote", "caption": "Në telefon harta del para çdo faqeje interneti, ndaj profili është zakonisht puna e parë."}},
         "side_note": ("Afate të ndershme",
                       "Rregullime teknike: javë. Një faqe e re që konkurron "
                       "për fraza tregtare: 6 deri 12 muaj. Më mirë e humbim "
@@ -188,7 +186,7 @@ SERVICES = [
     # ------------------------------------------------------------------ GEO --
     {
         "slug": "geo",
-        "src": "4d57c3d4",
+        "src": "63949871",
         # glossary.TERMS: AI search -> kërkimi me AI. Matches
         # chrome_sq.FOOT_LABELS[0][1] exactly.
         "nav": "Kërkimi me AI",
@@ -198,10 +196,8 @@ SERVICES = [
         # 2026-10-23. No Albanian ChatGPT query shows in the export yet; this is
         # parity, not measured demand.
         "title": "ChatGPT dhe kërkimi me AI në Shqipëri",
-        "h1": "Bëhu një nga 3 bizneset që përmend përgjigjja.",
-        "standfirst": "Pyet ChatGPT për një dyqan riparimi orësh në Durrës dhe "
-                      "të përmend dy ose tre. Të jesh një prej tyre nuk është "
-                      "fat.",
+        "h1": "Biznesi yt i përmendur kur dikush pyet ChatGPT, Perplexity ose Google.",
+        "standfirst": "Pyet ChatGPT për një dyqan riparimi orësh në Durrës dhe të përmend dy ose tre. Kjo faqe tregon si bëhet një biznes një prej tyre.",
         # 144 characters.
         "description": "Kërkimi me AI, i shitur edhe si GEO, AIO ose AEO. Të "
                        "bëhesh një nga pak bizneset që një asistent përmend kur "
@@ -343,7 +339,7 @@ SERVICES = [
     # ---------------------------------------------------------- WEB DESIGN --
     {
         "slug": "web-design",
-        "src": "63ac55b7",
+        "src": "283ef7d9",
         "nav": "Faqe interneti",
         "schema_name": "Dizajn dhe zhvillim faqesh interneti",
         # 33 characters. National, because sq/blog/web-design-tirana already
@@ -355,9 +351,8 @@ SERVICES = [
         # pages do not touch. "faqe interneti tirane", the bigger query at 41,
         # stays with the Tirana page that was written for it.
         "title": "Dizajn faqe interneti në Shqipëri",
-        "h1": "Një faqe që hapet para se klienti të heqë dorë.",
-        "standfirst": "Je brenda shembullit. Çdo pohim i kësaj faqeje mund të "
-                      "kontrollohet në këtë faqe, për rreth 30 sekonda.",
+        "h1": "Faqe interneti në shqip, italisht dhe anglisht që hapen shpejt në telefon.",
+        "standfirst": "Çdo pohim i kësaj faqeje mund të kontrollohet në këtë faqe, për rreth 30 sekonda.",
         # 152 characters, down from 165, which overflowed the snippet. Carries
         # "dizajn faqe interneti" and both cities.
         "description": "Dizajn faqe interneti për biznese të vogla në Tiranë "
@@ -480,16 +475,14 @@ SERVICES = [
     # ------------------------------------------------------------ META ADS --
     {
         "slug": "meta-ads",
-        "src": "d1a85845",
+        "src": "f5f2187d",
         # In glossary.KEEP_ENGLISH, and identical in all 3 languages.
         "nav": "Meta ads",
         "schema_name": "Reklamim në Meta",
         # 33 characters.
         "title": "Reklama Facebook dhe Instagram në Shqipëri",
-        "h1": "Merr klientë këtë javë.",
-        "standfirst": "Rrjetet sociale me pagesë janë mënyra më e shpejtë për "
-                      "të kuptuar nëse oferta jote funksionon, dhe mënyra më e "
-                      "shpejtë për të shpenzuar para duke provuar se jo.",
+        "h1": "Reklama në Facebook dhe Instagram, me buxhetin të paguar drejt te Meta.",
+        "standfirst": "Rrjetet sociale me pagesë janë mënyra më e shpejtë për të kuptuar nëse oferta jote shet. Reklamat i drejtojmë ne, dhe buxheti shkon nga ti te Meta.",
         # 121 characters. Rule 25: no minimum budget is published here or
         # anywhere else on the page.
         "description": "Reklamim në Facebook dhe Instagram për biznese të "

@@ -386,7 +386,9 @@ def render(lang):
     stats = NL.join(f'              <li><span class="stat-n">{l10n.dec(n, lang)}</span>' + NL +
                     f'                <span class="stat-l">{fill(label, lang)}</span></li>'
                     for n, label in stats_rows)
-    chart = growth_chart(lang, (fill(stats_rows[0][1], lang), fill(stats_rows[1][1], lang)))
+    # No legend since 2026-12-04: the two figures above the chart carry its colours
+    # (css: .proof .stat-l::before), and the dates now sit under the axis.
+    chart = growth_chart(lang)
     marks = NL.join(shell.client_mark(c) for c in clients)
 
     # The section these sit in asks "Want to see proof of our work?" and used to

@@ -620,7 +620,7 @@
   /* 2026-12-03: the same for the modules that carry their own action (the fresh
      review found the button sitting on them at 390px): the builders' WhatsApp
      buttons, the budget band's, the price steps and the assistants' links. */
-  var waAway = document.querySelectorAll("#audit-form, .tb-go, .bd-go, .steps, .aiq-go, .hero-act");
+  var waAway = document.querySelectorAll("#audit-form, .tb-go, .bd-go, .side-budget, .steps, .aiq-go, .hero-act");
   var waBtn = document.querySelector(".wa");
   if (waAway.length && waBtn && "IntersectionObserver" in window) {
     var waOn = [];

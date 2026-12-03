@@ -1628,6 +1628,7 @@ button.btn:disabled:hover { background: none; color: var(--ink); }
 .band-cta { display: inline-flex; align-items: center; font-weight: 700;
   font-size: var(--fs-lead); line-height: 1; text-decoration: none;
   padding: 0.85em 1.3em; background: var(--paper); color: var(--ink);
+  border-radius: 999px;   /* a pill, the owner's rule for buttons (2026-12-04) */
   transition: background 160ms ease, color 160ms ease; }
 .band-cta:hover { background: var(--red); color: var(--paper); }
 
@@ -1914,3 +1915,9 @@ button.btn:disabled:hover { background: none; color: var(--ink); }
   .hero-says.is-rotating .say { transition: opacity 420ms var(--ease-reveal), visibility 420ms; }
   .hero-says.is-rotating .say[data-off] { opacity: 0; }
 }
+
+/* The home chart's legend went on 2026-12-04, when the dates went under its axis: the
+   two figures above it carry its colours instead, red for clicks, grey for times shown. */
+.proof .stat-l { display: flex; align-items: center; gap: 10px; }
+.proof .stat-l::before { content: ""; flex: none; width: 22px; height: 4px; background: var(--red); }
+.proof .stat-strip li + li .stat-l::before { background: var(--slate); }

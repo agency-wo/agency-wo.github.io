@@ -34,17 +34,15 @@ SERVICES = [
     # ------------------------------------------------------------------ SEO --
     {
         "slug": "seo",
-        "src": "78429d05",
+        "src": "d2d8998c",
         "nav": "SEO",
         "schema_name": "Ottimizzazione per i motori di ricerca e ricerca locale",
         # 23 characters, the same as the English, and 41 with the suffix
         # shell.head appends.
         "title": "SEO e ricerca locale in Italia e Albania",
-        "h1": "Fatti trovare da chi non conosce ancora il tuo nome.",
+        "h1": "Il tuo negozio sulla mappa di Google, e il tuo sito nei risultati sotto.",
         # glossary.TERMS: map listing -> scheda Google.
-        "standfirst": "Due lavori diversi. La scheda Google decide chi riceve "
-                      "una telefonata oggi. I risultati sotto decidono chi si "
-                      "fa trovare l'anno prossimo.",
+        "standfirst": "La scheda Google decide chi riceve una telefonata oggi, e i risultati sotto decidono chi si fa trovare l'anno prossimo.",
         # 170 characters. Carries all 3 facts gate check 14 looks for on this
         # page: on-page, off-page and the business profile, in the glossary's
         # words.
@@ -185,7 +183,7 @@ SERVICES = [
              "per chi vende in Italia."),
         ],
         "fig": "ladder",
-        "sig": {"kind": "proof", "h": "watch.al su Google, da giugno ad agosto 2026", "lead": "Prima di giugno il negozio non aveva un sito. Questa è la sua Search Console dopo la scheda, il sito e il lavoro sulle pagine.", "caption": "Search Console di watch.al, dal 2 giugno al 30 agosto 2026. In rosso i clic, in grigio le visualizzazioni.", "more": "Il caso completo", "phone": {"query": "riparazione orologi Durazzo", "one": "La mappa: la tua scheda Google", "two": "I risultati: il tuo sito", "caption": "Sul telefono la mappa arriva prima di qualsiasi sito, quindi di solito la scheda è il primo lavoro."}},
+        "sig": {"kind": "proof", "h": "watch.al su Google, da giugno ad agosto 2026", "lead": "Prima di giugno il negozio non aveva un sito. Questa è la sua Search Console dopo la scheda, il sito e il lavoro sulle pagine.", "caption": "Search Console di watch.al, dal 2 giugno al 30 agosto 2026.", "more": "Il caso completo", "phone": {"query": "riparazione orologi Durazzo", "one": "La mappa: la tua scheda Google", "two": "I risultati: il tuo sito", "caption": "Sul telefono la mappa arriva prima di qualsiasi sito, quindi di solito la scheda è il primo lavoro."}},
         "side_note": ("Tempi onesti",
                       "Correzioni tecniche: settimane. Un sito nuovo che "
                       "compete su frasi commerciali: da 6 a 12 mesi. "
@@ -201,7 +199,7 @@ SERVICES = [
     # ------------------------------------------------------------------ GEO --
     {
         "slug": "geo",
-        "src": "4d57c3d4",
+        "src": "63949871",
         # glossary.TERMS: AI search -> ricerca AI, and glossary.BANNED fails on
         # "IA", which reads as a translation artefact to the people who buy
         # this. Matches chrome_it.FOOT_LABELS[0][1] exactly.
@@ -211,10 +209,8 @@ SERVICES = [
         # 39 characters. "come comparire su chatgpt" is the Italian query, 15
         # impressions at zero clicks, so the title now carries its own words.
         "title": "Comparire su ChatGPT e nella ricerca AI",
-        "h1": "Sii una delle 3 attività che la risposta nomina.",
-        "standfirst": "Chiedi a ChatGPT un negozio di riparazione orologi a "
-                      "Durazzo e te ne nomina due o tre. Essere uno di quelli "
-                      "non è fortuna.",
+        "h1": "La tua attività nominata quando qualcuno chiede a ChatGPT, Perplexity o Google.",
+        "standfirst": "Chiedi a ChatGPT un negozio di riparazione orologi a Durazzo e te ne nomina due o tre. Questa pagina spiega come un'attività diventa una di quelle.",
         # 149 characters.
         "description": "Ricerca AI, venduta anche come GEO, AIO o AEO. "
                        "Diventare una delle poche attività che un assistente "
@@ -363,7 +359,7 @@ SERVICES = [
     # ---------------------------------------------------------- WEB DESIGN --
     {
         "slug": "web-design",
-        "src": "63ac55b7",
+        "src": "283ef7d9",
         "nav": "Siti web",
         "schema_name": "Progettazione e sviluppo di siti web",
         # 28 characters. National, for the reason the English gives: Durazzo,
@@ -372,10 +368,8 @@ SERVICES = [
         # that prompted the change still holds, the old 52-character title
         # rendered at 70 and was cut, but the fix is brevity, not cities.
         "title": "Siti web in Italia e Albania",
-        "h1": "Un sito che si carica prima che il cliente rinunci.",
-        "standfirst": "Sei dentro l'esempio. Ogni affermazione di questa "
-                      "pagina si può verificare su questa pagina, in circa 30 "
-                      "secondi.",
+        "h1": "Siti in albanese, italiano e inglese che si caricano veloci sul telefono.",
+        "standfirst": "Ogni affermazione di questa pagina si può verificare su questa pagina, in circa 30 secondi.",
         # 139 characters. Mirrors the English, which gained the cities on
         # 2026-10-23.
         "description": "Siti per piccole attività a Durazzo, Tirana e in "
@@ -500,17 +494,15 @@ SERVICES = [
     # ------------------------------------------------------------ META ADS --
     {
         "slug": "meta-ads",
-        "src": "d1a85845",
+        "src": "f5f2187d",
         # In glossary.KEEP_ENGLISH, and identical in all 3 languages.
         "nav": "Meta ads",
         "schema_name": "Pubblicità su Meta",
         # 31 characters.
         # 38 characters, 56 rendered. Was 47 and rendered at 66, so it was cut.
         "title": "Annunci Facebook e Instagram in Italia",
-        "h1": "Prendi clienti questa settimana.",
-        "standfirst": "Il social a pagamento è il modo più rapido per scoprire "
-                      "se la tua offerta funziona, e il modo più rapido per "
-                      "spendere soldi dimostrando che non funziona.",
+        "h1": "Annunci su Facebook e Instagram, con il budget pagato direttamente a Meta.",
+        "standfirst": "Il social a pagamento è il modo più rapido per capire se la tua offerta vende. Gli annunci li gestiamo noi, e il budget va da te a Meta.",
         # 125 characters. Rule 25: no minimum budget is published here or
         # anywhere else on the page.
         "description": "Pubblicità su Facebook e Instagram per piccole "

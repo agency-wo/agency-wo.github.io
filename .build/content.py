@@ -25,9 +25,8 @@ SERVICES = [
         "nav": "SEO",
         "schema_name": "Search engine optimisation and local search",
         "title": "SEO and local search in Albania",
-        "h1": "Get found by people who don't know your name yet.",
-        "standfirst": "Two different jobs. The map listing decides who gets phoned "
-                      "today. The results underneath decide who gets found next year.",
+        "h1": "Your shop on the Google map, and your site in the results under it.",
+        "standfirst": "The map listing decides who gets phoned today, and the results underneath decide who gets found next year.",
         # 158 characters, down from 164, which overflowed the snippet.
         "description": "SEO and local search for small businesses: your Google "
                        "Business Profile, on-page work on the site, and off-page work "
@@ -131,7 +130,7 @@ SERVICES = [
              "into Italy."),
         ],
         "fig": "ladder",
-        "sig": {"kind": "proof", "h": "watch.al on Google, June to August 2026", "lead": "The shop had no website before June. This is its Search Console after the listing, the site and the work on its pages.", "caption": "Search Console for watch.al, 2 June to 30 August 2026. Red: clicks. Grey: times shown.", "more": "The whole case", "phone": {"query": "watch repair Durres", "one": "The map: your Google Business Profile", "two": "The results: your website", "caption": "On a phone the map comes before any website, so the profile is usually the first job."}},
+        "sig": {"kind": "proof", "h": "watch.al on Google, June to August 2026", "lead": "The shop had no website before June. This is its Search Console after the listing, the site and the work on its pages.", "caption": "Search Console for watch.al, 2 June to 30 August 2026.", "more": "The whole case", "phone": {"query": "watch repair Durres", "one": "The map: your Google Business Profile", "two": "The results: your website", "caption": "On a phone the map comes before any website, so the profile is usually the first job."}},
         "side_note": ("Honest timeline",
                       "Technical fixes: weeks. A new site competing on commercial "
                       "phrases: 6 to 12 months. We'd rather lose the job than agree to "
@@ -152,9 +151,8 @@ SERVICES = [
         # at zero clicks. GEO and AIO stay in the description, where somebody who
         # already knows the jargon will still find them.
         "title": "Appear on ChatGPT: AI search in Albania",
-        "h1": "Be one of the 3 businesses the answer names.",
-        "standfirst": "Ask ChatGPT for a watch repair shop in Durres and it names two "
-                      "or three. Being one of them isn't luck.",
+        "h1": "Your business named when someone asks ChatGPT, Perplexity or Google.",
+        "standfirst": "Ask ChatGPT for a watch repair shop in Durres and it names two or three. This page is about how a business becomes one of them.",
         "description": "AI search, also sold as GEO, AIO or AEO. Becoming one of "
                        "the few businesses an assistant names when a customer asks "
                        "it for a recommendation.",
@@ -296,9 +294,8 @@ SERVICES = [
         # Nothing was being truncated either: the old title rendered at 58
         # against a 60 budget.
         "title": "Web design in Albania and Italy",
-        "h1": "A site that loads before your customer gives up.",
-        "standfirst": "You're standing inside the example. Every claim on this page "
-                      "can be checked on this page, in about 30 seconds.",
+        "h1": "Websites in Albanian, Italian and English that load fast on a phone.",
+        "standfirst": "Every claim on this page can be checked on this page, in about 30 seconds.",
         # 152 characters.
         "description": "Websites for small businesses in Durres and Tirana: fast, "
                        "clear, readable by machines, usually in three languages. "
@@ -408,9 +405,8 @@ SERVICES = [
         "nav": "Meta ads",
         "schema_name": "Meta advertising",
         "title": "Facebook and Instagram ads in Albania",
-        "h1": "Get customers this week.",
-        "standfirst": "Paid social is the fastest way to find out whether your offer "
-                      "works, and the fastest way to spend money proving it doesn't.",
+        "h1": "Facebook and Instagram ads, with your budget paid straight to Meta.",
+        "standfirst": "Paid social is the fastest way to learn whether your offer sells. We run the ads, and the budget goes from you to Meta.",
         "description": "Facebook and Instagram advertising for small businesses. A flat "
                        "monthly fee, never a percentage of what you spend.",
         "og_desc": "A flat fee, never a percentage of your budget.",

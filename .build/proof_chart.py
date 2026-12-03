@@ -47,6 +47,11 @@ TALL_H, TALL_PB = 920, 640
 KEYS = {396: (296, 354), 920: (720, 810)}
 
 
+# The four dates under the axis, as each language writes a short date.
+DATES = {"en": ("2 Jun", "1 Jul", "1 Aug", "30 Aug"), "it": ("2 giu", "1 lug", "1 ago", "30 ago"),
+         "sq": ("2 qer", "1 korr", "1 gush", "30 gush")}
+
+
 def _path(vals, vmax, pb=PB):
     """The series as a path, plotted into a box whose floor is `pb`.
 
@@ -62,7 +67,7 @@ def _path(vals, vmax, pb=PB):
     return "M" + " L".join(pts)
 
 
-def growth_chart(lang, keys):
+def growth_chart(lang, keys=None):
     daily = proof_data.DAILY
     cs = [c for c, _ in daily]
     ims = [i for _, i in daily]
@@ -99,8 +104,11 @@ def growth_chart(lang, keys):
     # Two charts, one series. The phone gets its own geometry rather than the
     # desktop one scaled down: see TALL_H above for why squashing is not on the
     # table. CSS shows exactly one of them.
-    return (_draw(lang, keys, cs, ims, VB_H, PB, "chart-wide") + "\n"
-            + _draw(lang, keys, cs, ims, TALL_H, TALL_PB, "chart-tall"))
+    # With no keys (2026-12-04, /seo/) the figures beside the chart name the lines,
+    # so there is no legend and the box ends under the dates.
+    wide_h, tall_h = (VB_H, TALL_H) if keys else (PB + 52, TALL_PB + 90)
+    return (_draw(lang, keys, cs, ims, wide_h, PB, "chart-wide") + "\n"
+            + _draw(lang, keys, cs, ims, tall_h, TALL_PB, "chart-tall"))
 
 
 def _draw(lang, keys, cs, ims, vb_h, pb, extra):
@@ -110,7 +118,6 @@ def _draw(lang, keys, cs, ims, vb_h, pb, extra):
     that the box height and the plot floor became arguments, so the phone chart
     is the same drawing in a taller box and not the same drawing squashed.
     """
-    k1, k2 = KEYS[vb_h]
     rows = []
     add = rows.append
     add(f'            <svg class="chart {extra}" viewBox="0 0 {VB_W} {vb_h}" '
@@ -128,6 +135,16 @@ def _draw(lang, keys, cs, ims, vb_h, pb, extra):
         f'd="{_path(ims, I_MAX, pb)}"/>')
     add(f'              <path class="chart-clicks" pathLength="1" '
         f'd="{_path(cs, C_MAX, pb)}"/>')
+    # Dates under the floor (2026-12-04, the fresh review: the x-axis said nothing).
+    # Days 0, 29, 60 and 89 of the 90 are 2 June, 1 July, 1 August and 30 August.
+    ty = pb + (34 if pb == PB else 70)
+    for (d, anchor), label in zip(((0, "start"), (29, "middle"), (60, "middle"), (89, "end")), DATES[lang]):
+        x = PL + (PR - PL) * d / 89
+        add(f'              <text class="chart-ax" x="{x:.1f}" y="{ty}" text-anchor="{anchor}">{label}</text>')
+    if not keys:
+        add("            </svg>")
+        return "\n".join(rows)
+    k1, k2 = KEYS[vb_h]
     # Stacked, not side by side. At 390px the viewBox is squeezed to about a
     # quarter, the labels are scaled back up to stay readable, and 2 keys on one
     # row then overlap each other. 2 rows need no media query and no second

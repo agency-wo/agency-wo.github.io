@@ -322,110 +322,121 @@ def jsonld(svc, lang):
 # (proof_chart.py, the homepage's), the ask-the-assistants block (aiq_block, as on
 # /audit/). The words live in content*.py; the look in css/services.css.
 
-def signature_band(svc, lang):
+def signature_side(svc, lang):
+    """The page's own module, in the hero's right half (2026-12-04). Was a full-bleed band under
+    the head; the fresh review found four pages sharing that one shape (hero, band, big title,
+    module left, right empty), where /prices/ looks like itself because its board starts at the
+    top. Returns (side, under): the right-hand module, and anything for under the standfirst."""
     sig = svc.get("sig")
     if not sig:
-        return None
+        return None, ""
     L = shell.localise_html
-    # The band's title is a styled <p>, as aiq_block's own head is on /audit/: check 47
-    # keeps the page's first heading for its question and the answer under it.
     if sig["kind"] == "proof":
+        # /seo/: the watch.al figures and chart on an ink card. The figures carry the colour
+        # keys, so the chart needs no legend (proof_chart with no keys).
         stats = i18n.load("home", "STATS", lang)
-        lis = NL.join(f'          <li><span class="stat-n">{l10n.dec(n, lang)}</span>' + NL +
-                      f'            <span class="stat-l">{label}</span></li>' for n, label in stats)
+        lis = NL.join(f'            <li><b class="stat-n">{l10n.dec(n, lang)}</b> <span class="stat-l">{label}</span></li>'
+                      for n, label in stats)
         return NL.join([
-            '    <div class="zone zone-ink on-ink sig sig-proof">',
-            '    <div class="wrap">',
-            f'      <p class="sig-h">{sig["h"]}</p>',
-            f'      <p class="sig-lead">{L(sig["lead"], lang)}</p>',
-            '      <ul class="stat-strip" data-reveal-group data-count>',
+            '        <div class="ph-side side-proof on-ink">',
+            f'          <p class="side-h">{sig["h"]}</p>',
+            '          <ul class="side-stats">',
             lis,
-            '      </ul>',
-            '      <figure class="chart-fig" data-reveal>',
-            growth_chart(lang, (stats[0][1], stats[1][1])),
-            f'        <figcaption class="sig-cap">{sig["caption"]}</figcaption>',
-            '      </figure>',
-            f'      <p class="sig-more"><a href="{shell.localise("/work/iglisi-watch/", lang)}">'
+            '          </ul>',
+            '          <figure class="chart-fig" data-reveal>',
+            growth_chart(lang),
+            f'            <figcaption class="side-cap">{sig["caption"]}</figcaption>',
+            '          </figure>',
+            f'          <p class="side-more"><a href="{shell.localise("/work/iglisi-watch/", lang)}">'
             f'{sig["more"]} {shell.ARROW}</a></p>',
-            '    </div>',
-            '    </div>'])
+            '        </div>']), ""
     if sig["kind"] == "ask":
-        strings = {k: L(v, lang) for k, v in sig.items() if k not in ("kind", "h", "trade_default", "city_default")}
+        # /geo/: the question as one search bar with the trade and the town inside it.
+        # Same hooks as aiq_block (data-aiq, #aiq-t, #aiq-c, a[data-base]), so js/main.js
+        # rewrites the links as the visitor types; ChatGPT is the one filled button.
+        from urllib.parse import quote
+        before, rest = sig["q"].split("#T", 1)
+        middle, after = rest.split("#C", 1)
+        t0, c0 = sig["trade_default"], sig["city_default"]
+        pats = {"q": sig["q"], "map": "#T #C"}
+        enc = lambda pt: quote(pt.replace("#T", t0).replace("#C", c0), safe="")    # noqa: E731
+        links = []
+        for base, key, pk in AIQ_ENGINES:
+            cls = ' class="sa-main"' if key == "chatgpt" else ""
+            links.append(f'            <a{cls} href="{base}{enc(pats[pk])}" data-base="{base}" '
+                         f'data-pat="{attr(pats[pk])}" target="_blank" rel="noopener noreferrer">{sig[key]}</a>')
         return NL.join([
-            '    <div class="zone zone-ink on-ink sig sig-ask">',
-            '    <div class="wrap">',
-            f'      <p class="sig-h">{sig["h"]}</p>',
-            aiq_block(6, strings, sig["trade_default"], sig["city_default"]),
-            '    </div>',
-            '    </div>'])
+            '        <div class="ph-side side-ask" data-aiq>',
+            f'          <p class="side-h">{sig["h"]}</p>',
+            '          <p class="sa-bar">',
+            f'            <span>{before.strip()}</span>',
+            f'            <label class="sr" for="aiq-t">{sig["trade_label"]}</label>'
+            f'<input id="aiq-t" type="text" value="{attr(t0)}" size="{len(t0) + 1}" autocomplete="off" aria-describedby="aiq-note">',
+            f'            <span>{middle.strip()}</span>',
+            f'            <label class="sr" for="aiq-c">{sig["city_label"]}</label>'
+            f'<input id="aiq-c" type="text" value="{attr(c0)}" size="{len(c0) + 1}" autocomplete="off" aria-describedby="aiq-note">',
+            f'            <span>{after.strip()}</span>',
+            '          </p>',
+            '          <p class="aiq-go">',
+            NL.join(links),
+            '          </p>',
+            f'          <p class="sa-proof" id="aiq-note">{L(sig["proof"], lang)}</p>',
+            '        </div>']), ""
     if sig["kind"] == "budget":
-        # /meta-ads/: the budget beside our fee, never mixed. js/budget.js moves the
-        # figures and rewrites the message; without it the band shows the default.
+        # /meta-ads/: the budget and our fee as two bars that grow with the slider, the total
+        # under them. js/budget.js moves them; without it the default is shown.
         fee = price_data.PRICES["adds"][-1][0]          # Meta ads, from 400 a month
         lo, hi, at, step = sig["range"]
         m = lambda n: price_data.money(n, lang)                      # noqa: E731
-        q = lambda s: s.replace('"', "&quot;")                       # noqa: E731
+        q = lambda x: x.replace('"', "&quot;")                       # noqa: E731
         return NL.join([
-            f'    <div class="zone zone-ink on-ink sig sig-budget" data-budget data-fee="{fee}" '
+            f'        <div class="ph-side side-budget on-ink" data-budget data-fee="{fee}" '
             f'data-money="{price_data.MONEY[lang][0]}" data-sep="{price_data.MONEY[lang][1]}" '
             f'data-from="{q(sig["from"])}" data-hi="{q(sig["hi"])}">',
-            '    <div class="wrap">',
-            f'      <p class="sig-h">{sig["h"]}</p>',
-            f'      <p class="sig-lead">{L(sig["lead"], lang)}</p>',
-            '      <div class="bd">',
-            f'        <label class="bd-l" for="bd-r">{sig["slider"]}</label>',
-            f'        <input id="bd-r" type="range" min="{lo}" max="{hi}" step="{step}" value="{at}" '
-            f'aria-describedby="bd-note">',
-            '        <div class="bd-rows">',
-            f'          <p class="bd-row"><span>{sig["to_meta"]}</span><b class="bd-budget">{m(at)}</b></p>',
-            f'          <p class="bd-row"><span>{sig["our_fee"]}</span><b>{sig["from"]} {m(fee)}</b></p>',
-            f'          <p class="bd-row bd-total"><span>{sig["together"]}</span>'
-            f'<b class="bd-sum" aria-live="polite">{sig["from"]} {m(at + fee)}</b></p>',
-            '        </div>',
-            f'        <p class="bd-note" id="bd-note">{sig["note"]}</p>',
-            f'        <p class="bd-go"><a class="go-wa bd-wa" href="{shell.wa_text_href(lang, "WA_ADS")}" '
+            f'          <p class="side-h">{sig["h"]}</p>',
+            f'          <label class="bd-l" for="bd-r">{sig["slider"]} <output class="bd-val" for="bd-r">{m(at)}</output></label>',
+            f'          <input id="bd-r" type="range" min="{lo}" max="{hi}" step="{step}" value="{at}" aria-describedby="bd-note">',
+            f'          <p class="bd-scale"><span>{m(lo)}</span><span>{m(hi)}</span></p>',
+            '          <div class="bd-bars">',
+            f'            <div class="bar bar-b"><i></i><span>{sig["to_meta"]}</span><b class="bd-budget">{m(at)}</b></div>',
+            f'            <div class="bar bar-f"><i></i><span>{sig["our_fee"]}</span><b>{sig["from"]} {m(fee)}</b></div>',
+            '          </div>',
+            f'          <p class="bd-total"><span>{sig["together"]}</span><b class="bd-sum" aria-live="polite">{sig["from"]} {m(at + fee)}</b></p>',
+            f'          <p class="bd-note" id="bd-note">{sig["note"]}</p>',
+            f'          <p class="bd-go"><a class="go-wa bd-wa" href="{shell.wa_text_href(lang, "WA_ADS")}" '
             f'target="_blank" rel="noopener noreferrer">{sig["wa"]} {shell.ARROW}</a></p>',
-            '      </div>',
-            '    </div>',
-            '    </div>',
-            f'    <script src="{shell.stamped("/js/budget.js")}" defer></script>'])
+            f'          <script src="{shell.stamped("/js/budget.js")}" defer></script>',
+            '        </div>']), ""
     if sig["kind"] == "sites":
-        # /web-design/: the seven live sites as a strip, then the three steps of the price
-        # board, each opening /prices/ there. Figures from price_data, words from /prices/.
-        clients = i18n.load("clients", "CLIENTS", lang)
+        # /web-design/: three client sites as they look on a phone (captured 2026-12-04 from
+        # the live sites), staggered, each opening its case; the three price steps go under
+        # the standfirst. /work/ keeps the desktop crops, so the two pages no longer repeat.
+        clients = {c["slug"]: c for c in i18n.load("clients", "CLIENTS", lang)}
+        phones = (("vila-flamuri", "vila-flamuri"), ("iglisi", "iglisi-watch"), ("victoria", "victoria-boutique"))
+        tiles = []
+        for img, slug in phones:
+            c = clients[slug]
+            tiles.append(
+                f'            <li><a href="{shell.localise("/work/" + slug + "/", lang)}">'
+                f'<img src="{shell.stamped("/assets/phones/" + img + "-phone.webp")}" width="480" height="1039" '
+                f'alt="{attr(c["name"])}, {c["site"]}" loading="lazy" decoding="async">'
+                f'<span>{c["name"]}</span></a></li>')
         prices = next(r for r in i18n.load("docs", "PAGES", lang) if r["url"] == "/prices/")
-        cards = []
-        for c in clients:
-            src_, w, h, alt = c["plate"]
-            href = shell.localise("/work/" + c["slug"] + "/", lang)
-            cards.append(
-                f'        <li><a href="{href}"><img src="{shell.stamped("/assets/plates/" + src_)}" '
-                f'srcset="{shell.with_720("/assets/plates/" + src_, w)}" sizes="(min-width: 1000px) 440px, 78vw" '
-                f'width="{w}" height="{h}" alt="{alt}" loading="lazy" decoding="async">'
-                f'<span class="strip-n">{c["name"]}</span><span class="strip-w">{c["where"]}. {c["trade"]}.</span></a></li>')
         board = prices["board"]
-        steps = []
-        for (name, _text, _items), cost in zip(board["tiers"], price_data.PRICES["site"]):
-            steps.append(f'        <li><a href="{shell.localise("/prices/", lang)}#build">'
-                         f'<span class="st-from">{board["from"]}</span>'
-                         f'<b class="st-price">{price_data.money(cost, lang)}</b>'
-                         f'<span class="st-name">{name}</span></a></li>')
-        return NL.join([
-            '    <div class="zone zone-ink on-ink sig sig-sites">',
-            '    <div class="wrap">',
-            f'      <p class="sig-h">{sig["h"]}</p>',
-            f'      <p class="sig-lead">{L(sig["lead"], lang)}</p>',
-            '    </div>',
-            f'      <ul class="strip" tabindex="0" aria-label="{sig["strip_label"]}">',
-            NL.join(cards),
-            '      </ul>',
-            '    <div class="wrap">',
-            f'      <p class="st-h">{sig["steps_h"]}</p>',
-            '      <ol class="steps">',
-            NL.join(steps),
-            '      </ol>',
-            '    </div>',
-            '    </div>'])
+        steps = [f'          <li><a href="{shell.localise("/prices/", lang)}#build">'
+                 f'<span class="st-from">{board["from"]}</span> <b class="st-price">{price_data.money(cost, lang)}</b> '
+                 f'<span class="st-name">{name}</span></a></li>'
+                 for (name, _t, _i), cost in zip(board["tiers"], price_data.PRICES["site"])]
+        side = NL.join([
+            '        <div class="ph-side side-phones">',
+            '          <ul class="phones">',
+            NL.join(tiles),
+            '          </ul>',
+            f'          <p class="side-more"><a href="{shell.localise("/work/", lang)}">{sig["h"]} {shell.ARROW}</a></p>',
+            '        </div>'])
+        under = NL.join([f'        <p class="st-h">{sig["steps_h"]}</p>', '        <ol class="steps">',
+                         NL.join(steps), '        </ol>'])
+        return side, under
     raise AssertionError("no such signature: " + sig["kind"])
 
 
@@ -471,10 +482,17 @@ def render(svc, en_svc, posts, lang):
     parts = [shell.head(page, lang), shell.header(lang, url)]
     mid = []
     a = mid.append
-    a('      <header class="page-head">\n')
+    side, under = signature_side(svc, lang)
+    a('      <header class="page-head%s">\n' % (" has-side" if side else ""))
+    if side:
+        a('        <div class="ph-main">\n')
     a(shell.crumbs(lang, svc["nav"]) + "\n")
     a(f'        <h1 class="page-title">{svc["h1"]}</h1>\n')
     a(f'        <p class="standfirst">{shell.localise_html(svc["standfirst"], lang)}</p>\n')
+    if side:
+        if under:
+            a(under + "\n")
+        a('        </div>\n' + side + "\n")
     a('      </header>\n\n')
     a('      <div class="grid">\n        <div class="prose">\n')
     a(f'          <p class="lead">{shell.localise_html(svc["lead"], lang)}</p>\n\n')
@@ -579,7 +597,7 @@ def render(svc, en_svc, posts, lang):
     for href, label in svc["related"]:
         a(f'              <li><a href="{shell.localise(href, lang)}">{label}</a></li>\n')
     a('            </ul>\n          </div>\n        </aside>\n      </div>\n')
-    parts.append(shell.main_block(''.join(mid), band=signature_band(svc, lang)))
+    parts.append(shell.main_block(''.join(mid)))
     parts.append(shell.footer(lang, url, svc["tail"], shell.ch(lang).SERVICE_BAND_NOTE))
     return "".join(parts)
 
