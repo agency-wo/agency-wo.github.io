@@ -1087,7 +1087,7 @@ def directory_links(last=None):
     return ", ".join(links)
 
 
-def main_block(body):
+def main_block(body, band=None):
     """<main>, with the page head on the --surface band and the rest on paper.
 
     Seven call sites across 5 generators had assembled this by hand and byte
@@ -1113,6 +1113,10 @@ def main_block(body):
                 + '    <div class="zone-surface">' + NL + '    <div class="wrap">' + NL
                 + head + close + NL
                 + "    </div>" + NL + "    </div>" + NL + NL
+                # A page's own full-bleed band (2026-12-03, the service pages' signatures):
+                # it sits between the head and the body, so it can leave .wrap and carry
+                # its own zone, the way the homepage's proof section does.
+                + ((band.strip(NL) + NL + NL) if band else "")
                 + '    <div class="wrap">' + NL + rest + NL + tail)
     return top + '    <div class="wrap">' + NL + body + NL + tail
 

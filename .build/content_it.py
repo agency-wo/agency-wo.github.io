@@ -34,7 +34,7 @@ SERVICES = [
     # ------------------------------------------------------------------ SEO --
     {
         "slug": "seo",
-        "src": "473b85c5",
+        "src": "d7efd02f",
         "nav": "SEO",
         "schema_name": "Ottimizzazione per i motori di ricerca e ricerca locale",
         # 23 characters, the same as the English, and 41 with the suffix
@@ -184,6 +184,7 @@ SERVICES = [
              "per chi vende in Italia."),
         ],
         "fig": "ladder",
+        "sig": {"kind": "proof", "h": "watch.al su Google, da giugno ad agosto 2026", "lead": "Prima di giugno il negozio non aveva un sito. Questa è la sua Search Console dopo la scheda, il sito e il lavoro sulle pagine.", "caption": "Search Console di watch.al, dal 2 giugno al 30 agosto 2026. In rosso i clic, in grigio le visualizzazioni.", "more": "Il caso completo", "phone": {"query": "riparazione orologi Durazzo", "one": "La mappa: la tua scheda Google", "two": "I risultati: il tuo sito", "caption": "Sul telefono la mappa arriva prima di qualsiasi sito, quindi di solito la scheda è il primo lavoro."}},
         "side_note": ("Tempi onesti",
                       "Correzioni tecniche: settimane. Un sito nuovo che "
                       "compete su frasi commerciali: da 6 a 12 mesi. "
@@ -199,7 +200,7 @@ SERVICES = [
     # ------------------------------------------------------------------ GEO --
     {
         "slug": "geo",
-        "src": "93eabb3a",
+        "src": "4d57c3d4",
         # glossary.TERMS: AI search -> ricerca AI, and glossary.BANNED fails on
         # "IA", which reads as a translation artefact to the people who buy
         # this. Matches chrome_it.FOOT_LABELS[0][1] exactly.
@@ -346,6 +347,7 @@ SERVICES = [
              "tutto quello che costruiamo esce in tre."),
         ],
         "fig": "citation",
+        "sig": {"kind": "ask", "h": "Chiedi agli assistenti chi consigliano", "lead": "Cambia il mestiere e la città. Ogni pulsante apre l'assistente con la domanda già scritta, in una nuova scheda.", "trade_label": "Cosa vendi", "trade_default": "riparazione orologi", "city_label": "La tua città", "city_default": "Durazzo", "q": "Chi mi consigli per #T a #C?", "chatgpt": "Chiedi a ChatGPT", "perplexity": "Chiedi a Perplexity", "google": "Chiedi a Google", "maps": "Guarda la mappa", "proof": "Verificato il 7 ottobre 2026: ChatGPT, Perplexity e Google nominano tutti <a href=\"/work/iglisi-watch/\">Iglisi Watch</a>, un negozio che seguiamo.", "after": "Se la tua attività manca dalla risposta, il resto di questa pagina spiega perché."},
         "side_note": ("Cosa aspettarsi",
                       "Si muove più lentamente del posizionamento nella "
                       "ricerca ed è più difficile da misurare. Aspettati i "

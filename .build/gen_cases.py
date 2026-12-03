@@ -48,15 +48,19 @@ def txt(indent, s, lang):
 SIZES_SIDE = "(min-width: 1000px) 370px, 90vw"
 SIZES_CASE = "(min-width: 1000px) 560px, 90vw"
 SIZES_CHART = "(min-width: 1280px) 1152px, 90vw"
+# /work/'s composed grid (2026-12-03): the feature and the wide tiles take 7 of 12
+# columns (about 670px of 1152), the narrow ones 5 (about 480px); one column below 1000px.
+SIZES_WORK_WIDE = "(min-width: 1000px) 670px, 90vw"
+SIZES_WORK_NARROW = "(min-width: 1000px) 480px, 90vw"
 
 
-def plate(c, eager=False):
+def plate(c, eager=False, sizes=None):
     src, w, h, alt = c["plate"]
     loading = "" if eager else ' loading="lazy" decoding="async"'
     # eager is only ever the client-page sidebar; the lazy copy is only ever
     # the /work/ index's 6/6 grid. The flag already encodes the context, so a
     # second parameter would be the same fact stated twice.
-    sizes = SIZES_SIDE if eager else SIZES_CASE
+    sizes = sizes or (SIZES_SIDE if eager else SIZES_CASE)
     return (f'<figure class="plate">'
             f'<img src="{shell.stamped("/assets/plates/" + src)}" '
             f'srcset="{shell.with_720("/assets/plates/" + src, w)}" '
@@ -302,24 +306,34 @@ def work_index(clients, idx, lang):
              {"@type": "ListItem", "position": 2, "name": ch.CRUMB_WORK,
               "item": full}]},
     ]
-    page = {"url": url, "title": f'{idx["title"]} {shell.DOT} {shell.BRAND}',
+    page = {"url": url, "title": f'{idx["title"]} {shell.DOT} {shell.BRAND}', "css": "/css/work.css",
             "description": idx["description"],
             "og_desc": idx["og_desc"],
             "jsonld": json.dumps({"@context": "https://schema.org", "@graph": graph},
                                  indent=2, ensure_ascii=False)}
 
+    # A composed grid since 2026-12-03 (the owner: the main pages "look all quite the
+    # same"). The first case is the feature, on ink, with the figure it is known for;
+    # the rest alternate wide and narrow, 7 and 5 of 12 columns, so no two rows have
+    # the same shape. Each tile is one link (the name's, stretched over the tile in
+    # css/work.css), so a screenshot, a name and "what we built" are one target.
+    stat_n, stat_l = i18n.load("home", "STATS", lang)[0]
+    shapes = ["case-wide", "case-narrow", "case-narrow", "case-wide"]
     rows = []
-    for c in clients:
+    for i, c in enumerate(clients):
         href = shell.localise("/work/" + c["slug"] + "/", lang)
-        rows.append(f'''          <li>
-            <div class="case-grid">
-              <div>
-                <h2 class="case-name"><a href="{href}">{c["name"]}</a></h2>
-                <p class="case-where">{c["where"]}. {c["trade"]}.</p>
-                <p class="case-said">{shell.localise_html(c["summary"], lang)}</p>
-                <p class="case-said"><a href="{href}">{ch.WORK_BUILT} {shell.ARROW}</a></p>
-              </div>
-              {plate(c)}
+        kind = "case-feature" if i == 0 else shapes[(i - 1) % 4]
+        sizes = SIZES_WORK_WIDE if kind != "case-narrow" else SIZES_WORK_NARROW
+        big = (f'''
+                <p class="case-big"><span class="stat-n">{l10n.dec(stat_n, lang)}</span>
+                  <span class="stat-l">{stat_l}</span></p>''' if i == 0 else "")
+        rows.append(f'''          <li class="case-tile {kind}">
+            {plate(c, sizes=sizes)}
+            <div class="case-text">
+              <h2 class="case-name"><a href="{href}">{c["name"]}</a></h2>
+              <p class="case-where">{c["where"]}. {c["trade"]}.</p>{big}
+              <p class="case-said">{shell.localise_html(c["summary"], lang)}</p>
+              <p class="case-go">{ch.WORK_BUILT} {shell.ARROW}</p>
             </div>
           </li>''')
     rows = NL.join(rows)
@@ -336,7 +350,7 @@ def work_index(clients, idx, lang):
       </div>
 
       <section>
-        <ul class="cases" data-reveal-group>
+        <ul class="cases cases-grid" data-reveal-group>
 {rows}
         </ul>
       </section>

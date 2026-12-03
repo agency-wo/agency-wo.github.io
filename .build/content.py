@@ -130,6 +130,7 @@ SERVICES = [
              "into Italy."),
         ],
         "fig": "ladder",
+        "sig": {"kind": "proof", "h": "watch.al on Google, June to August 2026", "lead": "The shop had no website before June. This is its Search Console after the listing, the site and the work on its pages.", "caption": "Search Console for watch.al, 2 June to 30 August 2026. Red: clicks. Grey: times shown.", "more": "The whole case", "phone": {"query": "watch repair Durres", "one": "The map: your Google Business Profile", "two": "The results: your website", "caption": "On a phone the map comes before any website, so the profile is usually the first job."}},
         "side_note": ("Honest timeline",
                       "Technical fixes: weeks. A new site competing on commercial "
                       "phrases: 6 to 12 months. We'd rather lose the job than agree to "
@@ -267,6 +268,7 @@ SERVICES = [
              "everything we build ships in three."),
         ],
         "fig": "citation",
+        "sig": {"kind": "ask", "h": "Ask the assistants who they recommend", "lead": "Change the trade and the town. Each button opens that assistant with the question typed in, in a new tab.", "trade_label": "What you sell", "trade_default": "watch repair", "city_label": "Your town", "city_default": "Durres", "q": "Who would you recommend for #T in #C?", "chatgpt": "Ask ChatGPT", "perplexity": "Ask Perplexity", "google": "Ask Google", "maps": "See the map", "proof": "Checked 7 October 2026: ChatGPT, Perplexity and Google all name <a href=\"/work/iglisi-watch/\">Iglisi Watch</a>, a shop we built for.", "after": "If your business is missing from the answer, the rest of this page is about why."},
         "side_note": ("What to expect",
                       "This moves slower than search rankings and is harder to "
                       "measure. Expect the first signs in months, and expect them to be "

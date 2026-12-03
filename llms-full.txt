@@ -160,9 +160,20 @@ https://minarankstudio.com/seo/
 
 Get found by people who don't know your name yet.
 Two different jobs. The map listing decides who gets phoned today. The results underneath decide who gets found next year.
+watch.al on Google, June to August 2026
+The shop had no website before June. This is its Search Console after the listing, the site and the work on its pages.
+900
+clicks from Google
+82k
+times shown
+Search Console for watch.al, 2 June to 30 August 2026. Red: clicks. Grey: times shown.
+The whole case
 Search for a watch repair in Durres and Google shows a map with 3 shops on it before it shows a single website. Most small businesses aren't on that map, or they're on it with the wrong hours and a photo from 2019. It's usually the cheapest thing to fix and almost nobody fixes it.
 How do I get my shop to show up on Google?
 Showing up on Google is two jobs: the Google Business Profile that puts your shop on the map, and a site that answers what people type. watch.al started from no website and reached 900 clicks from June to August 2026. The free audit scores 5 areas and says which job to do first.
+1The map: your Google Business Profile
+2The results: your website
+On a phone the map comes before any website, so the profile is usually the first job.
 The map listing, first
 That listing is a Google Business Profile. It's free, it takes an afternoon to fill in properly, and it decides whether somebody 400 metres away calls you or the shop down the road.
 We fill in all of it: the categories, every service you offer, hours that are still right at Christmas, real photographs of the place rather than stock ones, the description, and the questions people keep ringing up to ask. In Albanian, Italian and English, so the profile answers in the language somebody searched in.
@@ -239,6 +250,16 @@ https://minarankstudio.com/geo/
 
 Be one of the 3 businesses the answer names.
 Ask ChatGPT for a watch repair shop in Durres and it names two or three. Being one of them isn't luck.
+Ask the assistants who they recommend
+Change the trade and the town. Each button opens that assistant with the question typed in, in a new tab.
+What you sell
+Your town
+Ask ChatGPT
+Ask Perplexity
+Ask Google
+See the map
+Checked 7 October 2026: ChatGPT, Perplexity and Google all name Iglisi Watch, a shop we built for.
+If your business is missing from the answer, the rest of this page is about why.
 More people now ask an assistant before they open Google, and the answer names a handful of businesses. Nobody tells you whether you were one of them. There's no ranking report for this yet, which is exactly why it's still cheap to win. It is also sold as AIO or AEO. If any of the words on this page are new, they are all defined here.
 How do I get ChatGPT to recommend my business?
 ChatGPT recommends businesses it can read and check somewhere else. Answer the question plainly under the heading that asks it, label the business so a machine knows what it is, and get named on sites you don't own. Ask it for a watch repair in Durres: it names Iglisi Watch.
@@ -538,41 +559,43 @@ town could find. In the 3 months from 2 June to 30 August
 The other six are newer, so what you get there is the site itself and
 what it does, which you can go and look at. Ad accounts and analytics stay
 with the client, but everything on this page is public and checkable.
+Iglisi Watch, watch.al
 Iglisi Watch
 Durres, Albania. Watch sales and repair.
+900
+clicks from Google
 No website in May. From 2 June to 30 August 2026, 900 clicks from Google, in 3 languages.
 What we built
-Iglisi Watch, watch.al
+Victoria Boutique, victoriaboutique.org
 Victoria Boutique
 Durres, Albania. Fashion.
 The owner puts a new piece on the site from her phone, and pays nobody a monthly fee to do it.
 What we built
-Victoria Boutique, victoriaboutique.org
+Intimo Bruna, intimobruna.com
 Intimo Bruna
 Durres, Albania. Lingerie.
 Every order starts as a WhatsApp message, because that's how this market actually buys.
 What we built
-Intimo Bruna, intimobruna.com
+ProAffy, proaffy.com
 ProAffy
 English language. Heating and cooling.
 Heating firms don't lose jobs because the website is ugly. They lose them because somebody else answered first.
 What we built
-ProAffy, proaffy.com
+Census Properties, censusproperties.com
 Census Properties
 Durres, Albania. Estate agency.
 Every listing names the documents that were checked, and the ones still outstanding.
 What we built
-Census Properties, censusproperties.com
+Vila Flamuri, vilaflamuri.com
 Vila Flamuri
 Golem, Albania. Holiday apartments.
 Guests ask for dates directly, and the family keeps what a portal would have taken.
 What we built
-Vila Flamuri, vilaflamuri.com
+Toni Konstruksion, tonikonstruksion.al
 Toni Konstruksion
 Durres, Albania. Steel buildings and laser cutting.
 The halls it built, the steel they took and the laser that cuts it, in 3 languages.
 What we built
-Toni Konstruksion, tonikonstruksion.al
 Updated 3 December 2026
 
 ## Watch shop website, Durres

@@ -16,6 +16,8 @@ import unicodedata
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import i18n  # noqa: E402
+import l10n  # noqa: E402
+from proof_chart import growth_chart  # noqa: E402
 import shell  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -311,6 +313,74 @@ def jsonld(svc, lang):
                       indent=2, ensure_ascii=False)
 
 
+# -- signatures (2026-12-03) ---------------------------------------------------
+# The owner: the pages "look all quite the same ... the main ones especially [should] look
+# special like that pricing page". Each service page with a "sig" opens on something that
+# belongs to its subject and can be used or checked, in a full-bleed band under the head
+# (shell.main_block's band). Built from proof that already exists: the watch.al chart
+# (proof_chart.py, the homepage's), the ask-the-assistants block (aiq_block, as on
+# /audit/). The words live in content*.py; the look in css/services.css.
+
+def signature_band(svc, lang):
+    sig = svc.get("sig")
+    if not sig:
+        return None
+    L = shell.localise_html
+    # The band's title is a styled <p>, as aiq_block's own head is on /audit/: check 47
+    # keeps the page's first heading for its question and the answer under it.
+    if sig["kind"] == "proof":
+        stats = i18n.load("home", "STATS", lang)
+        lis = NL.join(f'          <li><span class="stat-n">{l10n.dec(n, lang)}</span>' + NL +
+                      f'            <span class="stat-l">{label}</span></li>' for n, label in stats)
+        return NL.join([
+            '    <div class="zone zone-ink on-ink sig sig-proof">',
+            '    <div class="wrap">',
+            f'      <p class="sig-h">{sig["h"]}</p>',
+            f'      <p class="sig-lead">{L(sig["lead"], lang)}</p>',
+            '      <ul class="stat-strip" data-reveal-group data-count>',
+            lis,
+            '      </ul>',
+            '      <figure class="chart-fig" data-reveal>',
+            growth_chart(lang, (stats[0][1], stats[1][1])),
+            f'        <figcaption class="sig-cap">{sig["caption"]}</figcaption>',
+            '      </figure>',
+            f'      <p class="sig-more"><a href="{shell.localise("/work/iglisi-watch/", lang)}">'
+            f'{sig["more"]} {shell.ARROW}</a></p>',
+            '    </div>',
+            '    </div>'])
+    if sig["kind"] == "ask":
+        strings = {k: L(v, lang) for k, v in sig.items() if k not in ("kind", "h", "trade_default", "city_default")}
+        return NL.join([
+            '    <div class="zone zone-ink on-ink sig sig-ask">',
+            '    <div class="wrap">',
+            f'      <p class="sig-h">{sig["h"]}</p>',
+            aiq_block(6, strings, sig["trade_default"], sig["city_default"]),
+            '    </div>',
+            '    </div>'])
+    raise AssertionError("no such signature: " + sig["kind"])
+
+
+def phone_figure(p, lang):
+    """/seo/'s two jobs, drawn: a phone's results page with the map on top and the
+    websites under it, numbered to the two labels beside it. A diagram, not a
+    screenshot: no business is named in it and no ranking is claimed."""
+    return NL.join([
+        '          <figure class="sig-phone">',
+        '            <div class="phone" aria-hidden="true">',
+        f'              <p class="ph-q">{p["query"]}</p>',
+        '              <div class="ph-map"><i></i><i></i><i></i></div>',
+        '              <ul class="ph-list"><li></li><li></li><li></li></ul>',
+        '              <ul class="ph-res"><li></li><li></li><li></li><li></li></ul>',
+        '              <span class="ph-n ph-n1">1</span><span class="ph-n ph-n2">2</span>',
+        '            </div>',
+        '            <ol class="ph-keys">',
+        f'              <li><b>1</b><span>{p["one"]}</span></li>',
+        f'              <li><b>2</b><span>{p["two"]}</span></li>',
+        '            </ol>',
+        f'            <figcaption>{shell.localise_html(p["caption"], lang)}</figcaption>',
+        '          </figure>'])
+
+
 def render(svc, en_svc, posts, lang):
     c = shell.ch(lang)
     # The English chrome beside this language's, for the same reason en_svc
@@ -325,6 +395,9 @@ def render(svc, en_svc, posts, lang):
             "description": svc["description"],
             "og_desc": svc.get("og_desc", svc["description"]),
             "jsonld": jsonld(svc, lang)}
+    # A page with a signature (2026-12-03) carries the stylesheet that draws it.
+    if svc.get("sig"):
+        page["css"] = "/css/services.css"
 
     parts = [shell.head(page, lang), shell.header(lang, url)]
     mid = []
@@ -353,7 +426,9 @@ def render(svc, en_svc, posts, lang):
         for b in blocks:
             a(f'          {shell.localise_html(b, lang)}\n')
         a("\n")
-        if i == 0:
+        if i == 0 and svc.get("sig", {}).get("phone"):
+            a(phone_figure(svc["sig"]["phone"], lang) + "\n\n")
+        elif i == 0:
             a('          <figure class="fig fig-body">\n')
             a('            <svg viewBox="0 0 160 160" aria-hidden="true">\n              ')
             a(FIGS[svc["fig"]] + "\n            </svg>\n          </figure>\n\n")
@@ -435,7 +510,7 @@ def render(svc, en_svc, posts, lang):
     for href, label in svc["related"]:
         a(f'              <li><a href="{shell.localise(href, lang)}">{label}</a></li>\n')
     a('            </ul>\n          </div>\n        </aside>\n      </div>\n')
-    parts.append(shell.main_block(''.join(mid)))
+    parts.append(shell.main_block(''.join(mid), band=signature_band(svc, lang)))
     parts.append(shell.footer(lang, url, svc["tail"], shell.ch(lang).SERVICE_BAND_NOTE))
     return "".join(parts)
 

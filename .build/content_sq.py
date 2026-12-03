@@ -36,7 +36,7 @@ SERVICES = [
     # ------------------------------------------------------------------ SEO --
     {
         "slug": "seo",
-        "src": "473b85c5",
+        "src": "d7efd02f",
         "nav": "SEO",
         "schema_name": "Optimizim për motorët e kërkimit dhe kërkim lokal",
         # 21 characters, 2 fewer than the English.
@@ -171,6 +171,7 @@ SERVICES = [
              "biznese që shesin në Itali."),
         ],
         "fig": "ladder",
+        "sig": {"kind": "proof", "h": "watch.al në Google, qershor deri gusht 2026", "lead": "Para qershorit dyqani nuk kishte faqe interneti. Kjo është Search Console e tij pas profilit, faqes dhe punës mbi faqet.", "caption": "Search Console për watch.al, 2 qershor deri 30 gusht 2026. Me të kuqe klikimet, me gri shfaqjet.", "more": "I gjithë rasti", "phone": {"query": "riparim orësh Durrës", "one": "Harta: profili yt në Google", "two": "Rezultatet: faqja jote", "caption": "Në telefon harta del para çdo faqeje interneti, ndaj profili është zakonisht puna e parë."}},
         "side_note": ("Afate të ndershme",
                       "Rregullime teknike: javë. Një faqe e re që konkurron "
                       "për fraza tregtare: 6 deri 12 muaj. Më mirë e humbim "
@@ -186,7 +187,7 @@ SERVICES = [
     # ------------------------------------------------------------------ GEO --
     {
         "slug": "geo",
-        "src": "93eabb3a",
+        "src": "4d57c3d4",
         # glossary.TERMS: AI search -> kërkimi me AI. Matches
         # chrome_sq.FOOT_LABELS[0][1] exactly.
         "nav": "Kërkimi me AI",
@@ -327,6 +328,7 @@ SERVICES = [
              "prandaj gjithçka që ndërtojmë del në tre."),
         ],
         "fig": "citation",
+        "sig": {"kind": "ask", "h": "Pyet asistentët kë rekomandojnë", "lead": "Ndrysho zanatin dhe qytetin. Çdo buton hap asistentin me pyetjen të shkruar, në një skedë të re.", "trade_label": "Çfarë shet", "trade_default": "riparim orësh", "city_label": "Qyteti yt", "city_default": "Durrës", "q": "Kë më rekomandon për #T në #C?", "chatgpt": "Pyet ChatGPT", "perplexity": "Pyet Perplexity", "google": "Pyet Google", "maps": "Shih hartën", "proof": "Kontrolluar më 7 tetor 2026: ChatGPT, Perplexity dhe Google e përmendin të gjithë <a href=\"/work/iglisi-watch/\">Iglisi Watch</a>, një dyqan që e ndjekim.", "after": "Nëse biznesi yt mungon nga përgjigjja, pjesa tjetër e kësaj faqeje tregon pse."},
         "side_note": ("Çfarë të presësh",
                       "Kjo lëviz më ngadalë se renditja në kërkim dhe matet më "
                       "vështirë. Prit shenjat e para pas disa muajsh, dhe prit "
