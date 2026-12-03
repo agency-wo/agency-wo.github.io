@@ -500,7 +500,7 @@ SERVICES = [
     # ------------------------------------------------------------ META ADS --
     {
         "slug": "meta-ads",
-        "src": "79735fc7",
+        "src": "d1a85845",
         # In glossary.KEEP_ENGLISH, and identical in all 3 languages.
         "nav": "Meta ads",
         "schema_name": "Pubblicità su Meta",
@@ -617,7 +617,7 @@ SERVICES = [
              "un budget."),
         ],
         "fig": "crossover",
-        "sig": {"kind": "budget", "range": [100, 3000, 400, 50], "h": "Il tuo budget e il nostro compenso, uno accanto all'altro", "lead": "Il budget va dalla tua carta a Meta. Il nostro compenso è separato, così vedi sempre quanto costano gli annunci e quanto il lavoro.", "slider": "Il tuo budget mensile per gli annunci", "to_meta": "A Meta, pagato da te", "our_fee": "Il nostro compenso, al mese", "together": "In tutto, al mese", "from": "da", "note": "Nessuna cifra qui promette clic o vendite: quello che compra un budget dipende dal mestiere e dalla città.", "wa": "Chiedi delle campagne su WhatsApp", "hi": "Ciao minarank studio, vorrei fare campagne Meta per la mia attività. Budget: circa"},
+        "sig": {"kind": "budget", "range": [100, 3000, 400, 50], "h": "Il tuo budget, il nostro compenso e il totale", "lead": "Il budget va dalla tua carta a Meta. Il nostro compenso è separato, così vedi sempre quanto costano gli annunci e quanto il lavoro.", "slider": "Il tuo budget mensile per gli annunci", "to_meta": "A Meta, pagato da te", "our_fee": "Il nostro compenso, al mese", "together": "In tutto, al mese", "from": "da", "note": "Nessuna cifra qui promette clic o vendite: quello che compra un budget dipende dal mestiere e dalla città.", "wa": "Chiedi delle campagne su WhatsApp", "hi": "Ciao minarank studio, vorrei fare campagne Meta per la mia attività. Budget: circa"},
         "side_note": ("Come ci facciamo pagare",
                       "Una tariffa mensile fissa per il lavoro. Mai una "
                       "percentuale di quello che spendi, perché quella paga "

@@ -71,7 +71,7 @@ PAGES = [
     # -------------------------------------------------------------- SYSTEMS --
     {
         "url": "/systems/",
-     "src": "eff60e62",
+     "src": "ea48338b",
         "nav": "Software me porosi",
         # 38 characters against the 52 the title budget leaves once shell.head
         # appends " · minarank studio".
@@ -142,7 +142,7 @@ PAGES = [
                  "merr vesh i pari klienti."),
             ]),
             # 2026-12-03: the five, as toggles that write the WhatsApp message (gen_docs builder).
-            ("p", "Zgjidh çfarë të pengon dhe mesazhi shkruhet vetë."),
+            ("p", "Shëno çfarë të përket; mesazhi në WhatsApp më poshtë e rendit."),
             ("builder", {
                 "groups": [
                     ("Çfarë të pengon", True, ["Gjendja që duhet numëruar", "Kush më detyrohet, dhe sa", "Punët në një fletore", "Pagat me dorë", "Një faqe që nuk përditësohet"]),
@@ -269,7 +269,7 @@ PAGES = [
     # ------------------------------------------------------------------ SAP --
     {
         "url": "/sap/",
-     "src": "6e61f1e6",
+     "src": "683fa0f2",
         "nav": "Zhvillim SAP",
         "title": "Zhvillues SAP ABAP për S/4HANA",
         "description": "Një zhvillues SAP ABAP për S/4HANA dhe ECC: procese të reja, konvertime, ndërfaqe, raporte dhe mbështetje. Në distancë, në anglisht ose italisht, 20 € në orë.",
@@ -334,7 +334,7 @@ PAGES = [
             ("h2", "Si paguhet?"),
             ("p", "20 € në orë, duke numëruar orët e punuara vërtet. Një ditë me 8 orë kushton 160 €. Para se të nisë puna merr vlerësimin në orë, dhe projektet më të mëdha mund të rregullohen me paketa ditësh."),
             ("h2", "Cila është puna?"),
-            ("p", "Zgjidh çfarë të përshtatet dhe mesazhi shkruhet vetë. Konsulenti e lexon para takimit."),
+            ("p", "Shëno çfarë të përket, dhe konsulenti e lexon mesazhin para takimit."),
             ("builder", {
                 "groups": [
                     ("Sistemi", False, ["S/4HANA", "ECC", "Konvertim nga ECC në S/4HANA"]),

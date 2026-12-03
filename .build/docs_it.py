@@ -71,7 +71,7 @@ PAGES = [
     # -------------------------------------------------------------- SYSTEMS --
     {
         "url": "/systems/",
-     "src": "eff60e62",
+     "src": "ea48338b",
         "nav": "Software su misura",
         # 37 characters against the 52 the title budget leaves once shell.head
         # appends " · minarank studio".
@@ -144,7 +144,7 @@ PAGES = [
                  "scopre prima il cliente."),
             ]),
             # 2026-12-03: the five, as toggles that write the WhatsApp message (gen_docs builder).
-            ("p", "Scegli cosa ti ostacola e il messaggio si scrive da solo."),
+            ("p", "Spunta quello che ti riguarda; il messaggio WhatsApp qui sotto lo elenca."),
             ("builder", {
                 "groups": [
                     ("Cosa ti ostacola", True, ["Il magazzino da contare", "Chi mi deve soldi, e quanto", "I lavori su un quaderno", "Le buste paga a mano", "Un sito non aggiornato"]),
@@ -279,7 +279,7 @@ PAGES = [
     # ------------------------------------------------------------------ SAP --
     {
         "url": "/sap/",
-     "src": "6e61f1e6",
+     "src": "683fa0f2",
         "nav": "Sviluppo SAP",
         "title": "Sviluppatore SAP ABAP per S/4HANA",
         "description": "Uno sviluppatore SAP ABAP per S/4HANA ed ECC: nuovi processi, conversioni, interfacce, report e supporto. Da remoto, in italiano o in inglese, 20 € l'ora.",
@@ -344,7 +344,7 @@ PAGES = [
             ("h2", "Come si paga?"),
             ("p", "20 € l'ora, contando le ore lavorate davvero. Una giornata di 8 ore costa 160 €. Prima di iniziare ricevi la stima in ore, e i progetti più grandi si possono concordare a pacchetti di giornate."),
             ("h2", "Qual è il lavoro?"),
-            ("p", "Scegli cosa c'entra e il messaggio si scrive da solo. Il consulente lo legge prima dell'incontro."),
+            ("p", "Spunta quello che ti riguarda, e il consulente legge il messaggio prima dell'incontro."),
             ("builder", {
                 "groups": [
                     ("Sistema", False, ["S/4HANA", "ECC", "Conversione da ECC a S/4HANA"]),

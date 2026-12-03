@@ -480,7 +480,7 @@ SERVICES = [
     # ------------------------------------------------------------ META ADS --
     {
         "slug": "meta-ads",
-        "src": "79735fc7",
+        "src": "d1a85845",
         # In glossary.KEEP_ENGLISH, and identical in all 3 languages.
         "nav": "Meta ads",
         "schema_name": "Reklamim në Meta",
@@ -590,7 +590,7 @@ SERVICES = [
              "mënyra më e zakonshme si shpërdorohet një buxhet këtu."),
         ],
         "fig": "crossover",
-        "sig": {"kind": "budget", "range": [100, 3000, 400, 50], "h": "Buxheti yt dhe tarifa jonë, krah për krah", "lead": "Buxheti shkon nga karta jote te Meta. Tarifa jonë është më vete, që të shohësh gjithmonë sa kushtojnë reklamat dhe sa kushton puna.", "slider": "Buxheti yt mujor për reklamat", "to_meta": "Te Meta, i paguar nga ti", "our_fee": "Tarifa jonë, në muaj", "together": "Gjithsej, në muaj", "from": "nga", "note": "Asnjë shifër këtu nuk premton klikime apo shitje: çfarë blen një buxhet varet nga zanati dhe qyteti.", "wa": "Pyet për reklamat në WhatsApp", "hi": "Përshëndetje minarank studio, dua të bëj reklama në Meta për biznesin tim. Buxheti: rreth"},
+        "sig": {"kind": "budget", "range": [100, 3000, 400, 50], "h": "Buxheti yt, tarifa jonë dhe totali", "lead": "Buxheti shkon nga karta jote te Meta. Tarifa jonë është më vete, që të shohësh gjithmonë sa kushtojnë reklamat dhe sa kushton puna.", "slider": "Buxheti yt mujor për reklamat", "to_meta": "Te Meta, i paguar nga ti", "our_fee": "Tarifa jonë, në muaj", "together": "Gjithsej, në muaj", "from": "nga", "note": "Asnjë shifër këtu nuk premton klikime apo shitje: çfarë blen një buxhet varet nga zanati dhe qyteti.", "wa": "Pyet për reklamat në WhatsApp", "hi": "Përshëndetje minarank studio, dua të bëj reklama në Meta për biznesin tim. Buxheti: rreth"},
         "side_note": ("Si paguhemi",
                       "Një tarifë mujore fikse për punën. Kurrë një përqindje "
                       "e asaj që shpenzon, sepse ajo paguan një agjenci që të "

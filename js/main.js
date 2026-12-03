@@ -61,7 +61,7 @@
     };
 
     if ("IntersectionObserver" in window) {
-      var io = new IntersectionObserver(function (entries) {
+      var onSeen = function (entries, obs) {
         for (var i = 0; i < entries.length; i++) {
           if (entries[i].isIntersecting) {
             var el = entries[i].target;
@@ -90,12 +90,19 @@
                 el.querySelectorAll(".stat-n").forEach(countUp);
               }
             }
-            io.unobserve(el);
+            obs.unobserve(el);
           }
         }
-      }, { threshold: 0.15, rootMargin: "0px 0px -10% 0px" });
+      };
+      var io = new IntersectionObserver(onSeen, { threshold: 0.15, rootMargin: "0px 0px -10% 0px" });
+      /* 2026-12-03: a group taller than the screen (the /work/ grid, about 3,000px)
+         could not show 15% of itself on load, so it stayed invisible until scrolled.
+         Those reveal as soon as any of them is on screen. */
+      var ioTall = new IntersectionObserver(onSeen, { threshold: 0 });
       document.querySelectorAll("[data-reveal], [data-reveal-group]")
-        .forEach(function (el) { io.observe(el); });
+        .forEach(function (el) {
+          (el.getBoundingClientRect().height > window.innerHeight * 0.8 ? ioTall : io).observe(el);
+        });
     } else {
       document.querySelectorAll("[data-reveal], [data-reveal-group]")
         .forEach(function (el) { el.classList.add("in-view"); });
@@ -610,11 +617,21 @@
      own WhatsApp link right under it. With no script the button simply stays,
      which is the finished state, and it comes back as soon as the form leaves
      the screen. */
-  var waForm = document.getElementById("audit-form");
+  /* 2026-12-03: the same for the modules that carry their own action (the fresh
+     review found the button sitting on them at 390px): the builders' WhatsApp
+     buttons, the budget band's, the price steps and the assistants' links. */
+  var waAway = document.querySelectorAll("#audit-form, .tb-go, .bd-go, .steps, .aiq-go, .hero-act");
   var waBtn = document.querySelector(".wa");
-  if (waForm && waBtn && "IntersectionObserver" in window) {
-    new IntersectionObserver(function (es) {
-      waBtn.classList.toggle("wa-away", es[0].isIntersecting && window.innerWidth < 720);
-    }, { threshold: 0 }).observe(waForm);
+  if (waAway.length && waBtn && "IntersectionObserver" in window) {
+    var waOn = [];
+    var waIo = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        var k = waOn.indexOf(e.target);
+        if (e.isIntersecting && k < 0) waOn.push(e.target);
+        if (!e.isIntersecting && k >= 0) waOn.splice(k, 1);
+      });
+      waBtn.classList.toggle("wa-away", waOn.length > 0 && window.innerWidth < 720);
+    }, { threshold: 0 });
+    Array.prototype.forEach.call(waAway, function (el) { waIo.observe(el); });
   }
 })();

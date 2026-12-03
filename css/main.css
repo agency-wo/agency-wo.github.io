@@ -1058,3 +1058,36 @@ button.btn:disabled:hover { background: none; color: var(--ink); }
 
   .js .case-layout > .side[data-reveal-group] > * { opacity: 1; transform: none; }
 }
+
+.hero-says-h { margin: 0 0 var(--s-4); font-family: var(--font-display); font-weight: 500;
+  font-size: 1.375rem; line-height: 1.2; letter-spacing: var(--track-display); color: var(--ink);
+  text-transform: none; }
+.hero-says .say-list { position: relative; gap: var(--s-6); padding: var(--s-7) var(--s-6) var(--s-5);
+  background: var(--surface); border: 1px solid var(--rule); border-radius: 18px; }
+.hero-says .say-list::before { content: "\201C"; position: absolute; top: 6px; left: 20px;
+  font-family: var(--font-display); font-size: 4.5rem; line-height: 1; color: var(--red); }
+.hero-says .say { border-top: 0; padding-top: 0; }
+.hero-says .say blockquote, .hero-says.is-rotating .say blockquote { font-size: 1.125rem; line-height: 1.55; }
+.hero-says .say-who { display: grid; grid-template-columns: 40px 1fr; column-gap: 12px; row-gap: 2px;
+  align-items: center; padding-top: var(--s-5); }
+.say-av { grid-row: 1 / span 2; display: grid; place-items: center; width: 40px; height: 40px;
+  border-radius: 50%; background: var(--ink); }
+.say-av::before { content: attr(data-i); color: var(--paper); font-size: 0.8125rem; font-weight: 700;
+  letter-spacing: .02em; }
+.hero-says .say-who > a { justify-self: start; }
+.hero-says .say-sep { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%);
+  white-space: nowrap; }
+.hero-says .say-client, .hero-says .say-tr { grid-column: 2; }
+.hero-says .say-dots { gap: 2px; margin-top: var(--s-4); }
+.hero-says .say-dots button::before { width: 8px; height: 8px; border-radius: 999px; }
+.hero-says .say-dots button[aria-current="true"]::before { width: 24px; }
+.hero-says .say-all { margin-top: var(--s-2); }
+.hero-says .say-all a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600;
+  color: var(--ink); text-decoration: underline; text-decoration-color: var(--red);
+  text-decoration-thickness: 2px; text-underline-offset: 5px; }
+.hero-says .say-all a:hover { text-decoration-color: var(--ink); }
+@media (prefers-reduced-motion: no-preference) {
+  .hero-says .say-dots button::before { transition: width 260ms var(--ease-rise), background 160ms ease; }
+  .hero-says.is-rotating .say { transition: opacity 420ms var(--ease-reveal), visibility 420ms; }
+  .hero-says.is-rotating .say[data-off] { opacity: 0; }
+}

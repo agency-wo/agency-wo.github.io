@@ -410,7 +410,7 @@ https://minarankstudio.com/meta-ads/
 
 Get customers this week.
 Paid social is the fastest way to find out whether your offer works, and the fastest way to spend money proving it doesn't.
-Your budget and our fee, side by side
+Your budget, our fee and the total
 The budget goes from your card to Meta. Our fee is separate, so you always see what the ads cost and what the work costs.
 Your monthly budget for the ads
 To Meta, paid by you€400
@@ -502,7 +502,7 @@ already keep.
 "The website says we have it. We sold it 3 weeks ago."
 Somebody spends an evening making 2 lists agree, or the customer
 finds out first.
-Pick what gets in your way and the message writes itself.
+Tick what applies; the WhatsApp message below lists it.
 What gets in the way
 Stock I have to count
 Who owes me, and how much
@@ -5633,7 +5633,7 @@ Most studios do one or the other. We also build websites, online shops and apps,
 How is it priced?
 €20 an hour, counting the hours actually worked. An 8-hour day is €160. Before a task starts you get the estimate in hours, and larger projects can be agreed as a block of days.
 What is the task?
-Pick what fits and the message writes itself. The consultant reads it before the meeting.
+Tick what applies, and the consultant reads the message before the meeting.
 System
 S/4HANA
 ECC

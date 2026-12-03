@@ -462,10 +462,12 @@ def render(lang):
     says = NL.join(
         '              <li class="say">\n'
         '                <blockquote>%s</blockquote>\n'
-        '                <p class="say-who"><a href="%s">%s</a>'
+        '                <p class="say-who"><span class="say-av" data-i="%s" aria-hidden="true"></span>'
+        '<a href="%s">%s</a>'
         '%s<span class="say-client">%s</span>%s</p>\n'
         '              </li>'
         % (shell.localise_html(q["text"], lang),
+           "".join(w[0] for w in q["name"].split()[:2]).upper(),
            shell.localise("/work/" + q["slug"] + "/", lang),
            q["name"], SAY_SEP, q["client"],
            (SAY_SEP + '<span class="say-tr">%s</span>' % h["says_tr"]) if q["tr"] else "")

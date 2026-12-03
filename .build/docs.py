@@ -139,7 +139,7 @@ PAGES = [
                  "finds out first."),
             ]),
             # 2026-12-03: the five, as toggles that write the WhatsApp message (gen_docs builder).
-            ("p", "Pick what gets in your way and the message writes itself."),
+            ("p", "Tick what applies; the WhatsApp message below lists it."),
             ("builder", {
                 "groups": [
                     ("What gets in the way", True, ["Stock I have to count", "Who owes me, and how much", "Jobs in a notebook", "Payroll by hand", "A website that is out of step"]),
@@ -342,7 +342,7 @@ PAGES = [
             ("h2", "How is it priced?"),
             ("p", "€20 an hour, counting the hours actually worked. An 8-hour day is €160. Before a task starts you get the estimate in hours, and larger projects can be agreed as a block of days."),
             ("h2", "What is the task?"),
-            ("p", "Pick what fits and the message writes itself. The consultant reads it before the meeting."),
+            ("p", "Tick what applies, and the consultant reads the message before the meeting."),
             ("builder", {
                 "groups": [
                     ("System", False, ["S/4HANA", "ECC", "Conversion from ECC to S/4HANA"]),

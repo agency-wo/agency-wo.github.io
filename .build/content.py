@@ -500,7 +500,7 @@ SERVICES = [
              "is the most common way an ad budget is wasted here."),
         ],
         "fig": "crossover",
-        "sig": {"kind": "budget", "range": [100, 3000, 400, 50], "h": "Your budget and our fee, side by side", "lead": "The budget goes from your card to Meta. Our fee is separate, so you always see what the ads cost and what the work costs.", "slider": "Your monthly budget for the ads", "to_meta": "To Meta, paid by you", "our_fee": "Our fee, a month", "together": "Together, a month", "from": "from", "note": "No figure here promises clicks or sales: what a budget buys depends on the trade and the town.", "wa": "Ask about ads on WhatsApp", "hi": "Hello minarank studio, I would like to run Meta ads for my business. Budget: about"},
+        "sig": {"kind": "budget", "range": [100, 3000, 400, 50], "h": "Your budget, our fee and the total", "lead": "The budget goes from your card to Meta. Our fee is separate, so you always see what the ads cost and what the work costs.", "slider": "Your monthly budget for the ads", "to_meta": "To Meta, paid by you", "our_fee": "Our fee, a month", "together": "Together, a month", "from": "from", "note": "No figure here promises clicks or sales: what a budget buys depends on the trade and the town.", "wa": "Ask about ads on WhatsApp", "hi": "Hello minarank studio, I would like to run Meta ads for my business. Budget: about"},
         "side_note": ("How we charge",
                       "A flat monthly fee for the work. Never a percentage of what you "
                       "spend, because that pays an agency to tell you to spend more."),
