@@ -138,6 +138,23 @@ PAGES = [
                  "Somebody spends an evening making 2 lists agree, or the customer" + NL +
                  "finds out first."),
             ]),
+            # 2026-12-03: the five, as toggles that write the WhatsApp message (gen_docs builder).
+            ("p", "Pick what gets in your way and the message writes itself."),
+            ("builder", {
+                "groups": [
+                    ("What gets in the way", True, ["Stock I have to count", "Who owes me, and how much", "Jobs in a notebook", "Payroll by hand", "A website that is out of step"]),
+                    ("Your trade", False, ["A shop", "A workshop or repairs", "An office or services", "Something else"]),
+                    ("Who would use it", False, ["Just me", "2 to 5 people", "More than 5"]),
+                ],
+                "prefill": "WA_SYSTEMS",
+                "out_h": "Your message",
+                "empty": "Nothing picked yet.",
+                "hi": "Hello minarank studio, I would like to talk about software for my business:",
+                "note": "We reply with what it would take, and the price comes after we look.",
+                "wa": "Send it on WhatsApp",
+                "mail": "or by email",
+                "subject": "Software for my business",
+            }),
 
             ("h2", "What we build"),
             ("p", "Start from that list and the software stops being mysterious. People "
@@ -333,6 +350,7 @@ PAGES = [
                     ("The work", True, ["New development", "Interface (IDoc, EDI, API)", "Report or form", "Change to a standard process", "Data migration", "Support and incidents"]),
                     ("Size", False, ["A few hours", "A few days", "A few weeks", "Not sure yet"]),
                 ],
+                "prefill": "WA_MEETING",
                 "out_h": "Your message",
                 "empty": "Nothing picked yet.",
                 "hi": "Hello minarank studio, I would like to book a meeting with the SAP consultant about this task:",
@@ -790,6 +808,10 @@ PAGES = [
                         "one time",
                         "The faults on the site, what each page says, and your "
                         "Google Business Profile."),
+                       ("Google Business Profile",
+                        "one time",
+                        "Categories, services, hours, photos and the questions "
+                        "people ask. SEO already includes it."),
                        ("A logo",
                         "",
                         "Vector files for print, and a small version for a "
@@ -826,6 +848,8 @@ PAGES = [
                 "renews once a year.",
                 "<strong>Changes after delivery: €25 an hour,</strong> only "
                 "when you ask for them. Nothing by subscription.",
+                "<strong>A deposit set for each project,</strong> written "
+                "beside the price before we start.",
                 "<strong>It is your property.</strong> The domain, the code "
                 "and the content are yours."]),
               ("h2",
@@ -881,6 +905,9 @@ PAGES = [
               ("p",
                "It does not repeat by the month. New pages and more writing "
                "get a quote when you want them."),
+              ("p",
+               "The Google Business Profile on its own, without the site, "
+               "starts at €80."),
               ("h2",
                "What does a logo cost?"),
               ("p",

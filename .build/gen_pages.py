@@ -18,6 +18,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import i18n  # noqa: E402
 import l10n  # noqa: E402
 from proof_chart import growth_chart  # noqa: E402
+import price_data  # noqa: E402
 import shell  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -355,6 +356,74 @@ def signature_band(svc, lang):
             '    <div class="wrap">',
             f'      <p class="sig-h">{sig["h"]}</p>',
             aiq_block(6, strings, sig["trade_default"], sig["city_default"]),
+            '    </div>',
+            '    </div>'])
+    if sig["kind"] == "budget":
+        # /meta-ads/: the budget beside our fee, never mixed. js/budget.js moves the
+        # figures and rewrites the message; without it the band shows the default.
+        fee = price_data.PRICES["adds"][-1][0]          # Meta ads, from 400 a month
+        lo, hi, at, step = sig["range"]
+        m = lambda n: price_data.money(n, lang)                      # noqa: E731
+        q = lambda s: s.replace('"', "&quot;")                       # noqa: E731
+        return NL.join([
+            f'    <div class="zone zone-ink on-ink sig sig-budget" data-budget data-fee="{fee}" '
+            f'data-money="{price_data.MONEY[lang][0]}" data-sep="{price_data.MONEY[lang][1]}" '
+            f'data-from="{q(sig["from"])}" data-hi="{q(sig["hi"])}">',
+            '    <div class="wrap">',
+            f'      <p class="sig-h">{sig["h"]}</p>',
+            f'      <p class="sig-lead">{L(sig["lead"], lang)}</p>',
+            '      <div class="bd">',
+            f'        <label class="bd-l" for="bd-r">{sig["slider"]}</label>',
+            f'        <input id="bd-r" type="range" min="{lo}" max="{hi}" step="{step}" value="{at}" '
+            f'aria-describedby="bd-note">',
+            '        <div class="bd-rows">',
+            f'          <p class="bd-row"><span>{sig["to_meta"]}</span><b class="bd-budget">{m(at)}</b></p>',
+            f'          <p class="bd-row"><span>{sig["our_fee"]}</span><b>{sig["from"]} {m(fee)}</b></p>',
+            f'          <p class="bd-row bd-total"><span>{sig["together"]}</span>'
+            f'<b class="bd-sum" aria-live="polite">{sig["from"]} {m(at + fee)}</b></p>',
+            '        </div>',
+            f'        <p class="bd-note" id="bd-note">{sig["note"]}</p>',
+            f'        <p class="bd-go"><a class="go-wa bd-wa" href="{shell.wa_text_href(lang, "WA_ADS")}" '
+            f'target="_blank" rel="noopener noreferrer">{sig["wa"]} {shell.ARROW}</a></p>',
+            '      </div>',
+            '    </div>',
+            '    </div>',
+            f'    <script src="{shell.stamped("/js/budget.js")}" defer></script>'])
+    if sig["kind"] == "sites":
+        # /web-design/: the seven live sites as a strip, then the three steps of the price
+        # board, each opening /prices/ there. Figures from price_data, words from /prices/.
+        clients = i18n.load("clients", "CLIENTS", lang)
+        prices = next(r for r in i18n.load("docs", "PAGES", lang) if r["url"] == "/prices/")
+        cards = []
+        for c in clients:
+            src_, w, h, alt = c["plate"]
+            href = shell.localise("/work/" + c["slug"] + "/", lang)
+            cards.append(
+                f'        <li><a href="{href}"><img src="{shell.stamped("/assets/plates/" + src_)}" '
+                f'srcset="{shell.with_720("/assets/plates/" + src_, w)}" sizes="(min-width: 1000px) 440px, 78vw" '
+                f'width="{w}" height="{h}" alt="{alt}" loading="lazy" decoding="async">'
+                f'<span class="strip-n">{c["name"]}</span><span class="strip-w">{c["where"]}. {c["trade"]}.</span></a></li>')
+        board = prices["board"]
+        steps = []
+        for (name, _text, _items), cost in zip(board["tiers"], price_data.PRICES["site"]):
+            steps.append(f'        <li><a href="{shell.localise("/prices/", lang)}#build">'
+                         f'<span class="st-from">{board["from"]}</span>'
+                         f'<b class="st-price">{price_data.money(cost, lang)}</b>'
+                         f'<span class="st-name">{name}</span></a></li>')
+        return NL.join([
+            '    <div class="zone zone-ink on-ink sig sig-sites">',
+            '    <div class="wrap">',
+            f'      <p class="sig-h">{sig["h"]}</p>',
+            f'      <p class="sig-lead">{L(sig["lead"], lang)}</p>',
+            '    </div>',
+            f'      <ul class="strip" tabindex="0" aria-label="{sig["strip_label"]}">',
+            NL.join(cards),
+            '      </ul>',
+            '    <div class="wrap">',
+            f'      <p class="st-h">{sig["steps_h"]}</p>',
+            '      <ol class="steps">',
+            NL.join(steps),
+            '      </ol>',
             '    </div>',
             '    </div>'])
     raise AssertionError("no such signature: " + sig["kind"])

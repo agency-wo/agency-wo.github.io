@@ -2553,6 +2553,7 @@ if sorted(_build.ORDER) != _on_disk:
 # WhatsApp in English is the same bug wearing a different hat.
 import urllib.parse as _urlparse  # noqa: E402
 _WA_CHROME = {"en": _chrome, "it": _chrome_it, "sq": _chrome_sq}
+WA_FOR_PAGE = {"/sap/": "WA_MEETING", "/systems/": "WA_SYSTEMS", "/meta-ads/": "WA_ADS"}
 for _p in all_pages:
     _wa = re.search(r'class="wa"[^>]*href="([^"]+)"', read(_p))
     if not _wa:
@@ -2577,11 +2578,12 @@ for _p in all_pages:
     # Every OTHER wa.me link (band, footer, /start/, the line under a form)
     # opens with the audit request, in this page's language (2026-10-07).
     _want_audit = _WA_CHROME[_lg].WA_AUDIT.replace("{brand}", _shell.BRAND)
-    # /sap/ asks for a meeting with the SAP consultant instead (2026-12-03): its
-    # button and task builder open with WA_MEETING. Only there.
+    # A few pages ask for something else than the audit (2026-12-03): /sap/ a meeting
+    # with the SAP consultant, /systems/ a talk about software, /meta-ads/ ads. Each
+    # line is accepted on its own page only.
     _ok = {_want_audit}
-    if _path == "/sap/":
-        _ok.add(_WA_CHROME[_lg].WA_MEETING.replace("{brand}", _shell.BRAND))
+    if _path in WA_FOR_PAGE:
+        _ok.add(getattr(_WA_CHROME[_lg], WA_FOR_PAGE[_path]).replace("{brand}", _shell.BRAND))
     for _href in re.findall(r'<a(?![^>]*class="wa")[^>]*href="(https://wa\.me/[^"]*)"', read(_p)):
         _txt = _urlparse.parse_qs(_urlparse.urlparse(_entities.unescape(_href)).query
                                   ).get("text", [""])[0]

@@ -34,7 +34,7 @@ SERVICES = [
     # ------------------------------------------------------------------ SEO --
     {
         "slug": "seo",
-        "src": "d7efd02f",
+        "src": "78429d05",
         "nav": "SEO",
         "schema_name": "Ottimizzazione per i motori di ricerca e ricerca locale",
         # 23 characters, the same as the English, and 41 with the suffix
@@ -174,7 +174,8 @@ SERVICES = [
              "700 €, una volta sola. Comprende i difetti del sito, quello che "
              "dice ogni pagina, e la scheda Google. Più filiali in tre lingue "
              "sono un lavoro più grande, e quel numero lo hai dopo che abbiamo "
-             "guardato. <a href=\"/prices/\">Tutti i prezzi</a> stanno su una "
+             "guardato. La scheda da sola parte da 80 €. "
+             "<a href=\"/prices/\">Tutti i prezzi</a> stanno su una "
              "pagina."),
             ("Lavorate solo a Durazzo?",
              "Durazzo è dove siamo e dove sono i nostri clienti, per questo "
@@ -362,7 +363,7 @@ SERVICES = [
     # ---------------------------------------------------------- WEB DESIGN --
     {
         "slug": "web-design",
-        "src": "0bbe5b47",
+        "src": "63ac55b7",
         "nav": "Siti web",
         "schema_name": "Progettazione e sviluppo di siti web",
         # 28 characters. National, for the reason the English gives: Durazzo,
@@ -486,6 +487,7 @@ SERVICES = [
              "albanese."),
         ],
         "fig": "instrument",
+        "sig": {"kind": "sites", "h": "Sette siti, online oggi", "lead": "Ognuno apre il suo caso: cosa serviva all'attività, cosa abbiamo costruito e cosa fa adesso.", "strip_label": "Sette siti di clienti", "steps_h": "Quanto costa un sito, in tre gradini"},
         "side_note": ("Verificabile adesso",
                       "Niente di questa pagina è caricato da un'altra azienda. "
                       "Apri la scheda di rete e conta."),
@@ -498,7 +500,7 @@ SERVICES = [
     # ------------------------------------------------------------ META ADS --
     {
         "slug": "meta-ads",
-        "src": "5055967c",
+        "src": "79735fc7",
         # In glossary.KEEP_ENGLISH, and identical in all 3 languages.
         "nav": "Meta ads",
         "schema_name": "Pubblicità su Meta",
@@ -615,6 +617,7 @@ SERVICES = [
              "un budget."),
         ],
         "fig": "crossover",
+        "sig": {"kind": "budget", "range": [100, 3000, 400, 50], "h": "Il tuo budget e il nostro compenso, uno accanto all'altro", "lead": "Il budget va dalla tua carta a Meta. Il nostro compenso è separato, così vedi sempre quanto costano gli annunci e quanto il lavoro.", "slider": "Il tuo budget mensile per gli annunci", "to_meta": "A Meta, pagato da te", "our_fee": "Il nostro compenso, al mese", "together": "In tutto, al mese", "from": "da", "note": "Nessuna cifra qui promette clic o vendite: quello che compra un budget dipende dal mestiere e dalla città.", "wa": "Chiedi delle campagne su WhatsApp", "hi": "Ciao minarank studio, vorrei fare campagne Meta per la mia attività. Budget: circa"},
         "side_note": ("Come ci facciamo pagare",
                       "Una tariffa mensile fissa per il lavoro. Mai una "
                       "percentuale di quello che spendi, perché quella paga "

@@ -32,7 +32,7 @@ from gen_pages import (FIGS, CONTACT_PATTERN, Contents, aiq_block, form_source, 
 # instruction sheet, and neither has a mechanism worth drawing.
 FIG_FOR = {"/systems/": "ledger", "/audit/": "scorecard"}
 # A page with parts no other page has gets its own stylesheet, so the rest do not carry it.
-CSS_FOR = {"/sap/": "/css/sap.css"}
+CSS_FOR = {"/sap/": "/css/tools.css", "/systems/": "/css/tools.css"}
 
 # The section photograph, keyed by URL for the same reason FIG_FOR is. Only
 # /systems/ takes one: it is the fifth service, and the other four live in
@@ -86,22 +86,9 @@ FORM_LAST = ("/audit/",)
 FORM_SOURCE = {"/start/": "start-audit", "/audit/": "audit-page"}
 
 
-# The figures on /prices/, in euros, and nowhere else as numbers (rule 25). docs*.py
-# holds the words around them; js/prices.js reads them off data-cost and adds.
-# (cost, per, from): per is how it repeats, from says it is a starting price.
-PRICES = {"site": (400, 800, 1600),
-          "adds": ((700, "once", False), (120, "once", False),
-                   (40, "page", False), (400, "month", True))}
+from price_data import MONEY, PRICES, money  # noqa: E402,F401  (rule 25's figures)
 SITE_PICKED = 2                 # the step that is picked when the page opens
 PAGES_RANGE = (4, 80, 12)       # catalogue pages: least, most, shown first
-MONEY = {"en": ("€{n}", ","), "it": ("{n} €", "."), "sq": ("{n} €", ".")}
-
-
-def money(n, lang):
-    pattern, sep = MONEY[lang]
-    return pattern.replace("{n}", f"{n:,}".replace(",", sep))
-
-
 def board(rec, lang):
     """The price board: three steps, four extras and a running total.
 
@@ -330,7 +317,7 @@ def block(indent, b, lang, en=None, toc=None):
         t = b[1]
         q = lambda s: fill(s, lang).replace('"', "&quot;")             # noqa: E731
         hi = fill(t["hi"], lang)
-        wa = shell.wa_meeting_href(lang)
+        wa = shell.wa_text_href(lang, t["prefill"])
         mail = "mailto:%s?subject=%s&body=%s" % (shell.EMAIL, quote(fill(t["subject"], lang)),
                                                  quote(hi))
         rows = [f'{pad}<div class="tb" data-tb data-hi="{q(t["hi"])}" data-empty="{q(t["empty"])}" '
@@ -353,7 +340,7 @@ def block(indent, b, lang, en=None, toc=None):
                  f'{pad}    <p class="tb-mail"><a href="{mail}">{fill(t["mail"], lang)}</a></p>',
                  f'{pad}  </div>',
                  f'{pad}</div>',
-                 f'{pad}<script src="{shell.stamped("/js/sap.js")}" defer></script>']
+                 f'{pad}<script src="{shell.stamped("/js/builder.js")}" defer></script>']
         return NL.join(rows)
     if kind == "links":
         rows = [pad + '<ul class="side-list">']

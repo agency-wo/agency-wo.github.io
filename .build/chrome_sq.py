@@ -57,6 +57,8 @@ SRC = {
     "REPLY_NOTE": "a2ac906b",
     "WA_PAGE": "620088c8",
     "WA_MEETING": "2c347d7f",
+    "WA_ADS": "07dd9f8d",
+    "WA_SYSTEMS": "a886152a",
     "MAIL_SUBJECT": "ab915a6b",
     "PAGE_NAMES": "3e85799f",
     "ARIA_CRUMBS": "3a789919",
@@ -373,6 +375,9 @@ REPLY_NOTE = "Përgjigjemi në WhatsApp dhe me email {turnaround}, nga e hëna n
 WA_PAGE = "Përshëndetje {brand}, të shkruaj nga faqja: {page}."
 # /sap/'s button and task builder (2026-12-03): a meeting with the SAP consultant.
 WA_MEETING = "Përshëndetje {brand}, dua të rezervoj një takim me konsulentin SAP."
+# /systems/'s task builder and /meta-ads/'s budget band (2026-12-03).
+WA_SYSTEMS = "Përshëndetje {brand}, dua të flas për një program për biznesin tim."
+WA_ADS = "Përshëndetje {brand}, dua të bëj reklama në Meta për biznesin tim."
 MAIL_SUBJECT = "Kërkesë nga faqja: {page}"
 PAGE_NAMES = {
     "/sap/": "zhvillim SAP",

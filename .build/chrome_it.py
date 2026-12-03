@@ -55,6 +55,8 @@ SRC = {
     "REPLY_NOTE": "a2ac906b",
     "WA_PAGE": "620088c8",
     "WA_MEETING": "2c347d7f",
+    "WA_ADS": "07dd9f8d",
+    "WA_SYSTEMS": "a886152a",
     "MAIL_SUBJECT": "ab915a6b",
     "PAGE_NAMES": "3e85799f",
     "ARIA_CRUMBS": "3a789919",
@@ -376,6 +378,9 @@ REPLY_NOTE = "Rispondiamo su WhatsApp e per email {turnaround}, dal lunedì al s
 WA_PAGE = "Ciao {brand}, ti scrivo dalla pagina: {page}."
 # /sap/'s button and task builder (2026-12-03): a meeting with the SAP consultant.
 WA_MEETING = "Ciao {brand}, vorrei prenotare un incontro con il consulente SAP."
+# /systems/'s task builder and /meta-ads/'s budget band (2026-12-03).
+WA_SYSTEMS = "Ciao {brand}, vorrei parlare di un software per la mia attività."
+WA_ADS = "Ciao {brand}, vorrei fare campagne Meta per la mia attività."
 MAIL_SUBJECT = "Richiesta dalla pagina: {page}"
 PAGE_NAMES = {
     "/sap/": "sviluppo SAP",

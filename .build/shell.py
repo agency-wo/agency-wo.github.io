@@ -750,6 +750,13 @@ def wa_meeting_href(lang):
     return "https://wa.me/%s?text=%s" % (WHATSAPP, urllib.parse.quote(text))
 
 
+def wa_text_href(lang, attr):
+    """A WhatsApp link opening with one of the chrome's page-specific lines (WA_MEETING,
+    WA_SYSTEMS, WA_ADS). Check 53 accepts each on its own page only (verify.WA_FOR_PAGE)."""
+    text = getattr(ch(lang), attr).replace("{brand}", BRAND)
+    return "https://wa.me/%s?text=%s" % (WHATSAPP, urllib.parse.quote(text))
+
+
 def client_mark(c):
     """One business in the homepage logo row.
 

@@ -203,7 +203,7 @@ The map is your Google Business Profile and on a phone it sits above everything 
 Can you work on a site somebody else built?
 Yes, most of our work is. If the platform makes the necessary fixes impossible we'll say so straight away, rather than bill you monthly for work it won't let us do.
 What does this cost?
-€700, one time. That covers the faults on the site, what each page says, and the Google Business Profile. Several branches in three languages is a larger job, and you get that number after we look. All the prices are on one page.
+€700, one time. That covers the faults on the site, what each page says, and the Google Business Profile. Several branches in three languages is a larger job, and you get that number after we look. The profile on its own starts at €80. All the prices are on one page.
 Do you only work in Durres?
 Durres is where we are and where our clients are, which is why the proof on this site comes from here. The work itself is remote, so Tirana and the rest of Albania are the same job at the same rate, and we do it in Italian for businesses selling into Italy.
 Updated 3 December 2026
@@ -326,6 +326,19 @@ https://minarankstudio.com/web-design/
 
 A site that loads before your customer gives up.
 You're standing inside the example. Every claim on this page can be checked on this page, in about 30 seconds.
+Seven sites, live today
+Each one opens its case: what the business needed, what we built and what it does now.
+Iglisi WatchDurres, Albania. Watch sales and repair.
+Victoria BoutiqueDurres, Albania. Fashion.
+Intimo BrunaDurres, Albania. Lingerie.
+ProAffyEnglish language. Heating and cooling.
+Census PropertiesDurres, Albania. Estate agency.
+Vila FlamuriGolem, Albania. Holiday apartments.
+Toni KonstruksionDurres, Albania. Steel buildings and laser cutting.
+What a website costs, in three steps
+from€400A simple site
+from€800More pages or languages
+from€1,600Made for your trade
 A website has one job before it has any other: load, say what it is, and let somebody act. Everything after that is decoration, and the way it's built sets the ceiling on everything you might want to do later.
 How much does a website cost?
 A website from us starts at €400, and one with features made for your trade at €1,600. The 2027 prices say what each one buys, and telling us what the site has to do gets you the exact one. Ours carry no theme licence and no monthly fee, so nothing renews in year 2.
@@ -397,6 +410,14 @@ https://minarankstudio.com/meta-ads/
 
 Get customers this week.
 Paid social is the fastest way to find out whether your offer works, and the fastest way to spend money proving it doesn't.
+Your budget and our fee, side by side
+The budget goes from your card to Meta. Our fee is separate, so you always see what the ads cost and what the work costs.
+Your monthly budget for the ads
+To Meta, paid by you€400
+Our fee, a monthfrom €400
+Together, a monthfrom €800
+No figure here promises clicks or sales: what a budget buys depends on the trade and the town.
+Ask about ads on WhatsApp
 Which of those two you get is almost never down to the targeting. It's the offer, the picture, and what happens in the 90 seconds after somebody taps. Ads carry the weeks while the slower work underneath builds up, and the two need each other.
 Are Meta ads worth it for a small shop?
 Meta ads are worth it for a small shop when the offer already works and somebody replies fast. They buy customers this week while the slower search work builds. They are not a fix for a weak offer, and most of the result is decided in the 90 seconds after somebody taps.
@@ -481,6 +502,26 @@ already keep.
 "The website says we have it. We sold it 3 weeks ago."
 Somebody spends an evening making 2 lists agree, or the customer
 finds out first.
+Pick what gets in your way and the message writes itself.
+What gets in the way
+Stock I have to count
+Who owes me, and how much
+Jobs in a notebook
+Payroll by hand
+A website that is out of step
+Your trade
+A shop
+A workshop or repairs
+An office or services
+Something else
+Who would use it
+Just me
+2 to 5 people
+More than 5
+Your message
+We reply with what it would take, and the price comes after we look.
+Send it on WhatsApp
+or by email
 What we build
 Start from that list and the software stops being mysterious. People call
 it a CRM, which just means one place that holds everything the business
@@ -5115,6 +5156,8 @@ No website
 Add to it
 SEOThe faults on the site, what each page says, and your Google Business Profile.
 €700one time
+Google Business ProfileCategories, services, hours, photos and the questions people ask. SEO already includes it.
+from €80one time
 A logoVector files for print, and a small version for a browser tab.
 €120
 A catalogueLaid out from your product list and your photographs, for the printer and for phones.
@@ -5132,6 +5175,7 @@ The figure in writing before any work starts.
 Three rounds of changes. Send everything you want changed in one message, three times. A fourth round gets a price before we start it.
 No monthly fee for the site. The domain renews once a year.
 Changes after delivery: €25 an hour, only when you ask for them. Nothing by subscription.
+A deposit set for each project, written beside the price before we start.
 It is your property. The domain, the code and the content are yours.
 What do you send us?
 The delivery date counts from the day all of these have arrived.
@@ -5152,6 +5196,7 @@ Project pages, film and a company profile. Toni Konstruksion shows its buildings
 What does SEO cost from us?
 SEO is €700, one time. It covers the faults on the site, what each page says, and your Google Business Profile with its categories, services, hours and photographs. How that work is done has its own page.
 It does not repeat by the month. New pages and more writing get a quote when you want them.
+The Google Business Profile on its own, without the site, starts at €80.
 What does a logo cost?
 A logo costs €120. You get vector files that print sharply at any size, and a smaller version that stays readable in a browser tab. The tests a logo has to pass are written out, with three we drew.
 What does a catalogue cost?

@@ -121,7 +121,8 @@ SERVICES = [
              "€700, one time. That covers the faults on the site, what each "
              "page says, and the Google Business Profile. Several branches in "
              "three languages is a larger job, and you get that number after "
-             "we look. <a href=\"/prices/\">All the prices</a> are on one page."),
+             "we look. The profile on its own starts at €80. "
+             "<a href=\"/prices/\">All the prices</a> are on one page."),
             ("Do you only work in Durres?",
              "Durres is where we are and where our clients are, which is why "
              "the proof on this site comes from here. The work itself is "
@@ -392,6 +393,7 @@ SERVICES = [
              "a different job from translating an Albanian site."),
         ],
         "fig": "instrument",
+        "sig": {"kind": "sites", "h": "Seven sites, live today", "lead": "Each one opens its case: what the business needed, what we built and what it does now.", "strip_label": "Seven client sites", "steps_h": "What a website costs, in three steps"},
         "side_note": ("Checkable right now",
                       "Nothing on this page is loaded from another company. Open the "
                       "network tab and count."),
@@ -498,6 +500,7 @@ SERVICES = [
              "is the most common way an ad budget is wasted here."),
         ],
         "fig": "crossover",
+        "sig": {"kind": "budget", "range": [100, 3000, 400, 50], "h": "Your budget and our fee, side by side", "lead": "The budget goes from your card to Meta. Our fee is separate, so you always see what the ads cost and what the work costs.", "slider": "Your monthly budget for the ads", "to_meta": "To Meta, paid by you", "our_fee": "Our fee, a month", "together": "Together, a month", "from": "from", "note": "No figure here promises clicks or sales: what a budget buys depends on the trade and the town.", "wa": "Ask about ads on WhatsApp", "hi": "Hello minarank studio, I would like to run Meta ads for my business. Budget: about"},
         "side_note": ("How we charge",
                       "A flat monthly fee for the work. Never a percentage of what you "
                       "spend, because that pays an agency to tell you to spend more."),

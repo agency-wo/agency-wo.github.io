@@ -71,7 +71,7 @@ PAGES = [
     # -------------------------------------------------------------- SYSTEMS --
     {
         "url": "/systems/",
-     "src": "fdc37319",
+     "src": "eff60e62",
         "nav": "Software me porosi",
         # 38 characters against the 52 the title budget leaves once shell.head
         # appends " · minarank studio".
@@ -141,6 +141,23 @@ PAGES = [
                  "Dikush harxhon një mbrëmje për të përputhur 2 lista, ose e" + NL +
                  "merr vesh i pari klienti."),
             ]),
+            # 2026-12-03: the five, as toggles that write the WhatsApp message (gen_docs builder).
+            ("p", "Zgjidh çfarë të pengon dhe mesazhi shkruhet vetë."),
+            ("builder", {
+                "groups": [
+                    ("Çfarë të pengon", True, ["Gjendja që duhet numëruar", "Kush më detyrohet, dhe sa", "Punët në një fletore", "Pagat me dorë", "Një faqe që nuk përditësohet"]),
+                    ("Zanati yt", False, ["Një dyqan", "Një punishte ose riparime", "Një zyrë ose shërbime", "Diçka tjetër"]),
+                    ("Kush do ta përdorte", False, ["Vetëm unë", "2 deri në 5 veta", "Më shumë se 5"]),
+                ],
+                "prefill": "WA_SYSTEMS",
+                "out_h": "Mesazhi yt",
+                "empty": "Ende asgjë e zgjedhur.",
+                "hi": "Përshëndetje minarank studio, dua të flas për një program për biznesin tim:",
+                "note": "Të përgjigjemi me çfarë do të duhej, dhe çmimi vjen pasi të kemi parë.",
+                "wa": "Dërgoje në WhatsApp",
+                "mail": "ose me email",
+                "subject": "Një program për biznesin tim",
+            }),
 
             ("h2", "Çfarë ndërtojmë"),
             ("p", "Nisu nga ajo listë dhe software-i pushon së qeni mister. Njerëzit "
@@ -252,7 +269,7 @@ PAGES = [
     # ------------------------------------------------------------------ SAP --
     {
         "url": "/sap/",
-     "src": "84cb5880",
+     "src": "6e61f1e6",
         "nav": "Zhvillim SAP",
         "title": "Zhvillues SAP ABAP për S/4HANA",
         "description": "Një zhvillues SAP ABAP për S/4HANA dhe ECC: procese të reja, konvertime, ndërfaqe, raporte dhe mbështetje. Në distancë, në anglisht ose italisht, 20 € në orë.",
@@ -325,6 +342,7 @@ PAGES = [
                     ("Puna", True, ["Zhvillim i ri", "Ndërfaqe (IDoc, EDI, API)", "Raport ose formular", "Ndryshim në një proces standard", "Migrim të dhënash", "Mbështetje dhe incidente"]),
                     ("Madhësia", False, ["Disa orë", "Disa ditë", "Disa javë", "Nuk e di ende"]),
                 ],
+                "prefill": "WA_MEETING",
                 "out_h": "Mesazhi yt",
                 "empty": "Ende asgjë e zgjedhur.",
                 "hi": "Përshëndetje minarank studio, dua të rezervoj një takim me konsulentin SAP për këtë punë:",
@@ -705,7 +723,7 @@ PAGES = [
     # --------------------------------------------------------------- PRICES --
     {
         "url": "/prices/",
-     "src": "4f8cba00",
+     "src": "3748797e",
         "nav": "Çmimet",
         "title": "Çmimet 2027: faqe interneti, SEO, logo, katalogë",
         "description": "Çmimet e vitit 2027, në euro: faqe interneti nga 400 €, me "
@@ -743,6 +761,10 @@ PAGES = [
                         "një herë",
                         "Difektet e faqes, çfarë thotë çdo nënfaqe, dhe "
                         "profili yt i Google."),
+                       ("Profili i Google",
+                        "një herë",
+                        "Kategoritë, shërbimet, oraret, fotot dhe pyetjet që bën "
+                        "njerëzit. SEO e përfshin tashmë."),
                        ("Një logo",
                         "",
                         "Skedarë vektorialë për shtyp, dhe një version i vogël "
@@ -779,6 +801,8 @@ PAGES = [
                 "rinovohet një herë në vit.",
                 "<strong>Ndryshime pas dorëzimit: 25 € në orë,</strong> vetëm "
                 "kur i kërkon. Asnjë abonim.",
+                "<strong>Një paradhënie e caktuar për çdo projekt,</strong> "
+                "e shkruar pranë çmimit para se të nisim.",
                 "<strong>Është pronë e jotja.</strong> Domeni, kodi dhe "
                 "përmbajtja janë të tuat."]),
               ("h2",
@@ -835,6 +859,8 @@ PAGES = [
               ("p",
                "Nuk përsëritet çdo muaj. Faqet e reja dhe tekstet e tjera "
                "marrin ofertë kur i do."),
+              ("p",
+               "Profili i Google më vete, pa faqen, nis nga 80 €."),
               ("h2",
                "Sa kushton një logo?"),
               ("p",

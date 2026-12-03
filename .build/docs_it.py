@@ -71,7 +71,7 @@ PAGES = [
     # -------------------------------------------------------------- SYSTEMS --
     {
         "url": "/systems/",
-     "src": "fdc37319",
+     "src": "eff60e62",
         "nav": "Software su misura",
         # 37 characters against the 52 the title budget leaves once shell.head
         # appends " · minarank studio".
@@ -143,6 +143,23 @@ PAGES = [
                  "Qualcuno passa una serata a far quadrare 2 elenchi, oppure lo" + NL +
                  "scopre prima il cliente."),
             ]),
+            # 2026-12-03: the five, as toggles that write the WhatsApp message (gen_docs builder).
+            ("p", "Scegli cosa ti ostacola e il messaggio si scrive da solo."),
+            ("builder", {
+                "groups": [
+                    ("Cosa ti ostacola", True, ["Il magazzino da contare", "Chi mi deve soldi, e quanto", "I lavori su un quaderno", "Le buste paga a mano", "Un sito non aggiornato"]),
+                    ("Il tuo mestiere", False, ["Un negozio", "Un'officina o riparazioni", "Un ufficio o servizi", "Altro"]),
+                    ("Chi lo userebbe", False, ["Solo io", "Da 2 a 5 persone", "Più di 5"]),
+                ],
+                "prefill": "WA_SYSTEMS",
+                "out_h": "Il tuo messaggio",
+                "empty": "Ancora niente di scelto.",
+                "hi": "Ciao minarank studio, vorrei parlare di un software per la mia attività:",
+                "note": "Ti rispondiamo con cosa servirebbe, e il prezzo arriva dopo che abbiamo guardato.",
+                "wa": "Mandalo su WhatsApp",
+                "mail": "oppure per email",
+                "subject": "Un software per la mia attività",
+            }),
 
             ("h2", "Cosa costruiamo"),
             ("p", "Parti da quell'elenco e il software smette di essere misterioso. La "
@@ -262,7 +279,7 @@ PAGES = [
     # ------------------------------------------------------------------ SAP --
     {
         "url": "/sap/",
-     "src": "84cb5880",
+     "src": "6e61f1e6",
         "nav": "Sviluppo SAP",
         "title": "Sviluppatore SAP ABAP per S/4HANA",
         "description": "Uno sviluppatore SAP ABAP per S/4HANA ed ECC: nuovi processi, conversioni, interfacce, report e supporto. Da remoto, in italiano o in inglese, 20 € l'ora.",
@@ -335,6 +352,7 @@ PAGES = [
                     ("Il lavoro", True, ["Nuovo sviluppo", "Interfaccia (IDoc, EDI, API)", "Report o stampa", "Modifica a un processo standard", "Migrazione dati", "Supporto e incident"]),
                     ("Dimensione", False, ["Qualche ora", "Qualche giorno", "Qualche settimana", "Non lo so ancora"]),
                 ],
+                "prefill": "WA_MEETING",
                 "out_h": "Il tuo messaggio",
                 "empty": "Ancora niente di scelto.",
                 "hi": "Ciao minarank studio, vorrei prenotare un incontro con il consulente SAP per questo lavoro:",
@@ -718,7 +736,7 @@ PAGES = [
     # --------------------------------------------------------------- PRICES --
     {
         "url": "/prices/",
-     "src": "4f8cba00",
+     "src": "3748797e",
         "nav": "Prezzi",
         "title": "Prezzi 2027: siti web, SEO, loghi, cataloghi",
         "description": "I prezzi del 2027, in euro: siti web da 400 €, con funzioni su "
@@ -756,6 +774,10 @@ PAGES = [
                         "una volta",
                         "I difetti del sito, quello che dice ogni pagina, e la "
                         "tua scheda Google."),
+                       ("Scheda Google",
+                        "una volta",
+                        "Categorie, servizi, orari, foto e le domande che la "
+                        "gente fa. La SEO la comprende già."),
                        ("Un logo",
                         "",
                         "File vettoriali per la stampa, e una versione piccola "
@@ -794,6 +816,8 @@ PAGES = [
                 "dominio si rinnova una volta l'anno.",
                 "<strong>Modifiche dopo la consegna: 25 € l'ora,</strong> "
                 "solo quando le chiedi. Nessun abbonamento.",
+                "<strong>Un acconto stabilito per ogni progetto,</strong> "
+                "scritto accanto al prezzo prima di iniziare.",
                 "<strong>È tua proprietà.</strong> Il dominio, il codice e i "
                 "contenuti sono tuoi."]),
               ("h2",
@@ -850,6 +874,8 @@ PAGES = [
               ("p",
                "Non si ripete ogni mese. Pagine nuove e altri testi hanno un "
                "preventivo quando li vuoi."),
+              ("p",
+               "La scheda Google da sola, senza il sito, parte da 80 €."),
               ("h2",
                "Quanto costa un logo?"),
               ("p",

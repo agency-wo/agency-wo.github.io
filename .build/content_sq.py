@@ -36,7 +36,7 @@ SERVICES = [
     # ------------------------------------------------------------------ SEO --
     {
         "slug": "seo",
-        "src": "d7efd02f",
+        "src": "78429d05",
         "nav": "SEO",
         "schema_name": "Optimizim për motorët e kërkimit dhe kërkim lokal",
         # 21 characters, 2 fewer than the English.
@@ -161,7 +161,8 @@ SERVICES = [
             ("Sa kushton?",
              "700 €, vetëm një herë. Përfshin difektet e faqes, çfarë thotë "
              "çdo nënfaqe, dhe profilin e Google. Disa degë në tri gjuhë janë "
-             "punë më e madhe, dhe atë numër e merr pasi të kemi parë. <a "
+             "punë më e madhe, dhe atë numër e merr pasi të kemi parë. "
+             "Profili më vete nis nga 80 €. <a "
              "href=\"/prices/\">Të gjitha çmimet</a> janë në një faqe."),
             ("A punoni vetëm në Durrës?",
              "Durrësi është aty ku jemi dhe ku janë klientët tanë, prandaj "
@@ -342,7 +343,7 @@ SERVICES = [
     # ---------------------------------------------------------- WEB DESIGN --
     {
         "slug": "web-design",
-        "src": "0bbe5b47",
+        "src": "63ac55b7",
         "nav": "Faqe interneti",
         "schema_name": "Dizajn dhe zhvillim faqesh interneti",
         # 33 characters. National, because sq/blog/web-design-tirana already
@@ -466,6 +467,7 @@ SERVICES = [
              "që është punë tjetër nga përkthimi i një faqeje shqip."),
         ],
         "fig": "instrument",
+        "sig": {"kind": "sites", "h": "Shtatë faqe, në internet sot", "lead": "Secila hap rastin e vet: çfarë i duhej biznesit, çfarë ndërtuam dhe çfarë bën tani.", "strip_label": "Shtatë faqe klientësh", "steps_h": "Sa kushton një faqe, në tri shkallë"},
         "side_note": ("E kontrollueshme që tani",
                       "Asgjë në këtë faqe nuk ngarkohet nga një kompani "
                       "tjetër. Hap skedën e rrjetit dhe numëro."),
@@ -478,7 +480,7 @@ SERVICES = [
     # ------------------------------------------------------------ META ADS --
     {
         "slug": "meta-ads",
-        "src": "5055967c",
+        "src": "79735fc7",
         # In glossary.KEEP_ENGLISH, and identical in all 3 languages.
         "nav": "Meta ads",
         "schema_name": "Reklamim në Meta",
@@ -588,6 +590,7 @@ SERVICES = [
              "mënyra më e zakonshme si shpërdorohet një buxhet këtu."),
         ],
         "fig": "crossover",
+        "sig": {"kind": "budget", "range": [100, 3000, 400, 50], "h": "Buxheti yt dhe tarifa jonë, krah për krah", "lead": "Buxheti shkon nga karta jote te Meta. Tarifa jonë është më vete, që të shohësh gjithmonë sa kushtojnë reklamat dhe sa kushton puna.", "slider": "Buxheti yt mujor për reklamat", "to_meta": "Te Meta, i paguar nga ti", "our_fee": "Tarifa jonë, në muaj", "together": "Gjithsej, në muaj", "from": "nga", "note": "Asnjë shifër këtu nuk premton klikime apo shitje: çfarë blen një buxhet varet nga zanati dhe qyteti.", "wa": "Pyet për reklamat në WhatsApp", "hi": "Përshëndetje minarank studio, dua të bëj reklama në Meta për biznesin tim. Buxheti: rreth"},
         "side_note": ("Si paguhemi",
                       "Një tarifë mujore fikse për punën. Kurrë një përqindje "
                       "e asaj që shpenzon, sepse ajo paguan një agjenci që të "
