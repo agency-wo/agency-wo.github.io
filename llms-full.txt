@@ -5513,7 +5513,7 @@ Standard processes, adapted. BAdIs, user exits, BTEs and enhancements in SD, MM,
 Data migration. Master and transaction data loaded with the S/4HANA Migration Cockpit, LSMW and batch input.
 Support after go-live. Incidents and change requests traced to their cause by debugging, with transports, background jobs, logs and authorisations kept in order.
 Who does the work?
-The developer on this work has delivered greenfield S/4HANA implementations, brownfield conversions and application support for large companies, from the first build through go-live and hypercare. He works side by side with functional consultants and business users, writes object-oriented ABAP to Clean ABAP rules with unit tests, and checks custom code with ATC before it is transported.
+The developer on this work has delivered greenfield S/4HANA implementations, brownfield conversions and application support for large companies, Italian clients among them, from the first build through go-live and hypercare. He works side by side with functional consultants and business users, writes object-oriented ABAP to Clean ABAP rules with unit tests, and checks custom code with ATC before it is transported.
 Your website and SAP, from one place
 Most studios do one or the other. We also build websites, online shops and apps, so the OData service inside SAP and the page or app that reads it are made to fit each other, with one place to ask.
 How is it priced?
@@ -5526,7 +5526,7 @@ S/4HANA and ECC, including the conversion from one to the other.
 Which modules?
 SD, MM, PP and FI, with SD and FI the deepest.
 In which languages?
-English and Italian, in writing and on calls.
+English and Italian, in writing and on calls, and he has worked with Italian clients before.
 Updated 3 December 2026
 The rate
 €20 an hour, remote. An 8-hour day is €160.

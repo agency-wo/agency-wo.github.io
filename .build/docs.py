@@ -255,7 +255,7 @@ PAGES = [
     # ------------------------------------------------------------------ SAP --
     # 2026-12-03, the owner: an SAP ABAP developer works with us. Never named until he
     # confirms his contract allows it; nothing that reads as a negative; his Italian
-    # clients are not mentioned. Every capability below is from his CV. The rate is ours:
+    # clients may be mentioned (the owner, later the same day). Every capability below is from his CV. The rate is ours:
     # his company bills 150-200 a day, this is 20 an hour, 160 for 8 hours. The lead names
     # the studio and answers on its own, so it can be quoted lifted out of the page.
     {
@@ -282,7 +282,7 @@ PAGES = [
                 "<strong>Support after go-live.</strong> Incidents and change requests traced to their cause by debugging, with transports, background jobs, logs and authorisations kept in order.",
             ]),
             ("h2", "Who does the work?"),
-            ("p", "The developer on this work has delivered greenfield S/4HANA implementations, brownfield conversions and application support for large companies, from the first build through go-live and hypercare. He works side by side with functional consultants and business users, writes object-oriented ABAP to Clean ABAP rules with unit tests, and checks custom code with ATC before it is transported."),
+            ("p", "The developer on this work has delivered greenfield S/4HANA implementations, brownfield conversions and application support for large companies, Italian clients among them, from the first build through go-live and hypercare. He works side by side with functional consultants and business users, writes object-oriented ABAP to Clean ABAP rules with unit tests, and checks custom code with ATC before it is transported."),
             ("h2", "Your website and SAP, from one place"),
             ("p", "Most studios do one or the other. We also build websites, online shops and apps, so the OData service inside SAP and the page or app that reads it are made to fit each other, with one place to ask."),
             ("h2", "How is it priced?"),
@@ -293,7 +293,7 @@ PAGES = [
             ("Can you work in our system from outside?", "Yes, through the access your basis team gives: a VPN or SAP GUI connection and a user with the roles the task needs."),
             ("Which SAP versions?", "S/4HANA and ECC, including the conversion from one to the other."),
             ("Which modules?", "SD, MM, PP and FI, with SD and FI the deepest."),
-            ("In which languages?", "English and Italian, in writing and on calls."),
+            ("In which languages?", "English and Italian, in writing and on calls, and he has worked with Italian clients before."),
         ],
         "aside": ("At a glance", [
             ("The rate", [("p", "€20 an hour, remote. An 8-hour day is €160.")]),

@@ -252,7 +252,7 @@ PAGES = [
     # ------------------------------------------------------------------ SAP --
     {
         "url": "/sap/",
-     "src": "99298797",
+     "src": "1679bd6b",
         "nav": "Zhvillim SAP",
         "title": "Zhvillues SAP ABAP për S/4HANA",
         "description": "Një zhvillues SAP ABAP për S/4HANA dhe ECC: procese të reja, konvertime, ndërfaqe, raporte dhe mbështetje. Në distancë, në anglisht ose italisht, 20 € në orë.",
@@ -275,7 +275,7 @@ PAGES = [
                 "<strong>Mbështetje pas go-live.</strong> Incidente dhe kërkesa për ndryshime të zgjidhura që nga shkaku me debug, me transporte, punë në sfond, regjistra dhe autorizime në rregull.",
             ]),
             ("h2", "Kush e bën punën?"),
-            ("p", "Zhvilluesi që e ndjek këtë punë ka realizuar implementime S/4HANA greenfield, konvertime brownfield dhe mbështetje aplikative për kompani të mëdha, nga zhvillimi i parë deri te go-live dhe hypercare. Punon krah për krah me konsulentët funksionalë dhe përdoruesit, shkruan ABAP të orientuar nga objektet sipas rregullave Clean ABAP me teste njësie, dhe e kontrollon kodin me ATC para se të transportohet."),
+            ("p", "Zhvilluesi që e ndjek këtë punë ka realizuar implementime S/4HANA greenfield, konvertime brownfield dhe mbështetje aplikative për kompani të mëdha, edhe për klientë italianë, nga zhvillimi i parë deri te go-live dhe hypercare. Punon krah për krah me konsulentët funksionalë dhe përdoruesit, shkruan ABAP të orientuar nga objektet sipas rregullave Clean ABAP me teste njësie, dhe e kontrollon kodin me ATC para se të transportohet."),
             ("h2", "Faqja jote dhe SAP, nga një vend i vetëm"),
             ("p", "Shumica bëjnë njërën ose tjetrën. Ne ndërtojmë edhe faqe interneti, dyqane online dhe aplikacione, kështu që shërbimi OData brenda SAP dhe faqja ose aplikacioni që e lexon bëhen për t'u përshtatur me njëri-tjetrin, me një vend të vetëm ku pyet."),
             ("h2", "Si paguhet?"),
@@ -286,7 +286,7 @@ PAGES = [
             ("A mund të punoni në sistemin tonë nga jashtë?", "Po, me aksesin që na jep ekipi juaj basis: një VPN ose një lidhje SAP GUI dhe një përdorues me rolet që i duhen punës."),
             ("Cilat versione të SAP?", "S/4HANA dhe ECC, përfshirë konvertimin nga njëri te tjetri."),
             ("Cilat module?", "SD, MM, PP dhe FI, ku SD dhe FI janë më të thellat."),
-            ("Në cilat gjuhë?", "Anglisht dhe italisht, me shkrim dhe në telefonata."),
+            ("Në cilat gjuhë?", "Anglisht dhe italisht, me shkrim dhe në telefonata, dhe ka punuar edhe me klientë italianë."),
         ],
         "aside": ("Në pak fjalë", [
             ("Tarifa", [("p", "20 € në orë, në distancë. Një ditë me 8 orë kushton 160 €.")]),

@@ -262,7 +262,7 @@ PAGES = [
     # ------------------------------------------------------------------ SAP --
     {
         "url": "/sap/",
-     "src": "99298797",
+     "src": "1679bd6b",
         "nav": "Sviluppo SAP",
         "title": "Sviluppatore SAP ABAP per S/4HANA",
         "description": "Uno sviluppatore SAP ABAP per S/4HANA ed ECC: nuovi processi, conversioni, interfacce, report e supporto. Da remoto, in italiano o in inglese, 20 € l'ora.",
@@ -285,7 +285,7 @@ PAGES = [
                 "<strong>Supporto dopo il go-live.</strong> Incident e change request risolti alla causa con il debug, con trasporti, job in background, log e autorizzazioni in ordine.",
             ]),
             ("h2", "Chi fa il lavoro?"),
-            ("p", "Lo sviluppatore che segue questo lavoro ha realizzato implementazioni S/4HANA greenfield, conversioni brownfield e supporto applicativo per grandi aziende, dal primo sviluppo fino al go-live e all'hypercare. Lavora a fianco dei consulenti funzionali e degli utenti, scrive ABAP a oggetti secondo le regole Clean ABAP con test unitari, e controlla il codice custom con ATC prima che venga trasportato."),
+            ("p", "Lo sviluppatore che segue questo lavoro ha realizzato implementazioni S/4HANA greenfield, conversioni brownfield e supporto applicativo per grandi aziende, anche per clienti italiani, dal primo sviluppo fino al go-live e all'hypercare. Lavora a fianco dei consulenti funzionali e degli utenti, scrive ABAP a oggetti secondo le regole Clean ABAP con test unitari, e controlla il codice custom con ATC prima che venga trasportato."),
             ("h2", "Il tuo sito e SAP, da un posto solo"),
             ("p", "Quasi tutti fanno l'uno o l'altro. Noi costruiamo anche siti, negozi online e app, così il servizio OData dentro SAP e la pagina o l'app che lo legge sono fatti per stare insieme, con un solo posto a cui chiedere."),
             ("h2", "Come si paga?"),
@@ -296,7 +296,7 @@ PAGES = [
             ("Potete lavorare nel nostro sistema da remoto?", "Sì, con l'accesso che ci dà il vostro team basis: una VPN o una connessione SAP GUI e un utente con i ruoli che servono al lavoro."),
             ("Quali versioni di SAP?", "S/4HANA ed ECC, compresa la conversione dall'una all'altra."),
             ("Quali moduli?", "SD, MM, PP e FI, con SD e FI i più approfonditi."),
-            ("In quali lingue?", "Italiano e inglese, per scritto e nelle call."),
+            ("In quali lingue?", "Italiano e inglese, per scritto e nelle call, e ha già lavorato con clienti italiani."),
         ],
         "aside": ("In sintesi", [
             ("La tariffa", [("p", "20 € l'ora, da remoto. Una giornata di 8 ore costa 160 €.")]),
