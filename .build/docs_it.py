@@ -71,7 +71,7 @@ PAGES = [
     # -------------------------------------------------------------- SYSTEMS --
     {
         "url": "/systems/",
-     "src": "43d74516",
+     "src": "fdc37319",
         "nav": "Software su misura",
         # 37 characters against the 52 the title budget leaves once shell.head
         # appends " · minarank studio".
@@ -250,12 +250,60 @@ PAGES = [
             ("Vedi anche", [
                 ("links", [("/work/", "Dove sono in funzione"),
                            ("/web-design/", "Siti web"),
-                           ("/audit/", "Cosa misura l'audit gratuito")]),
+                           ("/audit/", "Cosa misura l'audit gratuito"),
+                           ("/sap/", "Sviluppo SAP")]),
             ]),
         ]),
         "cta": "Quale di quelle 5 è la tua?",
         "cta_note": "Dicci quella che ti dà più fastidio e ti diciamo cosa serve per "
                     "sistemarla.",
+    },
+
+    # ------------------------------------------------------------------ SAP --
+    {
+        "url": "/sap/",
+     "src": "99298797",
+        "nav": "Sviluppo SAP",
+        "title": "Sviluppatore SAP ABAP per S/4HANA",
+        "description": "Uno sviluppatore SAP ABAP per S/4HANA ed ECC: nuovi processi, conversioni, interfacce, report e supporto. Da remoto, in italiano o in inglese, 20 € l'ora.",
+        "og_desc": "ABAP per S/4HANA ed ECC, dallo sviluppo al go-live, a 20 € l'ora.",
+        "schema": {"name": "Sviluppo SAP ABAP", "type": "Sviluppo SAP ABAP",
+                   "description": "Sviluppo ABAP per SAP S/4HANA ed ECC: CDS e RAP, servizi OData, interfacce IDoc, EDI e API, report ALV e moduli, enhancement in SD, MM, PP e FI, migrazione dati e supporto dopo il go-live."},
+        "h1": "Sviluppo ABAP per SAP S/4HANA ed ECC, a 20 € l'ora.",
+        "standfirst": "Nuovi processi S/4HANA, il passaggio da ECC, le interfacce con i sistemi intorno a SAP e i report che i tuoi utenti continuano a chiedere.",
+        "blocks": [
+            ("lead", "minarank studio scrive ABAP per SAP S/4HANA ed ECC: nuovi processi con CDS e RAP, la conversione da ECC, interfacce IDoc, EDI e API, report ALV e moduli, enhancement in SD, MM, PP e FI, migrazione dati e supporto dopo il go-live. Il lavoro è da remoto, in italiano o in inglese, a 20 € l'ora."),
+            ("p", "Quasi mai il lavoro su SAP è un sistema nuovo. È un report che l'ufficio vendite ha già chiesto due volte, un'interfaccia con un partner, o un processo standard che va quasi bene. Quel lavoro si scrive in ABAP, ed è il lavoro che prendiamo in carico."),
+            ("h2", "Cosa costruiamo in SAP?"),
+            ("ul", [
+                "<strong>Nuovi processi S/4HANA.</strong> Modelli dati CDS e business object RAP, esposti come servizi OData per i front-end e per le app fuori da SAP.",
+                "<strong>Il passaggio da ECC.</strong> Codice custom riscritto in ABAP moderno con ABAP SQL e viste CDS, controllato con ATC e corretto prima del go-live.",
+                "<strong>Interfacce.</strong> IDoc in entrata e in uscita su ALE, EDI con i partner, RFC e BAPI, REST e OData, e file in XML o JSON.",
+                "<strong>Report e schermate.</strong> Report ALV, upload e download da Excel, transazioni module pool, Smart Forms e SAPscript.",
+                "<strong>Processi standard, adattati.</strong> BAdI, user exit, BTE ed enhancement in SD, MM, PP e FI, con sostituzioni e validazioni FI per le regole di registrazione.",
+                "<strong>Migrazione dati.</strong> Dati anagrafici e transazionali caricati con l'S/4HANA Migration Cockpit, LSMW e batch input.",
+                "<strong>Supporto dopo il go-live.</strong> Incident e change request risolti alla causa con il debug, con trasporti, job in background, log e autorizzazioni in ordine.",
+            ]),
+            ("h2", "Chi fa il lavoro?"),
+            ("p", "Lo sviluppatore che segue questo lavoro ha realizzato implementazioni S/4HANA greenfield, conversioni brownfield e supporto applicativo per grandi aziende, dal primo sviluppo fino al go-live e all'hypercare. Lavora a fianco dei consulenti funzionali e degli utenti, scrive ABAP a oggetti secondo le regole Clean ABAP con test unitari, e controlla il codice custom con ATC prima che venga trasportato."),
+            ("h2", "Il tuo sito e SAP, da un posto solo"),
+            ("p", "Quasi tutti fanno l'uno o l'altro. Noi costruiamo anche siti, negozi online e app, così il servizio OData dentro SAP e la pagina o l'app che lo legge sono fatti per stare insieme, con un solo posto a cui chiedere."),
+            ("h2", "Come si paga?"),
+            ("p", "20 € l'ora, contando le ore lavorate davvero. Una giornata di 8 ore costa 160 €. Prima di iniziare ricevi la stima in ore, e i progetti più grandi si possono concordare a pacchetti di giornate."),
+        ],
+        "faq_h": "Domande prima di una call",
+        "faq": [
+            ("Potete lavorare nel nostro sistema da remoto?", "Sì, con l'accesso che ci dà il vostro team basis: una VPN o una connessione SAP GUI e un utente con i ruoli che servono al lavoro."),
+            ("Quali versioni di SAP?", "S/4HANA ed ECC, compresa la conversione dall'una all'altra."),
+            ("Quali moduli?", "SD, MM, PP e FI, con SD e FI i più approfonditi."),
+            ("In quali lingue?", "Italiano e inglese, per scritto e nelle call."),
+        ],
+        "aside": ("In sintesi", [
+            ("La tariffa", [("p", "20 € l'ora, da remoto. Una giornata di 8 ore costa 160 €.")]),
+            ("Vedi anche", [("links", [("/systems/", "Software su misura"), ("/prices/", "Tutti i prezzi"), ("/start/", "Inizia un progetto")])]),
+        ]),
+        "cta": "Raccontaci il tuo sistema SAP.",
+        "cta_note": "La versione, i moduli e il lavoro da fare. Fissiamo una call, e dopo arriva la stima in ore.",
     },
 
     # --------------------------------------------------------------- STUDIO --
@@ -617,7 +665,7 @@ PAGES = [
     # --------------------------------------------------------------- PRICES --
     {
         "url": "/prices/",
-     "src": "b6ba7af6",
+     "src": "4f8cba00",
         "nav": "Prezzi",
         "title": "Prezzi 2027: siti web, SEO, loghi, cataloghi",
         "description": "I prezzi del 2027, in euro: siti web da 400 €, con funzioni su "
@@ -691,6 +739,8 @@ PAGES = [
                 "quarto giro ha un prezzo prima che lo cominciamo.",
                 "<strong>Nessun canone mensile</strong> per il sito. Il "
                 "dominio si rinnova una volta l'anno.",
+                "<strong>Modifiche dopo la consegna: 25 € l'ora,</strong> "
+                "solo quando le chiedi. Nessun abbonamento.",
                 "<strong>È tua proprietà.</strong> Il dominio, il codice e i "
                 "contenuti sono tuoi."]),
               ("h2",
@@ -787,7 +837,10 @@ PAGES = [
                 "<strong>Traduzioni che mantengono l'impaginazione, 8 € a "
                 "pagina.</strong> Manuali, cataloghi, menu e listini in "
                 "albanese, italiano o inglese, con l'aspetto di prima. Così "
-                "abbiamo portato in albanese più di 100 manuali tecnici."]),
+                "abbiamo portato in albanese più di 100 manuali tecnici.",
+                "<strong>Sviluppo SAP in ABAP, 20 € l'ora.</strong> Progetti "
+                "S/4HANA, il passaggio da ECC, interfacce e report, da remoto. "
+                "<a href=\"/sap/\">Cosa comprende</a>."]),
               ("h2",
                "Cosa ha un prezzo solo dopo aver guardato?"),
               ("p",

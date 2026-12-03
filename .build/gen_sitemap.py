@@ -28,7 +28,7 @@ NL = chr(10)
 SKIP = {".git", ".claude", ".build", "assets", "node_modules"}
 
 # Editorial priority: the money pages first, then the rest.
-ORDER = ["/", "/geo/", "/seo/", "/web-design/", "/meta-ads/", "/systems/",
+ORDER = ["/", "/geo/", "/seo/", "/web-design/", "/meta-ads/", "/systems/", "/sap/",
          "/work/", "/prices/", "/blog/", "/studio/", "/start/"]
 
 # \s+ BETWEEN EVERY ATTRIBUTE, never a literal space. shell.head emits these on

@@ -719,7 +719,22 @@ def prices_ld(rec, lang):
 # with the page's own FAQ hung off it. A 4th function would be the same 6 keys
 # under a different name. What it must NOT be is a second Service node with the
 # same @id, and it is not: the @id is derived from the page's own URL.
-LD = {"/systems/": systems_ld, "/audit/": systems_ld,
+def sap_ld(rec, lang):
+    # A Service and its crumbs. Unlike systems_ld, no FAQPage node: FAQ rich results are
+    # gone (2026-05-07) and new pages emit none; the questions stay on the page as text.
+    url = S + shell.localise(rec["url"], lang)
+    sc = rec["schema"]
+    return graph(
+        {"@type": "Service", "@id": url + "#service", "name": sc["name"],
+         "serviceType": sc["type"], "description": sc["description"], "url": url,
+         "provider": {"@id": S + shell.localise("/", lang) + "#org"},
+         "areaServed": ["AL", "IT", "Worldwide"]},
+        {"@type": "WebPage", "@id": url + "#page", "url": url, "name": rec["title"],
+         "inLanguage": lang, "about": {"@id": url + "#service"}},
+        crumb_node(url, rec["nav"], lang))
+
+
+LD = {"/systems/": systems_ld, "/audit/": systems_ld, "/sap/": sap_ld,
       "/studio/": studio_ld, "/prices/": prices_ld, "/start/": start_ld}
 
 

@@ -243,6 +243,7 @@ ERR_BAND_NOTE = "Send us your address and we will send back an audit."
 # Same place, still the one ask; the wording fits the page and the target is
 # /start/, where a project is described.
 BAND_CTA_FOR = {
+    "/sap/": "Describe the SAP task",
     "/systems/": "Tell us what the program has to do",
     "/meta-ads/": "Ask for an ads plan",
     "/prices/": "Ask for your price",
@@ -257,6 +258,7 @@ REPLY_NOTE = "We answer WhatsApp and email {turnaround}, Monday to Saturday."
 WA_PAGE = "Hello {brand}, I'm writing from the {page} page."
 MAIL_SUBJECT = "Enquiry from the {page} page"
 PAGE_NAMES = {
+    "/sap/": "SAP development",
     "/": "home",
     "/web-design/": "websites",
     "/seo/": "SEO",

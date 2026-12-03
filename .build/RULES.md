@@ -116,6 +116,10 @@ everything checkable is checked by `verify.py`, which fails the build.
     Added the same day, the owner approving the plan: automations from 400 each, an AI assistant
     from 900, a simple CRM from 1,200, translation with the layout kept 8 a page (prose on
     `/prices/`, not on the board).
+    Also 2026-12-03: changes after delivery 25 an hour, only when the client asks, never a
+    subscription (the owner: "25 per hour whenever requested ... not constant like a subscripiton");
+    SAP ABAP development 20 an hour, 160 for an 8-hour day (/sap/, under custom software, not a
+    sixth service in rule 28; the developer is never named, his Italian clients never mentioned).
 26. **Say what we do:** on-page and off-page SEO, and Google Business
     Profile. All three are gated as present on `/seo/`.
 

@@ -53,11 +53,11 @@ here is the copyright sign in FOOT_COPYRIGHT, which is a symbol and not a word.
 # were read by nothing at all. shell.py now checks every one of them.
 SRC = {
     "CASE_REVIEW_LINK": "47893f45",
-    "BAND_CTA_FOR": "db4cb83e",
+    "BAND_CTA_FOR": "a8f748cb",
     "REPLY_NOTE": "a2ac906b",
     "WA_PAGE": "620088c8",
     "MAIL_SUBJECT": "ab915a6b",
-    "PAGE_NAMES": "c89bcef8",
+    "PAGE_NAMES": "3e85799f",
     "ARIA_CRUMBS": "3a789919",
     "ARIA_DETAILS": "e32297d7",
     "ARIA_GLANCE": "0777be04",
@@ -363,6 +363,7 @@ ERR_BAND_NOTE = "Na dërgo adresën dhe të kthejmë një auditim."
 
 # -- added 2026-11-19 ------------------------------------------------------------
 BAND_CTA_FOR = {
+    "/sap/": "Përshkruaj punën në SAP",
     "/systems/": "Na thuaj çfarë duhet të bëjë programi",
     "/meta-ads/": "Kërko një plan për reklamat",
     "/prices/": "Kërko çmimin tënd",
@@ -371,6 +372,7 @@ REPLY_NOTE = "Përgjigjemi në WhatsApp dhe me email {turnaround}, nga e hëna n
 WA_PAGE = "Përshëndetje {brand}, të shkruaj nga faqja: {page}."
 MAIL_SUBJECT = "Kërkesë nga faqja: {page}"
 PAGE_NAMES = {
+    "/sap/": "zhvillim SAP",
     "/": "kryefaqja",
     "/web-design/": "faqet e internetit",
     "/seo/": "SEO",

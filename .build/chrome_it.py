@@ -51,11 +51,11 @@ Accented letters are literal too ("attività"), never HTML entities.
 # were read by nothing at all. shell.py now checks every one of them.
 SRC = {
     "CASE_REVIEW_LINK": "47893f45",
-    "BAND_CTA_FOR": "db4cb83e",
+    "BAND_CTA_FOR": "a8f748cb",
     "REPLY_NOTE": "a2ac906b",
     "WA_PAGE": "620088c8",
     "MAIL_SUBJECT": "ab915a6b",
-    "PAGE_NAMES": "c89bcef8",
+    "PAGE_NAMES": "3e85799f",
     "ARIA_CRUMBS": "3a789919",
     "ARIA_DETAILS": "e32297d7",
     "ARIA_GLANCE": "0777be04",
@@ -366,6 +366,7 @@ ERR_BAND_NOTE = "Mandaci il tuo indirizzo e ti rispondiamo con un audit."
 
 # -- added 2026-11-19 ------------------------------------------------------------
 BAND_CTA_FOR = {
+    "/sap/": "Descrivi il lavoro su SAP",
     "/systems/": "Dicci cosa deve fare il programma",
     "/meta-ads/": "Chiedi un piano per le campagne",
     "/prices/": "Chiedi il tuo prezzo",
@@ -374,6 +375,7 @@ REPLY_NOTE = "Rispondiamo su WhatsApp e per email {turnaround}, dal lunedì al s
 WA_PAGE = "Ciao {brand}, ti scrivo dalla pagina: {page}."
 MAIL_SUBJECT = "Richiesta dalla pagina: {page}"
 PAGE_NAMES = {
+    "/sap/": "sviluppo SAP",
     "/": "home",
     "/web-design/": "siti web",
     "/seo/": "SEO",

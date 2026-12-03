@@ -71,7 +71,7 @@ PAGES = [
     # -------------------------------------------------------------- SYSTEMS --
     {
         "url": "/systems/",
-     "src": "43d74516",
+     "src": "fdc37319",
         "nav": "Software me porosi",
         # 38 characters against the 52 the title budget leaves once shell.head
         # appends " · minarank studio".
@@ -240,12 +240,60 @@ PAGES = [
             ("Shih edhe", [
                 ("links", [("/work/", "Ku janë në punë"),
                            ("/web-design/", "Faqe interneti"),
-                           ("/audit/", "Çfarë mat auditimi falas")]),
+                           ("/audit/", "Çfarë mat auditimi falas"),
+                           ("/sap/", "Zhvillim SAP")]),
             ]),
         ]),
         "cta": "Cila nga ato 5 është e jotja?",
         "cta_note": "Na thuaj atë që të bezdis më shumë dhe të themi ç'duhet për ta "
                     "rregulluar.",
+    },
+
+    # ------------------------------------------------------------------ SAP --
+    {
+        "url": "/sap/",
+     "src": "99298797",
+        "nav": "Zhvillim SAP",
+        "title": "Zhvillues SAP ABAP për S/4HANA",
+        "description": "Një zhvillues SAP ABAP për S/4HANA dhe ECC: procese të reja, konvertime, ndërfaqe, raporte dhe mbështetje. Në distancë, në anglisht ose italisht, 20 € në orë.",
+        "og_desc": "ABAP për S/4HANA dhe ECC, nga zhvillimi te go-live, me 20 € në orë.",
+        "schema": {"name": "Zhvillim SAP ABAP", "type": "Zhvillim SAP ABAP",
+                   "description": "Zhvillim ABAP për SAP S/4HANA dhe ECC: CDS dhe RAP, shërbime OData, ndërfaqe IDoc, EDI dhe API, raporte ALV dhe formularë, zgjerime në SD, MM, PP dhe FI, migrim të dhënash dhe mbështetje pas go-live."},
+        "h1": "Zhvillim ABAP për SAP S/4HANA dhe ECC, me 20 € në orë.",
+        "standfirst": "Procese të reja në S/4HANA, kalimi nga ECC, ndërfaqet me sistemet rreth SAP dhe raportet që përdoruesit e tu i kërkojnë vazhdimisht.",
+        "blocks": [
+            ("lead", "minarank studio shkruan ABAP për SAP S/4HANA dhe ECC: procese të reja me CDS dhe RAP, konvertimin nga ECC, ndërfaqe IDoc, EDI dhe API, raporte ALV dhe formularë, zgjerime në SD, MM, PP dhe FI, migrim të dhënash dhe mbështetje pas go-live. Puna bëhet në distancë, në anglisht ose italisht, me 20 € në orë."),
+            ("p", "Shumicën e herëve puna në SAP nuk është një sistem i ri. Është një raport që shitjet e kanë kërkuar dy herë, një ndërfaqe me një partner, ose një proces standard që pothuajse përshtatet. Ajo punë shkruhet në ABAP, dhe është puna që marrim përsipër."),
+            ("h2", "Çfarë ndërtojmë në SAP?"),
+            ("ul", [
+                "<strong>Procese të reja në S/4HANA.</strong> Modele të dhënash CDS dhe objekte biznesi RAP, të publikuara si shërbime OData për ndërfaqet e përdoruesit dhe për aplikacione jashtë SAP.",
+                "<strong>Kalimi nga ECC.</strong> Kodi i personalizuar rishkruar në ABAP modern me ABAP SQL dhe pamje CDS, i kontrolluar me ATC dhe i ndrequr para go-live.",
+                "<strong>Ndërfaqe.</strong> IDoc hyrëse dhe dalëse përmes ALE, EDI me partnerët, RFC dhe BAPI, REST dhe OData, dhe skedarë në XML ose JSON.",
+                "<strong>Raporte dhe ekrane.</strong> Raporte ALV, ngarkim dhe shkarkim nga Excel, transaksione module pool, Smart Forms dhe SAPscript.",
+                "<strong>Procese standarde, të përshtatura.</strong> BAdI, user exit, BTE dhe zgjerime në SD, MM, PP dhe FI, me zëvendësime dhe validime FI për rregullat e regjistrimit.",
+                "<strong>Migrim të dhënash.</strong> Të dhëna bazë dhe transaksionesh të ngarkuara me S/4HANA Migration Cockpit, LSMW dhe batch input.",
+                "<strong>Mbështetje pas go-live.</strong> Incidente dhe kërkesa për ndryshime të zgjidhura që nga shkaku me debug, me transporte, punë në sfond, regjistra dhe autorizime në rregull.",
+            ]),
+            ("h2", "Kush e bën punën?"),
+            ("p", "Zhvilluesi që e ndjek këtë punë ka realizuar implementime S/4HANA greenfield, konvertime brownfield dhe mbështetje aplikative për kompani të mëdha, nga zhvillimi i parë deri te go-live dhe hypercare. Punon krah për krah me konsulentët funksionalë dhe përdoruesit, shkruan ABAP të orientuar nga objektet sipas rregullave Clean ABAP me teste njësie, dhe e kontrollon kodin me ATC para se të transportohet."),
+            ("h2", "Faqja jote dhe SAP, nga një vend i vetëm"),
+            ("p", "Shumica bëjnë njërën ose tjetrën. Ne ndërtojmë edhe faqe interneti, dyqane online dhe aplikacione, kështu që shërbimi OData brenda SAP dhe faqja ose aplikacioni që e lexon bëhen për t'u përshtatur me njëri-tjetrin, me një vend të vetëm ku pyet."),
+            ("h2", "Si paguhet?"),
+            ("p", "20 € në orë, duke numëruar orët e punuara vërtet. Një ditë me 8 orë kushton 160 €. Para se të nisë puna merr vlerësimin në orë, dhe projektet më të mëdha mund të rregullohen me paketa ditësh."),
+        ],
+        "faq_h": "Pyetje para një telefonate",
+        "faq": [
+            ("A mund të punoni në sistemin tonë nga jashtë?", "Po, me aksesin që na jep ekipi juaj basis: një VPN ose një lidhje SAP GUI dhe një përdorues me rolet që i duhen punës."),
+            ("Cilat versione të SAP?", "S/4HANA dhe ECC, përfshirë konvertimin nga njëri te tjetri."),
+            ("Cilat module?", "SD, MM, PP dhe FI, ku SD dhe FI janë më të thellat."),
+            ("Në cilat gjuhë?", "Anglisht dhe italisht, me shkrim dhe në telefonata."),
+        ],
+        "aside": ("Në pak fjalë", [
+            ("Tarifa", [("p", "20 € në orë, në distancë. Një ditë me 8 orë kushton 160 €.")]),
+            ("Shih edhe", [("links", [("/systems/", "Software me porosi"), ("/prices/", "Të gjitha çmimet"), ("/start/", "Nis një projekt")])]),
+        ]),
+        "cta": "Na trego për sistemin tënd SAP.",
+        "cta_note": "Versioni, modulet dhe puna që duhet bërë. Caktojmë një telefonatë, dhe pas saj vjen vlerësimi në orë.",
     },
 
     # --------------------------------------------------------------- STUDIO --
@@ -604,7 +652,7 @@ PAGES = [
     # --------------------------------------------------------------- PRICES --
     {
         "url": "/prices/",
-     "src": "b6ba7af6",
+     "src": "4f8cba00",
         "nav": "Çmimet",
         "title": "Çmimet 2027: faqe interneti, SEO, logo, katalogë",
         "description": "Çmimet e vitit 2027, në euro: faqe interneti nga 400 €, me "
@@ -676,6 +724,8 @@ PAGES = [
                 "katërt merr një çmim para se ta nisim.",
                 "<strong>Asnjë tarifë mujore</strong> për faqen. Domeni "
                 "rinovohet një herë në vit.",
+                "<strong>Ndryshime pas dorëzimit: 25 € në orë,</strong> vetëm "
+                "kur i kërkon. Asnjë abonim.",
                 "<strong>Është pronë e jotja.</strong> Domeni, kodi dhe "
                 "përmbajtja janë të tuat."]),
               ("h2",
@@ -772,7 +822,10 @@ PAGES = [
                 "<strong>Përkthime që e ruajnë faqosjen, 8 € për faqe.</strong> "
                 "Manuale, katalogë, menu dhe lista çmimesh në shqip, italisht "
                 "ose anglisht, siç ishin. Kështu kemi sjellë në shqip më shumë "
-                "se 100 manuale teknike."]),
+                "se 100 manuale teknike.",
+                "<strong>Zhvillim SAP në ABAP, 20 € në orë.</strong> Projekte "
+                "S/4HANA, kalimi nga ECC, ndërfaqe dhe raporte, në distancë. "
+                "<a href=\"/sap/\">Çfarë përfshin</a>."]),
               ("h2",
                "Çfarë e çmojmë pasi të kemi parë?"),
               ("p",

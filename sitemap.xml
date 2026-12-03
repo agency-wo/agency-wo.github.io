@@ -146,6 +146,30 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://minarankstudio.com/systems/"/>
   </url>
   <url>
+    <loc>https://minarankstudio.com/sap/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://minarankstudio.com/sap/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://minarankstudio.com/it/sap/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://minarankstudio.com/sq/sap/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://minarankstudio.com/sap/"/>
+  </url>
+  <url>
+    <loc>https://minarankstudio.com/it/sap/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://minarankstudio.com/sap/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://minarankstudio.com/it/sap/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://minarankstudio.com/sq/sap/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://minarankstudio.com/sap/"/>
+  </url>
+  <url>
+    <loc>https://minarankstudio.com/sq/sap/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://minarankstudio.com/sap/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://minarankstudio.com/it/sap/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://minarankstudio.com/sq/sap/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://minarankstudio.com/sap/"/>
+  </url>
+  <url>
     <loc>https://minarankstudio.com/work/</loc>
     <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://minarankstudio.com/work/"/>

@@ -243,12 +243,64 @@ PAGES = [
             ("Also", [
                 ("links", [("/work/", "Where these are running"),
                            ("/web-design/", "Websites"),
-                           ("/audit/", "What the free audit measures")]),
+                           ("/audit/", "What the free audit measures"),
+                           ("/sap/", "SAP development")]),
             ]),
         ]),
         "cta": "Which of those 5 is yours?",
         "cta_note": "Tell us the one that annoys you most and we will tell you what it "
                     "takes to fix.",
+    },
+
+    # ------------------------------------------------------------------ SAP --
+    # 2026-12-03, the owner: an SAP ABAP developer works with us. Never named until he
+    # confirms his contract allows it; nothing that reads as a negative; his Italian
+    # clients are not mentioned. Every capability below is from his CV. The rate is ours:
+    # his company bills 150-200 a day, this is 20 an hour, 160 for 8 hours. The lead names
+    # the studio and answers on its own, so it can be quoted lifted out of the page.
+    {
+        "url": "/sap/",
+        "nav": "SAP development",
+        "title": "SAP ABAP developer for S/4HANA",
+        "description": "An SAP ABAP developer for S/4HANA and ECC: new processes, conversions, interfaces, reports and support. Remote, in English or Italian, €20 an hour.",
+        "og_desc": "ABAP for S/4HANA and ECC, from build to go-live, at €20 an hour.",
+        "schema": {"name": "SAP ABAP development", "type": "SAP ABAP development",
+                   "description": "ABAP development for SAP S/4HANA and ECC: CDS and RAP, OData services, IDoc, EDI and API interfaces, ALV reports and forms, enhancements in SD, MM, PP and FI, data migration and support after go-live."},
+        "h1": "ABAP development for SAP S/4HANA and ECC, at €20 an hour.",
+        "standfirst": "New S/4HANA processes, the move from ECC, interfaces with the systems around SAP, and the reports your users keep asking for.",
+        "blocks": [
+            ("lead", "minarank studio writes ABAP for SAP S/4HANA and ECC: new processes on CDS and RAP, the conversion from ECC, IDoc, EDI and API interfaces, ALV reports and forms, enhancements in SD, MM, PP and FI, data migration and support after go-live. The work is remote, in English or Italian, at €20 an hour."),
+            ("p", "Most SAP work is not a new system. It is a report the sales team has asked for twice, an interface to a partner, or a standard process that almost fits. That work is written in ABAP, and it is the work we take on."),
+            ("h2", "What do we build in SAP?"),
+            ("ul", [
+                "<strong>New S/4HANA processes.</strong> CDS data models and RAP business objects, published as OData services for front-ends and for apps outside SAP.",
+                "<strong>The move from ECC.</strong> Custom code rewritten in ABAP 7.5+ with ABAP SQL and CDS views, checked with ATC and fixed before go-live.",
+                "<strong>Interfaces.</strong> Inbound and outbound IDocs over ALE, EDI with partners, RFC and BAPI, REST and OData, and files in XML or JSON.",
+                "<strong>Reports and screens.</strong> ALV reports, Excel upload and download, module pool transactions, Smart Forms and SAPscript.",
+                "<strong>Standard processes, adapted.</strong> BAdIs, user exits, BTEs and enhancements in SD, MM, PP and FI, with FI substitutions and validations for posting rules.",
+                "<strong>Data migration.</strong> Master and transaction data loaded with the S/4HANA Migration Cockpit, LSMW and batch input.",
+                "<strong>Support after go-live.</strong> Incidents and change requests traced to their cause by debugging, with transports, background jobs, logs and authorisations kept in order.",
+            ]),
+            ("h2", "Who does the work?"),
+            ("p", "The developer on this work has delivered greenfield S/4HANA implementations, brownfield conversions and application support for large companies, from the first build through go-live and hypercare. He works side by side with functional consultants and business users, writes object-oriented ABAP to Clean ABAP rules with unit tests, and checks custom code with ATC before it is transported."),
+            ("h2", "Your website and SAP, from one place"),
+            ("p", "Most studios do one or the other. We also build websites, online shops and apps, so the OData service inside SAP and the page or app that reads it are made to fit each other, with one place to ask."),
+            ("h2", "How is it priced?"),
+            ("p", "€20 an hour, counting the hours actually worked. An 8-hour day is €160. Before a task starts you get the estimate in hours, and larger projects can be agreed as a block of days."),
+        ],
+        "faq_h": "Questions before a call",
+        "faq": [
+            ("Can you work in our system from outside?", "Yes, through the access your basis team gives: a VPN or SAP GUI connection and a user with the roles the task needs."),
+            ("Which SAP versions?", "S/4HANA and ECC, including the conversion from one to the other."),
+            ("Which modules?", "SD, MM, PP and FI, with SD and FI the deepest."),
+            ("In which languages?", "English and Italian, in writing and on calls."),
+        ],
+        "aside": ("At a glance", [
+            ("The rate", [("p", "€20 an hour, remote. An 8-hour day is €160.")]),
+            ("Also", [("links", [("/systems/", "Custom software"), ("/prices/", "All prices"), ("/start/", "Start a project")])]),
+        ]),
+        "cta": "Tell us about your SAP system.",
+        "cta_note": "The version, the modules and the task. We set up a call, and the estimate in hours follows it.",
     },
 
     # --------------------------------------------------------------- STUDIO --
@@ -718,6 +770,8 @@ PAGES = [
                 "a price before we start it.",
                 "<strong>No monthly fee</strong> for the site. The domain "
                 "renews once a year.",
+                "<strong>Changes after delivery: €25 an hour,</strong> only "
+                "when you ask for them. Nothing by subscription.",
                 "<strong>It is your property.</strong> The domain, the code "
                 "and the content are yours."]),
               ("h2",
@@ -811,7 +865,10 @@ PAGES = [
                 "<strong>Translation with the layout kept, €8 a page.</strong> "
                 "Manuals, catalogues, menus and price lists in Albanian, "
                 "Italian or English, looking as they did. We have put more than 100 "
-                "technical manuals into Albanian this way."]),
+                "technical manuals into Albanian this way.",
+                "<strong>SAP development in ABAP, €20 an hour.</strong> S/4HANA "
+                "projects, the move from ECC, interfaces and reports, done "
+                "remotely. <a href=\"/sap/\">What it covers</a>."]),
               ("h2",
                "What do we price after looking?"),
               ("p",
