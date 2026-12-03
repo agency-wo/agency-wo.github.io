@@ -430,29 +430,86 @@ CLIENTS = [
         "services": [("/web-design/", "Faqe interneti"),
                      ("/seo/", "SEO dhe kërkim lokal")],
     },
+    {
+        "slug": "toni-konstruksion",
+        "src": "c37ddfe9",
+        "mark": [
+            ("toni-konstruksion.svg", 205, 22),
+        ],
+        "name": "Toni Konstruksion",
+        "where": "Durrës, Shqipëri",
+        "trade": "Ndërtime metalike dhe prerje me lazer",
+        "site": "tonikonstruksion.al",
+        "title": "Faqe për ndërtime metalike, Durrës",
+        "description": "Një ndërtues konstruksionesh metalike pranë Durrësit, faqja e "
+        "vjetër e të cilit kishte dalë jashtë linje. Tani projektet e "
+        "tij, çeliku i tyre dhe videot e lazerit tregojnë çfarë ndërton, "
+        "në 3 gjuhë.",
+        "og_desc": "Kapanone, tonë çeliku dhe një lazer, para telefonatës së parë.",
+        "summary": "Kapanonet që ka ndërtuar, çeliku që kanë marrë dhe lazeri që e "
+        "pret, në 3 gjuhë.",
+        "started": [
+            "Një kompani që projekton, prodhon dhe ngre ndërtesa metalike, "
+            "nga magazinat te kapanonet me vinç ure, me punishten e vet dhe "
+            "një lazer të madh CNC. Faqja e vjetër, vetëm në shqip, doli "
+            "jashtë linje kur skadoi domeni.",
+            "Kush zgjedh një ndërtues metalik do të shohë kapanone të "
+            "përfunduara dhe punishten para telefonatës së parë, dhe një "
+            "blerës në Itali lexon italisht.",
+        ],
+        "built": [
+            "Një faqe në anglisht, italisht dhe shqip, me fjalët e çdo adrese "
+            "në atë gjuhë.",
+            "8 faqe projektesh nga portofoli i vetë kompanisë, secila me "
+            "sipërfaqen dhe, kur portofoli e jep, tonët e çelikut.",
+            "Një faqe për lazerin e bërë me videot e vetë kompanisë, 4 klipe "
+            "dhe 5 fotografi, me përmasat e makinës nga tabela e pronarit.",
+            "Një video hapëse nga fluturimi me dron i pronarit, e prerë dhe e "
+            "kompresuar për telefonin.",
+            "Një prezantim i kompanisë në PDF në çdo gjuhë.",
+            "Faqet e sajtit të vjetër e çojnë vizitorin te faqja përkatëse e "
+            "së resë.",
+        ],
+        "changed": "Nga nis tani një ofertë",
+        "changed_blocks": [
+            "Nga vetë puna: kapanonet, sipërfaqja e tyre dhe çeliku në to, në "
+            "gjuhën e blerësit, para se dikush të marrë telefonin.",
+            "Një blerës në Itali lexon të njëjtat prova si një në Durrës, dhe "
+            "lazeri ka faqen e vet në vend të një rreshti në një listë.",
+        ],
+        "gsc": False,
+        "stats": [],
+        "payoff": "Një ndërtues që e verifikon para se ta telefonosh.",
+        "plate": ("toni-konstruksion-home.webp", 900, 453, "Ballina e Toni Konstruksion, një titull për ndërtesat metalike "
+                "mbi një pamje nga droni të punishtes dhe kapanoneve të saj"),
+        "services": [
+            ("/web-design/", "Faqe interneti"),
+            ("/seo/", "SEO dhe kërkim lokal"),
+        ],
+    },
 ]
 
 # /work/, the index over those 4 records. The soft wraps are placed for this
 # text and not copied from the English: a newline here says where the emitted
 # line breaks and carries no meaning.
 WORK_INDEX = {
-    "src": "d31ffaf9",
+    "src": "a19b005f",
     # "Punët" is what chrome_sq.FOOT_HEADINGS[1] and CRUMB_WORK already call
     # this section, so the tab, the crumb and the footer say one word.
     "title": "Faqe që ndërtuam, dhe çfarë ndryshoi",
-    "description": "Gjashtë biznese në Shqipëri e më gjerë, çfarë ndërtuam për "
+    "description": "Shtatë biznese në Shqipëri e më gjerë, çfarë ndërtuam për "
                    "secilin, dhe i vetmi rezultat me numra të publikuar pas "
                    "tij.",
-    "og_desc": "Gjashtë biznese, dhe çfarë ndryshoi.",
+    "og_desc": "Shtatë biznese, dhe çfarë ndryshoi.",
     # The same sentence as og_desc, as in English.
-    "h1": "Gjashtë biznese, dhe çfarë ndryshoi.",
+    "h1": "Shtatë biznese, dhe çfarë ndryshoi.",
     "standfirst": "Njëri është një dyqan orësh në Durrës që askush" + NL +
                   "jashtë qytetit nuk e gjente dot. Në 3 muajt nga 2 qershori" + NL +
                   "deri më 30 gusht 2026, Google i dërgoi 900 klikime.",
-    # "Pesë të tjerët" spells the number out because the English spells it out.
+    # "Gjashtë të tjerët" spells the number out because the English spells it out.
     # A translation answers the English; tidying it here and nowhere else is
     # how one page ends up disagreeing with its own twin.
-    "proof": "Pesë të tjerët janë më të rinj, ndaj aty ajo që merr është "
+    "proof": "Gjashtë të tjerët janë më të rinj, ndaj aty ajo që merr është "
              "vetë faqja" + NL +
              "dhe çfarë bën, të cilën mund të shkosh ta shohësh. Llogaritë e "
              "reklamave" + NL +

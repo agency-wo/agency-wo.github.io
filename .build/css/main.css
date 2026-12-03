@@ -1364,11 +1364,19 @@ a[href^="tel:"] { white-space: nowrap; }
    Two across between 720 and 999, then one below 720: a 370px screenshot of a
    whole homepage is at the edge of legible and a narrower one is wallpaper. */
 .shots { display: grid; gap: var(--s-6) var(--s-6);
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   margin-top: var(--s-7); }
-@media (max-width: 999px) { .shots { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+/* Seven, as 2 large, 3 small, 2 large: 3 to a row left one alone on a row of
+   its own. Re-cut this when an eighth arrives. */
+.shots > * { grid-column: span 2; }
+.shots > :nth-child(-n+2), .shots > :nth-last-child(-n+2) { grid-column: span 3; }
+@media (max-width: 999px) { .shots > *, .shots > :nth-child(-n+2),
+  .shots > :nth-last-child(-n+2) { grid-column: span 3; }
+  .shots > :last-child:nth-child(odd) { grid-column: 1 / -1; } }
 @media (max-width: 719px) { .shots { grid-template-columns: 1fr;
-  gap: var(--s-7); } }
+  gap: var(--s-7); }
+  .shots > *, .shots > :nth-child(-n+2), .shots > :nth-last-child(-n+2),
+  .shots > :last-child:nth-child(odd) { grid-column: auto; } }
 
 .marks { --mgap: var(--s-8);
   list-style: none; margin: var(--s-9) 0 0; padding: var(--s-8) 0 0;
@@ -1414,6 +1422,8 @@ a[href^="tel:"] { white-space: nowrap; }
                           --mw: 160px; --mh: 22px; }
 .mark-vila-flamuri      { --mark: url("/assets/logo/clients/vila-flamuri.svg");
                           --mw: 244px; --mh: 22px; }
+.mark-toni-konstruksion { --mark: url("/assets/logo/clients/toni-konstruksion.svg");
+                          --mw: 205px; --mh: 22px; }
 
 /* With no mask support an unmasked .mark is a solid ink block, which is worse
    than nothing. Drop it and let the name that is already in the link show. */

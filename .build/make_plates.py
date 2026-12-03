@@ -113,6 +113,9 @@ PLATES = {
     "proaffy-home": (900, WINDOW, 0),
     "census-properties-home": (900, WINDOW, 0),
     "vila-flamuri-home": (900, WINDOW, 0),
+    # Shot at a 900px viewport, not 1000: its hero centres its words in the
+    # window, and at 1000 the cut runs through its two buttons.
+    "toni-konstruksion-home": (900, WINDOW, 0),
 }
 
 

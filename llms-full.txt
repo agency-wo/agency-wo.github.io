@@ -79,12 +79,14 @@ Intimo Bruna, intimobruna.com
 ProAffy, proaffy.com
 Census Properties, censusproperties.com
 Vila Flamuri, vilaflamuri.com
+Toni Konstruksion, tonikonstruksion.al
 Iglisi Watch
 Victoria Boutique
 Intimo Bruna
 ProAffy
 Census Properties
 Vila Flamuri
+Toni Konstruksion
 Proof
 In May 2026, Google had never heard of this
 shop.
@@ -110,7 +112,7 @@ Taken August 2026. Rankings move, so the chart will look
 different by the time you read this.
 The studio
 We publish what older studios hide.
-minarank studio has put six businesses online, each with its
+minarank studio has put seven businesses online, each with its
 own page. The first had no website in May; from 2 June to 30
 August 2026, Google sent it 900 clicks.
 Most agencies stop at a wall of logos. We show the Search Console
@@ -529,11 +531,11 @@ What the free audit measures
 ## Websites we built, and what changed
 https://minarankstudio.com/work/
 
-Six businesses, and what changed.
+Seven businesses, and what changed.
 One is a watch shop in Durres that nobody outside the
 town could find. In the 3 months from 2 June to 30 August
 2026, Google sent it 900 clicks.
-The other five are newer, so what you get there is the site itself and
+The other six are newer, so what you get there is the site itself and
 what it does, which you can go and look at. Ad accounts and analytics stay
 with the client, but everything on this page is public and checkable.
 Iglisi Watch
@@ -566,7 +568,12 @@ Golem, Albania. Holiday apartments.
 Guests ask for dates directly, and the family keeps what a portal would have taken.
 What we built
 Vila Flamuri, vilaflamuri.com
-Updated 19 November 2026
+Toni Konstruksion
+Durres, Albania. Steel buildings and laser cutting.
+The halls it built, the steel they took and the laser that cuts it, in 3 languages.
+What we built
+Toni Konstruksion, tonikonstruksion.al
+Updated 3 December 2026
 
 ## Watch shop website, Durres
 https://minarankstudio.com/work/iglisi-watch/
@@ -587,7 +594,7 @@ The site looks after itself. Add a watch and the product pages, the shop list, t
 A system for the workbench and the counter: repair jobs, stock, the money kept in 5 separate lines, and a reference library that works with no signal in a back room.
 A link between the two, so a watch sold over the counter stops being offered on the website about a minute later, without anyone touching a computer.
 The logo: IGLISI and WATCH in serif capitals with a small gold diamond between them, drawn to read in white on the shop's dark header.
-Updated 19 November 2026
+Updated 3 December 2026
 Iglisi Watch, watch.al
 What we did
 SEO and local search
@@ -656,7 +663,7 @@ What we built
 A site built around the clothes and the shop itself, photographed, rather than around stock imagery.
 Albanian, English and Italian, with a language switch that works even with JavaScript turned off.
 A panel where she adds, edits and removes pieces from her phone. No content system to license, no monthly fee, nobody to call.
-Updated 19 November 2026
+Updated 3 December 2026
 Victoria Boutique, victoriaboutique.org
 What we did
 Websites
@@ -687,7 +694,7 @@ What we built
 A hand-built site in Albanian, Italian and English, with the fonts served from its own domain so nothing waits on anybody else.
 Product pages that hand off to WhatsApp with the item already named in the message, so the owner isn't asking which one you mean.
 The same phone panel, so stock and prices stay current.
-Updated 19 November 2026
+Updated 3 December 2026
 Intimo Bruna, intimobruna.com
 What we did
 Websites
@@ -717,7 +724,7 @@ What we built
 A site that sells a system rather than a service, so the firm is not competing on hourly rate.
 A guarantee stated plainly on the page instead of buried in terms.
 A path from enquiry to booked visit that is short enough to survive a customer who is cold and annoyed.
-Updated 19 November 2026
+Updated 3 December 2026
 ProAffy, proaffy.com
 What we did
 Meta ads
@@ -749,7 +756,7 @@ Search that keeps its state in the address bar, a shortlist that leaves as a Wha
 4 calculators and 5 buyer guides per language, where every figure either carries a dated source or is shown as unconfirmed and kept out of the total.
 An office system where saving a listing writes a commit, so the record of who changed which price, and when, is the repository itself.
 The logo: CENSUS in spaced capitals over a thin rule, with PROPERTIES and DURRËS set small at either end of it, kept as vector files so it prints as sharply as it shows on a screen.
-Updated 19 November 2026
+Updated 3 December 2026
 Census Properties, censusproperties.com
 What we did
 Websites
@@ -783,7 +790,7 @@ A request that gathers the dates, the guests and the age of each child, then ope
 A walking route to the beach drawn from map data when the site is built, and a street map that loads nothing at all until somebody asks for it.
 A weight budget the build refuses to go over, and not one request to anybody else on any page.
 The logo: a roof over the V, the F's stem rising into a flagpole, and two waves under the name. A smaller version without the roof and the waves stays legible as a 16 px browser icon.
-Updated 19 November 2026
+Updated 3 December 2026
 Vila Flamuri, vilaflamuri.com
 What we did
 Websites
@@ -792,6 +799,35 @@ Written about this
 AI search for hotels in Durres
 A website for holiday apartments in Durres
 What a small business logo has to do
+Next
+Toni Konstruksion
+All the work
+
+## Steel construction website, Durres
+https://minarankstudio.com/work/toni-konstruksion/
+
+Toni Konstruksion
+Durres, Albania. Steel buildings and laser cutting.
+tonikonstruksion.al
+Where a quote starts now
+With the work itself: the halls, their size and the steel in them, in the buyer's language, before anybody picks up the phone.
+A buyer in Italy reads the same proof as one in Durres, and the laser has a page of its own instead of a line in a list.
+A steel builder you can check before you call.
+Where this started
+A company that designs, makes and puts up steel buildings, from warehouses to halls with overhead cranes, with its own workshop and a large CNC laser. Its old site, in Albanian only, went offline when the domain lapsed.
+A buyer choosing a steel builder wants to see finished halls and the workshop before the first call, and a buyer in Italy reads Italian.
+What we built
+A site in English, Italian and Albanian, with the words in each address in that language.
+8 project pages from the company's own portfolio, each with its area and, where the portfolio gives it, the tonnes of steel.
+A laser page made from the company's own footage, 4 clips and 5 photographs, with the machine's sizes from the owner's table.
+A hero film from the owner's drone flight, cut and compressed for phones.
+A company profile PDF in each language.
+The old site's pages send their visitors to the matching page of the new one.
+Updated 3 December 2026
+Toni Konstruksion, tonikonstruksion.al
+What we did
+Websites
+SEO and local search
 Next
 Iglisi Watch
 All the work

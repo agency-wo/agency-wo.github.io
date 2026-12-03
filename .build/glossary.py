@@ -51,7 +51,7 @@ KEEP_ENGLISH = [
     # business name is spelled one way in every language. Their hosts need no
     # entry, because _NOT_COPY's first alternative takes any name with a dot
     # in it whole.
-    "Census Properties", "Vila Flamuri",
+    "Census Properties", "Vila Flamuri", "Toni Konstruksion",
     "Rruga Aleksander Goga", "minarank studio",
     # Our own audit engine. A product name, so it is the same word in all 3
     # languages for the same reason "Iglisi Watch" is, and check 35 would

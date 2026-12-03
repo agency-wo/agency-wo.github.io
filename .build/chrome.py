@@ -31,7 +31,7 @@ FOOT_LABELS = [
     ["SEO and local search", "AI search", "Websites", "Meta ads",
      "Custom software"],
     ["Iglisi Watch", "Victoria Boutique", "Intimo Bruna", "ProAffy",
-     "Census Properties", "Vila Flamuri"],
+     "Census Properties", "Vila Flamuri", "Toni Konstruksion"],
     ["About", "Blog", "Start a project"],   # Blog matches NAV[2]
     [],   # filled by shell: the email address and WhatsApp are not words
 ]

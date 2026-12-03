@@ -401,9 +401,65 @@ CLIENTS = [
                   "flowering shrubs beside a bar asking for arrival dates"),
         "services": [("/web-design/", "Websites"), ("/seo/", "SEO and local search")],
     },
+    {
+        "slug": "toni-konstruksion",
+        "mark": [
+            ("toni-konstruksion.svg", 205, 22),
+        ],
+        "name": "Toni Konstruksion",
+        "where": "Durres, Albania",
+        "trade": "Steel buildings and laser cutting",
+        "site": "tonikonstruksion.al",
+        "title": "Steel construction website, Durres",
+        "description": "A steel builder near Durres whose old site had gone offline. Its "
+        "own projects, their steel and its laser footage now show what it "
+        "builds, in 3 languages.",
+        "og_desc": "Halls, tonnes of steel and a laser, before the first call.",
+        "summary": "The halls it built, the steel they took and the laser that cuts "
+        "it, in 3 languages.",
+        "started": [
+            "A company that designs, makes and puts up steel buildings, from "
+            "warehouses to halls with overhead cranes, with its own workshop "
+            "and a large CNC laser. Its old site, in Albanian only, went "
+            "offline when the domain lapsed.",
+            "A buyer choosing a steel builder wants to see finished halls and "
+            "the workshop before the first call, and a buyer in Italy reads "
+            "Italian.",
+        ],
+        "built": [
+            "A site in English, Italian and Albanian, with the words in each "
+            "address in that language.",
+            "8 project pages from the company's own portfolio, each with its "
+            "area and, where the portfolio gives it, the tonnes of steel.",
+            "A laser page made from the company's own footage, 4 clips and 5 "
+            "photographs, with the machine's sizes from the owner's table.",
+            "A hero film from the owner's drone flight, cut and compressed "
+            "for phones.",
+            "A company profile PDF in each language.",
+            "The old site's pages send their visitors to the matching page of "
+            "the new one.",
+        ],
+        "changed": "Where a quote starts now",
+        "changed_blocks": [
+            "With the work itself: the halls, their size and the steel in "
+            "them, in the buyer's language, before anybody picks up the "
+            "phone.",
+            "A buyer in Italy reads the same proof as one in Durres, and the "
+            "laser has a page of its own instead of a line in a list.",
+        ],
+        "gsc": False,
+        "stats": [],
+        "payoff": "A steel builder you can check before you call.",
+        "plate": ("toni-konstruksion-home.webp", 900, 453, "The Toni Konstruksion home page, a headline about steel "
+                "buildings over a drone view of the works and its halls"),
+        "services": [
+            ("/web-design/", "Websites"),
+            ("/seo/", "SEO and local search"),
+        ],
+    },
 ]
 
-# /work/, the index over those 6 records. It is a page and a page's copy is
+# /work/, the index over those 7 records. It is a page and a page's copy is
 # copy, so it sits here rather than in gen_cases.py: a headline typed into a
 # generator is a headline that stays English on an Italian page, and nothing
 # would say so.
@@ -412,18 +468,18 @@ WORK_INDEX = {
     # " · minarank studio" and check 6 fails a title over 70. It said "Work"
     # until 2026-10-07, which spent 4 characters on a word nobody searches.
     "title": "Websites we built, and what changed",
-    "description": "Six businesses in Albania and beyond, what we built for "
+    "description": "Seven businesses in Albania and beyond, what we built for "
                    "each, and the one result with published numbers behind it.",
-    "og_desc": "Six businesses, and what changed.",
+    "og_desc": "Seven businesses, and what changed.",
     # The same sentence as og_desc, on purpose: the share card and the page
     # should not promise 2 different things.
-    "h1": "Six businesses, and what changed.",
+    "h1": "Seven businesses, and what changed.",
     "standfirst": "One is a watch shop in Durres that nobody outside the" + NL +
                   "town could find. In the 3 months from 2 June to 30 August" + NL +
                   "2026, Google sent it 900 clicks.",
-    # Rule 13, in one paragraph: the 5 clients with no published numbers get a
+    # Rule 13, in one paragraph: the 6 clients with no published numbers get a
     # line saying what you can check instead, and no apology.
-    "proof": "The other five are newer, so what you get there is the site "
+    "proof": "The other six are newer, so what you get there is the site "
              "itself and" + NL +
              "what it does, which you can go and look at. Ad accounts and "
              "analytics stay" + NL +
@@ -433,7 +489,7 @@ WORK_INDEX = {
     "band_note": "Tell us what you offer and where you want to be found.",
 }
 
-# The ink band on all 6 client pages. One pair for 6 pages, so it is written
+# The ink band on all 7 client pages. One pair for 7 pages, so it is written
 # once: the band is chrome, check 11 strips it before it looks for a repeated
 # sentence, and 6 hand-typed copies of a CTA is how a studio ends up with 6
 # slightly different asks.

@@ -455,30 +455,93 @@ CLIENTS = [
         "services": [("/web-design/", "Siti web"),
                      ("/seo/", "SEO e ricerca locale")],
     },
+    {
+        "slug": "toni-konstruksion",
+        "src": "c37ddfe9",
+        "mark": [
+            ("toni-konstruksion.svg", 205, 22),
+        ],
+        "name": "Toni Konstruksion",
+        "where": "Durazzo, Albania",
+        "trade": "Strutture in acciaio e taglio laser",
+        "site": "tonikonstruksion.al",
+        "title": "Sito per strutture in acciaio, Durazzo",
+        "description": "Un costruttore di strutture in acciaio vicino a Durazzo, il cui "
+        "vecchio sito era andato offline. Ora i suoi progetti, il loro "
+        "acciaio e i video del suo laser mostrano cosa costruisce, in 3 "
+        "lingue.",
+        "og_desc": "Capannoni, tonnellate di acciaio e un laser, prima della prima "
+        "telefonata.",
+        "summary": "I capannoni che ha costruito, l'acciaio che hanno richiesto e il "
+        "laser che lo taglia, in 3 lingue.",
+        "started": [
+            "Un'azienda che progetta, produce e monta edifici in acciaio, dai "
+            "magazzini ai capannoni con carroponte, con la sua officina e un "
+            "grande laser CNC. Il vecchio sito, solo in albanese, era andato "
+            "offline quando il dominio è scaduto.",
+            "Chi sceglie un costruttore di acciaio vuole vedere capannoni "
+            "finiti e l'officina prima della prima telefonata, e chi compra "
+            "in Italia legge in italiano.",
+        ],
+        "built": [
+            "Un sito in inglese, italiano e albanese, con le parole di ogni "
+            "indirizzo in quella lingua.",
+            "8 pagine di progetto dal portfolio dell'azienda, ognuna con la "
+            "superficie e, dove il portfolio la riporta, le tonnellate di "
+            "acciaio.",
+            "Una pagina sul laser fatta con i video dell'azienda, 4 clip e 5 "
+            "fotografie, con le misure della macchina dalla tabella del "
+            "titolare.",
+            "Un video d'apertura dal volo con il drone del titolare, tagliato "
+            "e compresso per il telefono.",
+            "Una presentazione aziendale in PDF in ogni lingua.",
+            "Le pagine del vecchio sito portano il visitatore alla pagina "
+            "corrispondente del nuovo.",
+        ],
+        "changed": "Da dove parte adesso un preventivo",
+        "changed_blocks": [
+            "Dal lavoro stesso: i capannoni, la loro superficie e l'acciaio "
+            "che contengono, nella lingua di chi compra, prima che qualcuno "
+            "alzi il telefono.",
+            "Chi compra in Italia legge le stesse prove di chi compra a "
+            "Durazzo, e il laser ha una pagina sua invece di una riga in un "
+            "elenco.",
+        ],
+        "gsc": False,
+        "stats": [],
+        "payoff": "Un costruttore che puoi verificare prima di chiamarlo.",
+        "plate": ("toni-konstruksion-home.webp", 900, 453, "La homepage di Toni Konstruksion, un titolo sugli edifici in "
+                "acciaio sopra una ripresa dal drone dell'officina e dei suoi "
+                "capannoni"),
+        "services": [
+            ("/web-design/", "Siti web"),
+            ("/seo/", "SEO e ricerca locale"),
+        ],
+    },
 ]
 
 # /work/, the index over those 4 records. The soft wraps are placed for this
 # text and not copied from the English: a newline here says where the emitted
 # line breaks and carries no meaning.
 WORK_INDEX = {
-    "src": "d31ffaf9",
+    "src": "a19b005f",
     # "Lavori" is what chrome_it.FOOT_HEADINGS[1] and CRUMB_WORK already call
     # this section, so the tab, the crumb and the footer say one word.
     # 26 characters, 44 rendered. Was 45 and rendered at 63, so it was cut.
     "title": "Siti che abbiamo costruito",
-    "description": "Sei attività in Albania e altrove, cosa abbiamo "
+    "description": "Sette attività in Albania e altrove, cosa abbiamo "
                    "costruito per ognuna, e l'unico risultato con numeri "
                    "pubblicati dietro.",
-    "og_desc": "Sei attività, e cosa è cambiato.",
+    "og_desc": "Sette attività, e cosa è cambiato.",
     # The same sentence as og_desc, as in English.
-    "h1": "Sei attività, e cosa è cambiato.",
+    "h1": "Sette attività, e cosa è cambiato.",
     "standfirst": "Uno è un negozio di orologi a Durazzo che nessuno" + NL +
                   "fuori città riusciva a trovare. Nei 3 mesi dal 2 giugno al" + NL +
                   "30 agosto 2026, Google gli ha mandato 900 clic.",
-    # "Gli altri cinque" spells the number out because the English spells it out.
+    # "Gli altri sei" spells the number out because the English spells it out.
     # A translation answers the English; tidying it here and nowhere else is
     # how one page ends up disagreeing with its own twin.
-    "proof": "Gli altri cinque sono più recenti, quindi lì quello che ottieni "
+    "proof": "Gli altri sei sono più recenti, quindi lì quello che ottieni "
              "è il sito" + NL +
              "stesso e quello che fa, che puoi andare a guardare. Gli account "
              "pubblicitari" + NL +

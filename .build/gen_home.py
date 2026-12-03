@@ -73,6 +73,9 @@ SAY_SEP = f'<span class="say-sep">{NBSP}{shell.DOT}{NBSP}</span>'
 # on a desktop and full width on a phone. Same shape as SIZES_SIDE in
 # gen_cases, which solves the same problem for the case pages.
 SIZES_SHOT = "(min-width: 1000px) 370px, 90vw"
+# Seven plates run 2 large, 3 small, 2 large (main.css .shots); the large ones
+# are half the column.
+SIZES_SHOT_LARGE = "(min-width: 1000px) 570px, 90vw"
 
 
 # The facts a sentence names without retyping them, as in gen_docs.py. The two
@@ -526,7 +529,7 @@ def render(lang):
     # No figcaption. The logo row underneath already names them, the alt
     # describes each one, and a caption would spend words from a budget with 20
     # left to say what is already said twice.
-    # ALL SIX, in clients.py order so the pictures and the logo row beneath run
+    # ALL SEVEN, in clients.py order so the pictures and the logo row beneath run
     # the same way. It showed three until 2026-10-24, chosen on the grounds that
     # a homepage is not a contact sheet. That was the wrong call for a studio
     # whose actual problem is that nobody believes it has done the work yet, and
@@ -547,9 +550,10 @@ def render(lang):
         '            </figure>'
         % (shell.stamped("/assets/plates/" + c["plate"][0]),
            shell.with_720("/assets/plates/" + c["plate"][0], c["plate"][1]),
-           SIZES_SHOT, c["plate"][1], c["plate"][2], c["plate"][3],
+           SIZES_SHOT_LARGE if n < 2 or n >= len(clients) - 2 else SIZES_SHOT,
+           c["plate"][1], c["plate"][2], c["plate"][3],
            c["name"], c["site"])
-        for c in clients)
+        for n, c in enumerate(clients))
     # The trade strip, under the five doors inside the same band. A service is
     # an abstraction and a trade is not: a man who fixes boilers does not read
     # "SEO" and see himself, he reads "Heating" and does. Every label is a link

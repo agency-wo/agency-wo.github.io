@@ -250,6 +250,15 @@ def main():
             encoding="utf-8", newline=NL).write(svg)
     report.append(("vila-flamuri.svg", f"{size[0]:.0f}x{size[1]:.0f}", len(svg)))
 
+    # Toni Konstruksion. The wordmark in their own header, at
+    # tonikonstruksion.al/assets/css/styles.css, rule .brand__name: Barlow
+    # Condensed 800, letter-spacing 0.01em. OFL, subset to its letters.
+    svg, size = wordmark(
+        os.path.join(SRC, "BarlowCondensed-ExtraBold-800-subset.ttf"), 800, "Toni Konstruksion", 0.01)
+    io.open(os.path.join(OUT, "toni-konstruksion.svg"), "w",
+            encoding="utf-8", newline=NL).write(svg)
+    report.append(("toni-konstruksion.svg", f"{size[0]:.0f}x{size[1]:.0f}", len(svg)))
+
     for name, dims, n in report:
         print(f"  {name:28s} {dims:>12s}  {n:>6,} bytes")
 
