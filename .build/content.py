@@ -311,11 +311,11 @@ SERVICES = [
             # moves the price and hands the reader to the one page that can
             # give him a number. That is where /start/ is earned here.
             ("How much does a website cost?", [
-                "<p>A website costs what its parts cost: how many pages, how "
-                "many languages, whether stock changes weekly. "
-                "<a href=\"/start/\">Tell us what the site has to do</a> and "
-                "you get a plan and a straight price. Ours carry no theme "
-                "licence and no monthly fee, so nothing renews in year 2.</p>",
+                "<p>A website from us costs €300 to €1,200, by pages, languages and "
+                "custom features. <a href=\"/prices/\">The 2027 prices</a> say what each "
+                "end buys, and <a href=\"/start/\">telling us what the site has to do</a> "
+                "gets you the exact one. Ours carry no theme licence and no monthly "
+                "fee, so nothing renews in year 2.</p>",
             ]),
             ("Check this page yourself", [
                 "<p>This site loads nothing from anybody else. No font service, no "
@@ -380,11 +380,11 @@ SERVICES = [
              "project genuinely needs accounts, payments or live stock we build that "
              "too."),
             ("What does this cost?",
-             "The number of pages, the number of languages, and whether the "
-             "site has to hold stock, bookings or payments. Five pages in "
-             "one language is the small end. Three languages with a shop "
-             "attached is a different build. Nothing starts until the number "
-             "is in writing."),
+             "From €300 for about five pages in one language, up to €1,200 for three "
+             "languages with features made for your trade. What moves it is the "
+             "number of pages, the number of languages, and whether the site has to "
+             "hold stock, bookings or payments. Nothing starts until the number is "
+             "in writing."),
             ("Do you work outside Durres?",
              "Yes. Building is remote, so Tirana, the coast and anywhere "
              "else in Albania cost what they cost here. We also build in "

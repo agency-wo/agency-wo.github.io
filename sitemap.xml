@@ -170,6 +170,30 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://minarankstudio.com/work/"/>
   </url>
   <url>
+    <loc>https://minarankstudio.com/prices/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://minarankstudio.com/prices/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://minarankstudio.com/it/prices/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://minarankstudio.com/sq/prices/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://minarankstudio.com/prices/"/>
+  </url>
+  <url>
+    <loc>https://minarankstudio.com/it/prices/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://minarankstudio.com/prices/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://minarankstudio.com/it/prices/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://minarankstudio.com/sq/prices/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://minarankstudio.com/prices/"/>
+  </url>
+  <url>
+    <loc>https://minarankstudio.com/sq/prices/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://minarankstudio.com/prices/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://minarankstudio.com/it/prices/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://minarankstudio.com/sq/prices/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://minarankstudio.com/prices/"/>
+  </url>
+  <url>
     <loc>https://minarankstudio.com/blog/</loc>
     <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://minarankstudio.com/blog/"/>

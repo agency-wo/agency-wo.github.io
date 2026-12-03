@@ -614,10 +614,158 @@ PAGES = [
         "cta_note": "Vuole l'indirizzo, un nome e un'email. Nient'altro.",
     },
 
+    # --------------------------------------------------------------- PRICES --
+    {
+        "url": "/prices/",
+     "src": "070a9200",
+        "nav": "Prezzi",
+        "title": "Prezzi 2027: siti web, loghi, cataloghi",
+        "description": "I prezzi del 2027, in euro: siti web da 300 a 1.200 €, un logo 40 €, "
+        "un catalogo 40 € a pagina. Cosa comprende ogni prezzo e quali funzioni "
+        "su misura lo spostano.",
+        "og_desc": "Siti web da 300 a 1.200 €, un logo 40 €, un catalogo 40 € a pagina.",
+        "h1": "Quanto costano siti, loghi e cataloghi nel 2027.",
+        "standfirst": "Qui è tutto in euro. La forbice per un sito è larga perché lo è il "
+        "lavoro, quindi questa pagina dice cosa compri a ogni estremo.",
+        "blocks": [
+            ("lead",
+             "Un sito nostro costa da 300 a 1.200 €. Un logo costa 40 €. Un catalogo "
+             "costa 40 € a pagina."),
+            ("h2",
+             "Quanto costa un sito web?"),
+            ("p",
+             "Dipende dalle pagine, dalle lingue e soprattutto dalle funzioni su "
+             "misura. Un sito che mostra quello che vendi sta vicino al minimo. Uno "
+             "che riceve richieste di prenotazione, cerca tra gli annunci o si "
+             "aggiorna dal telefono sta vicino al massimo. La cifra esatta è per "
+             "iscritto prima di cominciare."),
+            ("ledger",
+             [
+                 ("Da 300 a 500 €",
+                  "Un sito piccolo in una lingua, circa cinque pagine: cosa vendi, dove "
+                  "sei, quando sei aperto, e un pulsante che apre WhatsApp."),
+                 ("Da 500 a 800 €",
+                  "Più pagine o più lingue. Ogni servizio o prodotto ha una pagina sua, e "
+                  "albanese, italiano e inglese sono scritti ognuno per chi cerca in "
+                  "quella lingua."),
+                 ("Da 800 a 1.200 €",
+                  "Funzioni fatte per il tuo mestiere: un pannello sul telefono, una "
+                  "richiesta di prenotazione, una ricerca con filtri, una mappa, un "
+                  "calcolatore."),
+             ]),
+            ("p",
+             "Un sito che ha bisogno di più funzioni insieme riceve un preventivo "
+             "suo. Lo stesso vale per un programma che gestisce il bancone dietro al "
+             "sito, cioè <a href=\"/systems/\">software su misura</a>."),
+            ("h2",
+             "Quali funzioni su misura abbiamo già costruito?"),
+            ("p",
+             "Sono tutte online sui siti dei clienti, quindi puoi provarne una prima "
+             "di chiederne una simile."),
+            ("ul",
+             [
+                 "<strong>Un pannello sul telefono del titolare.</strong> <a "
+                 "href=\"/work/victoria-boutique/\">Victoria Boutique</a> e <a "
+                 "href=\"/work/intimo-bruna/\">Intimo Bruna</a> aggiungono, cambiano e "
+                 "tolgono i capi da sole.",
+                 "<strong>Ordini su WhatsApp.</strong> Dalle pagine prodotto di Intimo "
+                 "Bruna la chat si apre con l'articolo già scritto.",
+                 "<strong>Richieste di prenotazione.</strong> <a "
+                 "href=\"/work/vila-flamuri/\">Vila Flamuri</a> chiede le date, gli ospiti "
+                 "e l'età dei bambini, poi scrive il messaggio al posto loro.",
+                 "<strong>Ricerca, mappa e preferiti.</strong> <a "
+                 "href=\"/work/census-properties/\">Census Properties</a> ha tutti e tre, "
+                 "con i prezzi in euro, lek o dollari.",
+                 "<strong>Calcolatori.</strong> Census Properties ne ha 4 per lingua, e "
+                 "ogni cifra al loro interno ha una data oppure è segnata come non "
+                 "confermata.",
+                 "<strong>Magazzino che segue il bancone.</strong> Un orologio venduto "
+                 "in negozio lascia il sito di <a href=\"/work/iglisi-watch/\">Iglisi "
+                 "Watch</a> circa un minuto dopo.",
+                 "<strong>Pagine progetto, video e presentazione aziendale.</strong> <a "
+                 "href=\"/work/toni-konstruksion/\">Toni Konstruksion</a> mostra i suoi "
+                 "edifici con le superfici, si apre sul proprio video dal drone e ha un "
+                 "PDF in ogni lingua.",
+             ]),
+            ("h2",
+             "Quanto costa un logo?"),
+            ("p",
+             "Un logo costa 40 €. Ricevi i file vettoriali, nitidi in stampa a "
+             "qualsiasi misura, e una versione più piccola che resta leggibile nella "
+             "scheda del browser. <a "
+             "href=\"/blog/what-a-small-business-logo-has-to-do/\">Le prove che un "
+             "logo deve superare</a> sono scritte per esteso, con tre disegnati da "
+             "noi."),
+            ("h2",
+             "Quanto costa un catalogo?"),
+            ("p",
+             "Un catalogo costa 40 € a pagina, impaginato dal tuo elenco prodotti e "
+             "dalle tue foto. Ricevi un file per il tipografo e un PDF più leggero "
+             "per il telefono."),
+            ("ul",
+             [
+                 "<strong>8 pagine:</strong> 320 €",
+                 "<strong>12 pagine:</strong> 480 €",
+                 "<strong>20 pagine:</strong> 800 €",
+             ]),
+            ("p",
+             "La stampa la paghi al tuo tipografo. <a "
+             "href=\"/blog/a-product-catalogue-before-print/\">Cosa deve contenere "
+             "l'elenco prodotti</a> prima di iniziare è la parte da leggere per "
+             "prima."),
+            ("h2",
+             "Cosa ha un prezzo solo dopo aver guardato?"),
+            ("p",
+             "<a href=\"/seo/\">SEO</a>, <a href=\"/geo/\">ricerca AI</a> e <a "
+             "href=\"/meta-ads/\">Meta ads</a> cambiano con i tuoi concorrenti, le tue "
+             "città e le tue lingue, quindi una cifra unica sarebbe sbagliata per "
+             "quasi tutti. Prima arriva <a href=\"/audit/\">l'audit gratuito</a>, e il "
+             "prezzo con lui."),
+        ],
+        "faq_h": "Domande sui prezzi",
+        "faq": [
+            ("C'è un canone mensile?",
+             "No, per il sito no. Il dominio si rinnova una volta l'anno, a tuo "
+             "nome, e di solito è l'unico conto che torna."),
+            ("Quando so il prezzo esatto?",
+             "Prima di cominciare. Il piano e la cifra arrivano insieme su una "
+             "pagina, e partiamo quando hai detto di sì a tutti e due."),
+            ("Un'altra lingua fa salire il prezzo?",
+             "Sì. Ogni lingua è scritta, non passata in un traduttore, e ognuna ha "
+             "le sue pagine che Google può trovare."),
+            ("Posso partire in piccolo e aggiungere funzioni dopo?",
+             "Sì. Un sito di cinque pagine può ricevere più avanti una seconda "
+             "lingua, un pannello o una richiesta di prenotazione, e allora paghi "
+             "quello che si aggiunge."),
+        ],
+        "aside": ("In sintesi",
+         [
+             ("Prezzi in euro",
+              [
+                  ("p",
+                   "Sito: da 300 a 1.200 €<br>Logo: 40 €<br>Catalogo: 40 € a pagina"),
+              ]),
+             ("Vedi anche",
+              [
+                  ("links",
+                   [
+                       ("/blog/what-a-website-costs-in-albania/",
+                        "Cosa sposta il prezzo di un sito"),
+                       ("/work/",
+                        "I lavori dietro questi prezzi"),
+                       ("/start/",
+                        "Inizia un progetto"),
+                   ]),
+              ]),
+         ]),
+        "cta": "Di quale di queste cose hai bisogno?",
+        "cta_note": "Dicci cosa deve fare, e il prezzo esatto torna insieme al piano.",
+    },
+
     # ---------------------------------------------------------------- START --
     {
         "url": "/start/",
-     "src": "968ed597",
+     "src": "4f5803ac",
         "nav": "Inizia un progetto",
         "title": "Audit gratuito del sito",
         # 159 characters, down from 171, which overflowed the snippet.
@@ -753,17 +901,13 @@ PAGES = [
              "che" + NL +
              "impara sul tuo sito."),
             ("Quanto costa?",
-             "Quattro cose lo spostano: quante pagine, quante lingue, se "
-             "il sito deve" + NL +
-             "reggere magazzino, prenotazioni o pagamenti, e se le foto "
-             "e i testi" + NL +
-             "esistono già. È per questo che l'audit viene prima e non "
-             "costa niente." + NL +
-             "Il prezzo arriva insieme al piano, su una pagina, prima "
-             "che inizi" + NL +
-             "qualsiasi lavoro. Le Meta ads hanno una tariffa fissa, non "
-             "una" + NL +
-             "percentuale di quello che spendi."),
+             "Un sito va da 300 a 1.200 €, un logo costa 40 € e un catalogo 40 € a "
+             "pagina, e <a href=\"/prices/\">la pagina dei prezzi</a> dice cosa compri "
+             "con ognuno. Quattro cose collocano un sito dentro quella forbice: "
+             "quante pagine, quante lingue, se deve reggere magazzino, prenotazioni "
+             "o pagamenti, e se le foto e i testi esistono già. Il prezzo esatto "
+             "arriva con il piano, prima che inizi qualsiasi lavoro. Le Meta ads "
+             "hanno una tariffa fissa."),
         ],
         # "Dettagli" is chrome_it.ARIA_DETAILS.
         "aside": ("Dettagli", [

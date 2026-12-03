@@ -340,7 +340,7 @@ SERVICES = [
     # ---------------------------------------------------------- WEB DESIGN --
     {
         "slug": "web-design",
-        "src": "eee791ba",
+        "src": "6581f8e0",
         "nav": "Faqe interneti",
         "schema_name": "Dizajn dhe zhvillim faqesh interneti",
         # 33 characters. National, because sq/blog/web-design-tirana already
@@ -370,12 +370,12 @@ SERVICES = [
             # No figure here either: rule 25 publishes no minimum budget in any
             # language, and the answer names what moves the price instead.
             ("Sa kushton një faqe interneti?", [
-                "<p>Një faqe interneti kushton sa kushtojnë pjesët e saj: sa "
-                "faqe, sa gjuhë, a ndryshon stoku çdo javë. "
-                "<a href=\"/start/\">Na thuaj çfarë duhet të bëjë faqja</a> "
-                "dhe merr një plan dhe një çmim të qartë. Tonat nuk kanë "
-                "licencë teme dhe as tarifë mujore, ndaj s'ka çfarë rinovohet "
-                "në vitin 2.</p>",
+                "<p>Një faqe interneti nga ne kushton nga 300 deri në 1.200 €, sipas "
+                "faqeve, gjuhëve dhe funksioneve me porosi. <a href=\"/prices/\">Çmimet e "
+                "2027</a> thonë çfarë merr në çdo skaj, dhe <a href=\"/start/\">po të na "
+                "thuash çfarë duhet të bëjë faqja</a> merr atë të saktin. Tonat nuk "
+                "kanë licencë teme dhe as tarifë mujore, ndaj s'ka çfarë rinovohet në "
+                "vitin 2.</p>",
             ]),
             # The claim this page is built on, and it stays checkable in
             # Albanian: the reader is told to open the network tab, not told
@@ -453,10 +453,10 @@ SERVICES = [
              "vërtet nevojë për llogari, pagesa ose stok në kohë reale, e "
              "ndërtojmë edhe atë."),
             ("Sa kushton?",
-             "Numri i faqeve, numri i gjuhëve, dhe nëse faqja duhet të mbajë "
-             "gjendje, rezervime ose pagesa. Pesë faqe në një gjuhë është "
-             "skaji i vogël. Tre gjuhë me një dyqan bashkangjitur është "
-             "tjetër gjë. Asgjë nuk nis derisa numri të jetë me shkrim."),
+             "Nga 300 € për rreth pesë faqe në një gjuhë, deri në 1.200 € për tri "
+             "gjuhë me funksione të bëra për zanatin tënd. E lëvizin numri i faqeve, "
+             "numri i gjuhëve, dhe nëse faqja duhet të mbajë gjendje, rezervime ose "
+             "pagesa. Asgjë nuk nis derisa numri të jetë me shkrim."),
             ("A punoni jashtë Durrësit?",
              "Po. Ndërtimi bëhet nga distanca, ndaj Tirana, bregdeti dhe çdo "
              "vend tjetër në Shqipëri kushtojnë sa kushtojnë këtu. Ndërtojmë "

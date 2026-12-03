@@ -92,7 +92,7 @@ with its hreflang alternates, is in https://minarankstudio.com/sitemap.xml.
 - [New website, or fix the one I have?](https://minarankstudio.com/blog/do-i-need-a-new-website-or-a-fix/): New website or repair the existing one? How to tell whether the problem is the design or the plumbing, and why rebuilding is usually the expensive wrong answer.
 - [An agency or a freelancer?](https://minarankstudio.com/blog/agency-or-freelancer/): Agency or freelancer for a website in Albania: what each costs, how each one fails, and the questions to ask either of them before you sign anything.
 - [WordPress or a site built for you](https://minarankstudio.com/blog/wordpress-or-a-built-site/): WordPress or a custom built website in Albania: what each costs over five years, how each one fails, and the cases where WordPress is genuinely the better answer.
-- [What a website costs in Albania](https://minarankstudio.com/blog/what-a-website-costs-in-albania/): What a website costs in Albania and what decides the number: how many pages, how many languages, whether it holds stock or bookings, and whether the photographs exist yet.
+- [What a website costs in Albania in 2027](https://minarankstudio.com/blog/what-a-website-costs-in-albania/): What a website costs in Albania in 2027: ours run from €300 to €1,200, and pages, languages, bookings or stock, and photographs decide where.
 - [A website, or just Instagram?](https://minarankstudio.com/blog/website-or-just-instagram/): Do you need a website if you have Instagram? The cases where a social account is genuinely enough, and the three things it cannot do at any follower count.
 - [Web design in Tirana](https://minarankstudio.com/blog/web-design-tirana/): Web design for businesses in Tirana, built remotely from Durres. What a bigger market changes, what it does not, and why there is no office there.
 - [Web design in Durres](https://minarankstudio.com/blog/web-design-durres/): Web design in Durres for shops, trades and clinics. What a local build involves, who it has been done for, and what you can go and check yourself.
@@ -117,6 +117,7 @@ with its hreflang alternates, is in https://minarankstudio.com/sitemap.xml.
 
 ## Studio
 - [How we work](https://minarankstudio.com/studio/): How we work: evidence before opinion, one plain document, built in house, and the things we will tell you for free even when it costs us the job.
+- [Prices 2027: websites, logos, catalogues](https://minarankstudio.com/prices/): Prices for 2027, in euros: websites from €300 to €1,200, a logo €40, a catalogue €40 a page. What each price buys, and which custom features move it.
 - [Free website audit](https://minarankstudio.com/start/): Send us your site and get a free audit back: what costs you customers, what to fix first, and what it would cost. Or email, WhatsApp, or ask for a short call.
 - [What the free audit measures](https://minarankstudio.com/audit/): The free audit, explained: the 5 things we measure on the site you already have, what comes back in the PDF, and what it costs to ask.
 - [What the words mean](https://minarankstudio.com/glossary/): Plain definitions of the search and web words this studio uses: SEO, GEO, ranking, map listing, times shown, click rate and the rest. Written for shop owners, not agencies.

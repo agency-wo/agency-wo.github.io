@@ -32,7 +32,7 @@ FOOT_LABELS = [
      "Custom software"],
     ["Iglisi Watch", "Victoria Boutique", "Intimo Bruna", "ProAffy",
      "Census Properties", "Vila Flamuri", "Toni Konstruksion"],
-    ["About", "Blog", "Start a project"],   # Blog matches NAV[2]
+    ["About", "Prices", "Blog", "Start a project"],   # Blog matches NAV[2]
     [],   # filled by shell: the email address and WhatsApp are not words
 ]
 
@@ -245,6 +245,7 @@ ERR_BAND_NOTE = "Send us your address and we will send back an audit."
 BAND_CTA_FOR = {
     "/systems/": "Tell us what the program has to do",
     "/meta-ads/": "Ask for an ads plan",
+    "/prices/": "Ask for your price",
 }
 # The one reply promise for WhatsApp and email, beside them in the band on
 # every page. It is the audit's own turnaround, filled from TURNAROUND, because
@@ -263,6 +264,7 @@ PAGE_NAMES = {
     "/systems/": "custom software",
     "/meta-ads/": "Meta ads",
     "/audit/": "free audit",
+    "/prices/": "prices",
     "/start/": "start a project",
     "/studio/": "studio",
     "/work/": "work",

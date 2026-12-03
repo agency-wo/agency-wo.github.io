@@ -360,7 +360,7 @@ SERVICES = [
     # ---------------------------------------------------------- WEB DESIGN --
     {
         "slug": "web-design",
-        "src": "eee791ba",
+        "src": "6581f8e0",
         "nav": "Siti web",
         "schema_name": "Progettazione e sviluppo di siti web",
         # 28 characters. National, for the reason the English gives: Durazzo,
@@ -388,12 +388,11 @@ SERVICES = [
             # No figure here either: rule 25 publishes no minimum budget in any
             # language, and the answer names what moves the price instead.
             ("Quanto costa un sito?", [
-                "<p>Un sito costa quanto costano le sue parti: quante pagine, "
-                "quante lingue, se il magazzino cambia ogni settimana. "
-                "<a href=\"/start/\">Dicci cosa deve fare il sito</a> e ricevi "
-                "un piano e un prezzo chiaro. I nostri non hanno licenze del "
-                "tema né canoni mensili, quindi non si rinnova niente "
-                "nell'anno 2.</p>",
+                "<p>Un sito nostro costa da 300 a 1.200 €, secondo pagine, lingue e "
+                "funzioni su misura. <a href=\"/prices/\">I prezzi 2027</a> dicono cosa "
+                "compri a ogni estremo, e <a href=\"/start/\">dirci cosa deve fare il "
+                "sito</a> ti dà quello esatto. I nostri non hanno licenze del tema né "
+                "canoni mensili, quindi non si rinnova niente nell'anno 2.</p>",
             ]),
             # The claim this page is built on, and it stays checkable in
             # Italian: the reader is told to open the network tab, not told
@@ -472,11 +471,11 @@ SERVICES = [
              "account, pagamenti o magazzino in tempo reale, costruiamo anche "
              "quello."),
             ("Quanto costa?",
-             "Il numero di pagine, il numero di lingue, e se il sito deve "
-             "reggere magazzino, prenotazioni o pagamenti. Cinque pagine in "
-             "una lingua è l'estremo piccolo. Tre lingue con un negozio "
-             "attaccato è un'altra cosa. Non si comincia finché il numero "
-             "non è per iscritto."),
+             "Da 300 € per circa cinque pagine in una lingua, fino a 1.200 € per tre "
+             "lingue con funzioni fatte per il tuo mestiere. Lo spostano il numero "
+             "di pagine, il numero di lingue, e se il sito deve reggere magazzino, "
+             "prenotazioni o pagamenti. Non si comincia finché il numero non è per "
+             "iscritto."),
             ("Lavorate fuori Durazzo?",
              "Sì. La costruzione è da remoto, quindi Tirana, la costa e "
              "qualsiasi altro posto in Albania costano quanto costano qui. "

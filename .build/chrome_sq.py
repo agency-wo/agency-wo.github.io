@@ -53,11 +53,11 @@ here is the copyright sign in FOOT_COPYRIGHT, which is a symbol and not a word.
 # were read by nothing at all. shell.py now checks every one of them.
 SRC = {
     "CASE_REVIEW_LINK": "47893f45",
-    "BAND_CTA_FOR": "382d7dfd",
+    "BAND_CTA_FOR": "db4cb83e",
     "REPLY_NOTE": "a2ac906b",
     "WA_PAGE": "620088c8",
     "MAIL_SUBJECT": "ab915a6b",
-    "PAGE_NAMES": "abd873b3",
+    "PAGE_NAMES": "c89bcef8",
     "ARIA_CRUMBS": "3a789919",
     "ARIA_DETAILS": "e32297d7",
     "ARIA_GLANCE": "0777be04",
@@ -79,7 +79,7 @@ SRC = {
     "ERR_TITLE": "8aa30e6c",
     "FOOT_COPYRIGHT": "387ea80f",
     "FOOT_HEADINGS": "8a193087",
-    "FOOT_LABELS": "526477df",
+    "FOOT_LABELS": "d06e4fe8",
     "FOOT_META": "77f25e44",
     "HEAD_CTA": "d17fa7ec",
     "JS_ERROR": "e3741a63",
@@ -145,7 +145,7 @@ FOOT_LABELS = [
      "Software me porosi"],
     ["Iglisi Watch", "Victoria Boutique", "Intimo Bruna", "ProAffy",
      "Census Properties", "Vila Flamuri", "Toni Konstruksion"],
-    ["Kush jemi", "Blog", "Nis një projekt"],   # Blog matches NAV[2]
+    ["Kush jemi", "Çmimet", "Blog", "Nis një projekt"],   # Blog matches NAV[2]
     [],   # filled by shell: the email address and WhatsApp are not words
 ]
 
@@ -365,6 +365,7 @@ ERR_BAND_NOTE = "Na dërgo adresën dhe të kthejmë një auditim."
 BAND_CTA_FOR = {
     "/systems/": "Na thuaj çfarë duhet të bëjë programi",
     "/meta-ads/": "Kërko një plan për reklamat",
+    "/prices/": "Kërko çmimin tënd",
 }
 REPLY_NOTE = "Përgjigjemi në WhatsApp dhe me email {turnaround}, nga e hëna në të shtunën."
 WA_PAGE = "Përshëndetje {brand}, të shkruaj nga faqja: {page}."
@@ -377,6 +378,7 @@ PAGE_NAMES = {
     "/systems/": "softueri me porosi",
     "/meta-ads/": "Meta ads",
     "/audit/": "auditimi falas",
+    "/prices/": "çmimet",
     "/start/": "fillo një projekt",
     "/studio/": "studio",
     "/work/": "punët",

@@ -26,7 +26,7 @@ another page fails the build. That is deliberate protection: it makes a padded
 near-duplicate page impossible to ship, so if these 7 build, they are 7
 different arguments rather than one argument 7 times.
 
-RULES THAT APPLY. No prices (rule 25). No claim that any of this makes a site
+RULES THAT APPLY. No prices here (rule 25 keeps them on /prices/). No claim that any of this makes a site
 rank (rules 21 to 23). No em-dashes. "we", never "I". Paragraphs stay short:
 check 21 warns past roughly 55 words.
 

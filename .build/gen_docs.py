@@ -1,4 +1,4 @@
-"""Emit /systems/, /studio/ and /start/ from docs.py through shell.py.
+"""Emit /systems/, /studio/, /prices/ and /start/ from docs.py through shell.py.
 
 These three are deliberately unlike each other and unlike the service pages.
 Systems is a story then three ways in. Studio is the studio talking, set off
@@ -607,6 +607,18 @@ def start_ld(rec, lang):
         crumb_node(url, rec["nav"], lang))
 
 
+def prices_ld(rec, lang):
+    # A plain WebPage and its crumbs. The prices are on the page in words, which
+    # is where an answer reads them; an Offer for a service is not one of the
+    # Search Gallery's features, and FAQ rich results are gone.
+    url = S + shell.localise(rec["url"], lang)
+    return graph(
+        {"@type": "WebPage", "@id": url + "#page", "url": url,
+         "name": rec["nav"], "inLanguage": lang,
+         "about": {"@id": S + shell.localise("/", lang) + "#org"}},
+        crumb_node(url, rec["nav"], lang))
+
+
 # A service, a person and a way of getting in touch are three different things
 # to a search engine, so each page gets its own graph. Which one is a decision
 # about schema, not about words, so it is made here and not named in docs.py.
@@ -618,7 +630,7 @@ def start_ld(rec, lang):
 # under a different name. What it must NOT be is a second Service node with the
 # same @id, and it is not: the @id is derived from the page's own URL.
 LD = {"/systems/": systems_ld, "/audit/": systems_ld,
-      "/studio/": studio_ld, "/start/": start_ld}
+      "/studio/": studio_ld, "/prices/": prices_ld, "/start/": start_ld}
 
 
 # ------------------------------------------------------------------ emit ----

@@ -1623,35 +1623,32 @@ POSTS = [
     {
         "slug": "what-a-website-costs-in-albania",
         "date": "2026-08-21",
-        "updated": "2026-08-21",
+        "updated": "2026-12-03",
         "topic": "Websites",
         "work": None,
         "service": ("/web-design/", "Websites"),
 
-        "title": "What a website costs in Albania",
+        "title": "What a website costs in Albania in 2027",
         "h1": "What a website costs here, and what moves the number.",
-        "summary": "The four things that decide the price, and why a quote "
-                   "given before anybody has looked is a guess wearing a "
-                   "number.",
-        "standfirst": "Nobody can price a website down the phone. These are "
-                      "the four things that actually move it, so you can "
-                      "work out roughly where you sit before you ask anyone.",
-        "description": "What a website costs in Albania and what decides the "
-                       "number: how many pages, how many languages, whether "
-                       "it holds stock or bookings, and whether the "
-                       "photographs exist yet.",
+        "summary": "Our range for 2027, and the four things that decide where a site lands "
+                   "inside it.",
+        "standfirst": "Ours run from €300 to €1,200. These are the four things that actually "
+                      "move the figure, so you can work out roughly where you sit before you "
+                      "ask anyone.",
+        "description": "What a website costs in Albania in 2027: ours run from €300 to €1,200, "
+                       "and pages, languages, bookings or stock, and photographs decide where.",
         "og_desc": "Four things decide what a website costs. How clever the "
                    "design looks is not one of them.",
 
         "body": [
-            ("Why nobody quotes down the phone", [
-                "<p>A website is not a product with a shelf price. It is a "
-                "stack of decisions, and until somebody has seen what you "
-                "sell and who you are up against, a figure is a guess "
-                "wearing a number.</p>",
-                "<p>Looking before quoting is free, and it is not a sales "
-                "device. It is the only way to hand you a price that is "
-                "still true a month later.</p>",
+            ("Why the answer is a range", [
+                "<p>Between €300 and €1,200 is two different jobs. The bottom is a few "
+                "pages that say who you are. The top has features made for one trade, "
+                "and <a href=\"/prices/\">the full list for 2027</a> names the ones we "
+                "have already built.</p>",
+                "<p>Where yours sits takes a look at what you sell and who you are up "
+                "against. Looking is free, and it is the only way to hand you a price "
+                "that is still true a month later.</p>",
             ]),
             ("The four things that move it", [
                 "<p><strong>How many pages.</strong> A shop with one thing "
@@ -1702,11 +1699,10 @@ POSTS = [
                   "number.",
         "faq": [
             ("Can you give me a rough range right now?",
-             "Not honestly. A figure invented to keep you on the phone is "
-             "worth less to you than no figure. What we can do inside a day "
-             "is look at your site, your competitors and what people are "
-             "typing, and come back with a real number and the working "
-             "behind it."),
+             "Yes: €300 to €1,200, and the four things above say which end is yours. "
+             "What we can do inside a day is look at your site, your competitors and "
+             "what people are typing, and come back with the exact number and the "
+             "working behind it."),
             ("Is a cheaper site a worse site?",
              "Not automatically. A cheap one that loads fast, says what you "
              "sell and answers in your customer's language beats an "
@@ -1728,7 +1724,8 @@ POSTS = [
              "from the first day. It is the only arrangement that leaves you free to walk away from us."),
         ],
         "related": [("/web-design/", "Websites"),
-                    ("/seo/", "SEO and local search")],
+                    ("/seo/", "SEO and local search"),
+                    ("/prices/", "Prices for 2027")],
     },
 
     {
@@ -5276,14 +5273,15 @@ POSTS = [
                 "sits on the words you want. Whether the site you have can be repaired or "
                 "has to be rebuilt. And how many languages you publish, because each one is "
                 "a separate piece of writing and a separate thing to keep current.</p>",
-                "<p>Change any of those four and the figure moves a long way. That is why "
-                "we do not publish a rate card.</p>",
+                "<p>Change any of those four and the figure moves a long way. That is "
+                "why <a href=\"/prices/\">our price list</a> covers websites, logos and "
+                "catalogues, and not search work.</p>",
             ]),
             ("Why we will not print a starting price", [
-                "<p>A published floor does one of two things. Either it is low enough to be "
-                "meaningless and every real quote lands above it, or it is high enough to "
-                "send away businesses we could have helped cheaply. Both are a way of "
-                "avoiding the conversation.</p>",
+                "<p>A published floor for search work does one of two things. Either it "
+                "is low enough to be meaningless and every real quote lands above it, "
+                "or it is high enough to send away businesses we could have helped "
+                "cheaply. Both are a way of avoiding the conversation.</p>",
                 "<p>What we will say is that the first work we recommend is very often "
                 "free, and we say which parts those are before any money is discussed.</p>",
             ]),
@@ -7243,7 +7241,8 @@ POSTS = [
         ],
         "payoff": "Send us the logo you have now, or a photo of your sign, and we will tell "
                   "you which of these tests it already passes.",
-        "related": [("/web-design/", "Websites"), ("/seo/", "SEO and local search")],
+        "related": [("/web-design/", "Websites"), ("/seo/", "SEO and local search"),
+                    ("/prices/", "Prices for 2027")],
     },
     {
         "slug": "a-product-catalogue-before-print",
@@ -7299,7 +7298,8 @@ POSTS = [
         ],
         "payoff": "Send us your product list as it stands today, even a spreadsheet, and we "
                   "will tell you what it needs before a catalogue can be made from it.",
-        "related": [("/web-design/", "Websites"), ("/systems/", "Custom software")],
+        "related": [("/web-design/", "Websites"), ("/systems/", "Custom software"),
+                    ("/prices/", "Prices for 2027")],
     },
     # =========================================================== RESEARCH ===
     # The Lombardy study (2026-11-22). Every figure is read from the published

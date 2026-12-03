@@ -51,11 +51,11 @@ Accented letters are literal too ("attività"), never HTML entities.
 # were read by nothing at all. shell.py now checks every one of them.
 SRC = {
     "CASE_REVIEW_LINK": "47893f45",
-    "BAND_CTA_FOR": "382d7dfd",
+    "BAND_CTA_FOR": "db4cb83e",
     "REPLY_NOTE": "a2ac906b",
     "WA_PAGE": "620088c8",
     "MAIL_SUBJECT": "ab915a6b",
-    "PAGE_NAMES": "abd873b3",
+    "PAGE_NAMES": "c89bcef8",
     "ARIA_CRUMBS": "3a789919",
     "ARIA_DETAILS": "e32297d7",
     "ARIA_GLANCE": "0777be04",
@@ -77,7 +77,7 @@ SRC = {
     "ERR_TITLE": "8aa30e6c",
     "FOOT_COPYRIGHT": "387ea80f",
     "FOOT_HEADINGS": "8a193087",
-    "FOOT_LABELS": "526477df",
+    "FOOT_LABELS": "d06e4fe8",
     "FOOT_META": "77f25e44",
     "HEAD_CTA": "d17fa7ec",
     "JS_ERROR": "e3741a63",
@@ -143,7 +143,7 @@ FOOT_LABELS = [
      "Software su misura"],
     ["Iglisi Watch", "Victoria Boutique", "Intimo Bruna", "ProAffy",
      "Census Properties", "Vila Flamuri", "Toni Konstruksion"],
-    ["Chi siamo", "Blog", "Inizia un progetto"],   # Blog matches NAV[2]
+    ["Chi siamo", "Prezzi", "Blog", "Inizia un progetto"],   # Blog matches NAV[2]
     [],   # filled by shell: the email address and WhatsApp are not words
 ]
 
@@ -368,6 +368,7 @@ ERR_BAND_NOTE = "Mandaci il tuo indirizzo e ti rispondiamo con un audit."
 BAND_CTA_FOR = {
     "/systems/": "Dicci cosa deve fare il programma",
     "/meta-ads/": "Chiedi un piano per le campagne",
+    "/prices/": "Chiedi il tuo prezzo",
 }
 REPLY_NOTE = "Rispondiamo su WhatsApp e per email {turnaround}, dal lunedì al sabato."
 WA_PAGE = "Ciao {brand}, ti scrivo dalla pagina: {page}."
@@ -380,6 +381,7 @@ PAGE_NAMES = {
     "/systems/": "software su misura",
     "/meta-ads/": "Meta ads",
     "/audit/": "audit gratuito",
+    "/prices/": "prezzi",
     "/start/": "inizia un progetto",
     "/studio/": "studio",
     "/work/": "lavori",

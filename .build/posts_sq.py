@@ -1651,37 +1651,35 @@ POSTS = [
     },
     {
         "slug": "what-a-website-costs-in-albania",
-        "src": "0310b95c",
+        "src": "68d981c2",
         "date": "2026-08-21",
-        "updated": "2026-08-21",
+        "updated": "2026-12-03",
         "topic": "Faqe interneti",
         "work": None,
         "service": ("/web-design/", "Faqe interneti"),
 
-        "title": "Sa kushton një faqe interneti në Shqipëri",
+        "title": "Sa kushton një faqe interneti në Shqipëri në 2027",
         "h1": "Sa kushton një faqe këtu, dhe çfarë e lëviz numrin.",
-        "summary": "Katër gjërat që vendosin çmimin, dhe pse një ofertë e "
-                   "dhënë para se dikush të ketë parë është hamendje e "
-                   "veshur si numër.",
-        "standfirst": "Askush nuk mund të çmojë një faqe në telefon. Këto "
-                      "janë katër gjërat që e lëvizin vërtet, që ta dish "
-                      "afërsisht ku je para se t'i kërkosh kujtdo.",
-        "description": "Sa kushton një faqe interneti në Shqipëri dhe çfarë "
-                       "e vendos numrin: sa faqe, sa gjuhë, nëse duhet të "
-                       "mbajë gjendje ose rezervime, dhe nëse fotot "
-                       "ekzistojnë tashmë.",
+        "summary": "Intervali ynë për 2027, dhe katër gjërat që vendosin ku bie një faqe "
+                   "brenda tij.",
+        "standfirst": "Tonat shkojnë nga 300 deri në 1.200 €. Këto janë katër gjërat që e "
+                      "lëvizin vërtet shifrën, që ta dish afërsisht ku je para se t'i kërkosh "
+                      "kujtdo.",
+        "description": "Sa kushton një faqe interneti në Shqipëri në 2027: tonat shkojnë nga "
+                       "300 deri në 1.200 €, dhe e vendosin faqet, gjuhët, rezervimet ose "
+                       "gjendja, dhe fotot.",
         "og_desc": "Katër gjëra vendosin sa kushton një faqe. Sa i bukur "
                    "është dizajni nuk është një prej tyre.",
 
         "body": [
-            ("Pse askush nuk jep çmim në telefon", [
-                "<p>Një faqe nuk është mall me çmim në raft. Është një "
-                "grumbull vendimesh, dhe derisa dikush të ketë parë çfarë "
-                "shet dhe kë ke përballë, një shifër është hamendje e veshur "
-                "si numër.</p>",
-                "<p>Të shohim para se të japim çmim nuk paguhet, dhe nuk "
-                "është marifet shitjeje. Është e vetmja mënyrë për të të "
-                "dhënë një çmim që do të jetë ende i vërtetë një muaj më vonë.</p>",
+            ("Pse përgjigjja është një interval", [
+                "<p>Mes 300 dhe 1.200 € ka dy punë të ndryshme. Poshtë janë disa faqe "
+                "që thonë kush je. Lart janë funksione të bëra për një zanat të vetëm, "
+                "dhe <a href=\"/prices/\">lista e plotë për 2027</a> i emëron ato që i "
+                "kemi ndërtuar tashmë.</p>",
+                "<p>Për ta ditur ku bie jotja duhet parë çfarë shet dhe kë ke përballë. "
+                "Të shohim nuk paguhet, dhe është e vetmja mënyrë për të të dhënë një "
+                "çmim që do të jetë ende i vërtetë një muaj më vonë.</p>",
             ]),
             ("Katër gjërat që e lëvizin", [
                 "<p><strong>Sa faqe.</strong> Një dyqan me një gjë për të "
@@ -1731,11 +1729,10 @@ POSTS = [
                   "të themi cila nga të katërtat po ta ngre numrin.",
         "faq": [
             ("A më jep një interval afërsisht tani?",
-             "Jo me ndershmëri. Një shifër e sajuar për të të mbajtur në "
-             "telefon të shërben më pak se asnjë shifër. Ajo që mund të "
-             "bëjmë brenda 24 orëve është të shohim faqen tënde, "
-             "konkurrentët dhe çfarë shkruan bota, dhe të kthehemi me një "
-             "numër të vërtetë dhe arsyetimin pas tij."),
+             "Po: nga 300 deri në 1.200 €, dhe katër gjërat më sipër thonë cili skaj "
+             "është i yti. Ajo që mund të bëjmë brenda 24 orëve është të shohim "
+             "faqen tënde, konkurrentët dhe çfarë shkruan bota, dhe të kthehemi me "
+             "numrin e saktë dhe arsyetimin pas tij."),
             ("A është një faqe më e lirë një faqe më e keqe?",
              "Jo domosdoshmërisht. Një e lirë që hapet shpejt, thotë çfarë "
              "shet dhe përgjigjet në gjuhën e klientit ia kalon një të "
@@ -1756,7 +1753,8 @@ POSTS = [
              "të lirë të ikësh nga ne."),
         ],
         "related": [("/web-design/", "Faqe interneti"),
-                    ("/seo/", "SEO dhe kërkimi lokal")],
+                    ("/seo/", "SEO dhe kërkimi lokal"),
+                    ("/prices/", "Çmimet e 2027")],
     },
 
     {
@@ -5299,7 +5297,7 @@ POSTS = [
     },
     {
         "slug": "what-seo-costs-in-italy",
-        "src": "1803d944",
+        "src": "55ba3d9d",
         "date": "2026-08-30",
         "updated": "2026-08-30",
         "topic": "Kërkim lokal",
@@ -5324,14 +5322,15 @@ POSTS = [
                 "që do. Nëse faqja që ke riparohet apo duhet rindërtuar. Dhe sa gjuhë "
                 "boton, sepse secila është shkrim më vete dhe një gjë më shumë për t'u "
                 "mbajtur e përditësuar.</p>",
-                "<p>Ndrysho njërën nga ato të katra dhe shifra lëviz shumë. Prandaj nuk "
-                "botojmë listë çmimesh.</p>",
+                "<p>Ndrysho njërën nga ato të katra dhe shifra lëviz shumë. Prandaj <a "
+                "href=\"/prices/\">lista jonë e çmimeve</a> mbulon faqet, logot dhe "
+                "katalogët, dhe jo punën për kërkimin.</p>",
             ]),
             ("Pse nuk shkruajmë një çmim nisjeje", [
-                "<p>Një minimum i botuar bën një nga dy gjërat. Ose është aq i ulët sa nuk "
-                "do të thotë asgjë, dhe çdo ofertë e vërtetë del sipër, ose është aq i "
-                "lartë sa largon biznese që do t'i kishim ndihmuar me pak. Në të dyja "
-                "rastet shërben për t'i shmangur bisedën.</p>",
+                "<p>Një minimum i botuar për SEO bën një nga dy gjërat. Ose është aq i "
+                "ulët sa nuk do të thotë asgjë, dhe çdo ofertë e vërtetë del sipër, ose "
+                "është aq i lartë sa largon biznese që do t'i kishim ndihmuar me pak. "
+                "Në të dyja rastet shërben për t'i shmangur bisedën.</p>",
                 "<p>Ajo që themi është se puna e parë që këshillojmë shumë shpesh është "
                 "falas, dhe themi cilat pjesë janë të tilla para se të flitet për para.</p>",
             ]),
@@ -7244,7 +7243,7 @@ POSTS = [
     },
     {
         "slug": "what-a-small-business-logo-has-to-do",
-        "src": "a842864a",
+        "src": "b3244bba",
         "date": "2026-10-31",
         "updated": "2026-10-31",
         "topic": "Faqe interneti",
@@ -7304,11 +7303,12 @@ POSTS = [
         ],
         "payoff": "Na dërgo logon që ke tani, ose një foto të tabelës sate, dhe të themi cilat "
                   "nga këto prova i kalon tashmë.",
-        "related": [("/web-design/", "Faqe interneti"), ("/seo/", "SEO dhe kërkim lokal")],
+        "related": [("/web-design/", "Faqe interneti"), ("/seo/", "SEO dhe kërkim lokal"),
+                    ("/prices/", "Çmimet e 2027")],
     },
     {
         "slug": "a-product-catalogue-before-print",
-        "src": "9b4744c7",
+        "src": "8479c382",
         "date": "2026-10-31",
         "updated": "2026-10-31",
         "topic": "Faqe interneti",
@@ -7363,7 +7363,8 @@ POSTS = [
         ],
         "payoff": "Na dërgo listën e produkteve siç është sot, edhe një fletë llogaritëse, dhe "
                   "të themi çfarë i duhet para se të bëhet katalog.",
-        "related": [("/web-design/", "Faqe interneti"), ("/systems/", "Software me porosi")],
+        "related": [("/web-design/", "Faqe interneti"), ("/systems/", "Software me porosi"),
+                    ("/prices/", "Çmimet e 2027")],
     },
     # ============================================================ KËRKIME ===
     {

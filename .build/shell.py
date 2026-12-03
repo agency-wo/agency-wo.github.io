@@ -555,7 +555,7 @@ FOOT_PATHS = [
      "/work/intimo-bruna/", "/work/pro-affy/",
      "/work/census-properties/", "/work/vila-flamuri/",
      "/work/toni-konstruksion/"],
-    ["/studio/", "/blog/", "/start/"],
+    ["/studio/", "/prices/", "/blog/", "/start/"],
     # The last column's labels ARE its destinations, so chrome.py holds an
     # empty list for it and this is the one place they are written.
     # No tel: link since 2026-11-12: the number takes WhatsApp only, so a call

@@ -1665,37 +1665,34 @@ POSTS = [
     },
     {
         "slug": "what-a-website-costs-in-albania",
-        "src": "0310b95c",
+        "src": "68d981c2",
         "date": "2026-08-21",
-        "updated": "2026-08-21",
+        "updated": "2026-12-03",
         "topic": "Siti web",
         "work": None,
         "service": ("/web-design/", "Siti web"),
 
-        "title": "Quanto costa un sito in Albania",
+        "title": "Quanto costa un sito in Albania nel 2027",
         "h1": "Quanto costa un sito qui, e cosa sposta il numero.",
-        "summary": "Le quattro cose che decidono il prezzo, e perché un "
-                   "preventivo dato prima di aver guardato è una "
-                   "supposizione travestita da numero.",
-        "standfirst": "Nessuno può prezzare un sito al telefono. Queste sono "
-                      "le quattro cose che lo spostano davvero, così capisci "
-                      "più o meno dove sei prima di chiedere a chiunque.",
-        "description": "Quanto costa un sito in Albania e cosa decide il "
-                       "numero: quante pagine, quante lingue, se deve "
-                       "reggere magazzino o prenotazioni, e se le foto "
-                       "esistono già.",
+        "summary": "La nostra forbice per il 2027, e le quattro cose che decidono dove "
+                   "cade un sito al suo interno.",
+        "standfirst": "I nostri vanno da 300 a 1.200 €. Queste sono le quattro cose che "
+                      "spostano davvero la cifra, così capisci più o meno dove sei prima di "
+                      "chiedere a chiunque.",
+        "description": "Quanto costa un sito in Albania nel 2027: i nostri vanno da 300 a "
+                       "1.200 €, e decidono pagine, lingue, prenotazioni o magazzino, e foto.",
         "og_desc": "Quattro cose decidono quanto costa un sito. Quanto è "
                    "bello il design non è una di quelle.",
 
         "body": [
-            ("Perché nessuno fa un prezzo al telefono", [
-                "<p>Un sito non è un prodotto con un prezzo sullo scaffale. "
-                "È una pila di decisioni, e finché qualcuno non ha visto "
-                "cosa vendi e chi hai davanti, una cifra è una supposizione "
-                "travestita da numero.</p>",
-                "<p>Guardare prima di fare un prezzo non si paga, e non è un "
-                "trucco di vendita. È l'unico modo per darti un prezzo che "
-                "sarà ancora vero un mese dopo.</p>",
+            ("Perché la risposta è una forbice", [
+                "<p>Tra 300 e 1.200 € ci sono due lavori diversi. In basso, poche "
+                "pagine che dicono chi sei. In alto, funzioni fatte per un solo "
+                "mestiere, e <a href=\"/prices/\">l'elenco completo per il 2027</a> "
+                "nomina quelle che abbiamo già costruito.</p>",
+                "<p>Per sapere dove cade il tuo bisogna vedere cosa vendi e chi hai "
+                "davanti. Guardare non si paga, ed è l'unico modo per darti un prezzo "
+                "che sarà ancora vero un mese dopo.</p>",
             ]),
             ("Le quattro cose che lo spostano", [
                 "<p><strong>Quante pagine.</strong> Un negozio con una cosa "
@@ -1745,11 +1742,10 @@ POSTS = [
                   "diciamo quale delle quattro sta guidando il tuo numero.",
         "faq": [
             ("Mi dai una fascia indicativa adesso?",
-             "Non onestamente. Una cifra inventata per tenerti al telefono "
-             "ti serve meno di nessuna cifra. Quello che possiamo fare in un "
-             "giorno è guardare il tuo sito, i tuoi concorrenti e cosa "
-             "scrive la gente, e tornare con un numero vero e il "
-             "ragionamento dietro."),
+             "Sì: da 300 a 1.200 €, e le quattro cose qui sopra dicono quale estremo "
+             "è il tuo. Quello che possiamo fare in un giorno è guardare il tuo "
+             "sito, i tuoi concorrenti e cosa scrive la gente, e tornare con il "
+             "numero esatto e il ragionamento dietro."),
             ("Un sito che costa meno è un sito peggiore?",
              "Non per forza. Uno economico che si carica in fretta, dice "
              "cosa vendi e risponde nella lingua del cliente batte uno caro "
@@ -1770,7 +1766,8 @@ POSTS = [
              "lascia libero di andartene da noi."),
         ],
         "related": [("/web-design/", "Siti web"),
-                    ("/seo/", "SEO e ricerca locale")],
+                    ("/seo/", "SEO e ricerca locale"),
+                    ("/prices/", "Prezzi 2027")],
     },
 
     {
@@ -5346,7 +5343,7 @@ POSTS = [
     },
     {
         "slug": "what-seo-costs-in-italy",
-        "src": "1803d944",
+        "src": "55ba3d9d",
         "date": "2026-08-30",
         "updated": "2026-08-30",
         "topic": "Ricerca locale",
@@ -5371,14 +5368,15 @@ POSTS = [
                 "seduta sulle parole che vuoi. Se il sito che hai si ripara o va rifatto. E "
                 "quante lingue pubblichi, perché ognuna è un lavoro di scrittura a sé e una "
                 "cosa in più da tenere aggiornata.</p>",
-                "<p>Cambia una di quelle quattro e la cifra si muove parecchio. Per questo "
-                "non pubblichiamo un listino.</p>",
+                "<p>Cambia una di quelle quattro e la cifra si muove parecchio. Per "
+                "questo <a href=\"/prices/\">il nostro listino</a> copre siti, loghi e "
+                "cataloghi, e non il lavoro sulla ricerca.</p>",
             ]),
             ("Perché non scriviamo un prezzo di partenza", [
-                "<p>Un minimo pubblicato fa una di due cose. O è talmente basso da non "
-                "voler dire niente, e ogni preventivo vero finisce sopra, oppure è alto "
-                "abbastanza da mandare via imprese che avremmo aiutato con poco. In tutti e "
-                "due i casi serve a evitare la conversazione.</p>",
+                "<p>Un minimo pubblicato per la SEO fa una di due cose. O è talmente "
+                "basso da non voler dire niente, e ogni preventivo vero finisce sopra, "
+                "oppure è alto abbastanza da mandare via imprese che avremmo aiutato "
+                "con poco. In tutti e due i casi serve a evitare la conversazione.</p>",
                 "<p>Quello che diciamo è che il primo lavoro che consigliamo molto spesso è "
                 "gratis, e diciamo quali parti lo sono prima di parlare di soldi.</p>",
             ]),
@@ -7338,7 +7336,7 @@ POSTS = [
     },
     {
         "slug": "what-a-small-business-logo-has-to-do",
-        "src": "a842864a",
+        "src": "b3244bba",
         "date": "2026-10-31",
         "updated": "2026-10-31",
         "topic": "Siti web",
@@ -7398,11 +7396,12 @@ POSTS = [
         ],
         "payoff": "Mandaci il logo che hai adesso, o una foto della tua insegna, e ti diciamo "
                   "quali di queste prove supera già.",
-        "related": [("/web-design/", "Siti web"), ("/seo/", "SEO e ricerca locale")],
+        "related": [("/web-design/", "Siti web"), ("/seo/", "SEO e ricerca locale"),
+                    ("/prices/", "Prezzi 2027")],
     },
     {
         "slug": "a-product-catalogue-before-print",
-        "src": "9b4744c7",
+        "src": "8479c382",
         "date": "2026-10-31",
         "updated": "2026-10-31",
         "topic": "Siti web",
@@ -7457,7 +7456,8 @@ POSTS = [
         ],
         "payoff": "Mandaci l'elenco dei prodotti così com'è oggi, anche un foglio di calcolo, "
                   "e ti diciamo cosa gli serve prima di poterne fare un catalogo.",
-        "related": [("/web-design/", "Siti web"), ("/systems/", "Software su misura")],
+        "related": [("/web-design/", "Siti web"), ("/systems/", "Software su misura"),
+                    ("/prices/", "Prezzi 2027")],
     },
     # ============================================================ RICERCA ===
     {

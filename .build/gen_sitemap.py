@@ -29,7 +29,7 @@ SKIP = {".git", ".claude", ".build", "assets", "node_modules"}
 
 # Editorial priority: the money pages first, then the rest.
 ORDER = ["/", "/geo/", "/seo/", "/web-design/", "/meta-ads/", "/systems/",
-         "/work/", "/blog/", "/studio/", "/start/"]
+         "/work/", "/prices/", "/blog/", "/studio/", "/start/"]
 
 # \s+ BETWEEN EVERY ATTRIBUTE, never a literal space. shell.head emits these on
 # one line today, and the day it wraps one, or a formatter does, a pattern

@@ -125,7 +125,7 @@ TRADES = [
 ]
 
 PAGE = {
-    "src": "048ea086",
+    "src": "e7ff4140",
 
     # 43 characters against the 52 the title budget leaves once gen_home.py has
     # put "minarank studio ·" in front of it. Follows the English (2026-11-22:
@@ -328,8 +328,9 @@ PAGE = {
     "faq_go": "Merr auditimin tënd falas",
     "faq": [
         ("Sa kushton?",
-         "Nuk ka listë çmimesh. Një dyqan me 4 faqe dhe një me 400 nuk janë e" + NL +
-         "njëjta punë. Numri del nga auditimi."),
+         "Faqet e internetit shkojnë nga 300 deri në 1.200 €, një logo kushton "
+         "40 € dhe një katalog 40 € për faqe. <a href=\"/prices/\">Çmimet e "
+         "2027</a> thonë çfarë i lëviz."),
         ("Sa shpejt fillon të funksionojë?",
          "Dy ritme të ndryshme. Një skedë në hartë mund të lëvizë brenda një" + NL +
          "muaji. Kërkimi i zakonshëm është shumë më i ngadaltë, prandaj i kemi" + NL +

@@ -392,8 +392,8 @@ PAGE = {
     "faq_go": "Get your free audit",
     "faq": [
         ("What does this cost?",
-         "There is no price list. A shop with 4 pages and a shop with 400 are" + NL +
-         "not the same job. The number comes out of the audit."),
+         "Websites run from €300 to €1,200, a logo is €40 and a catalogue €40 a" + NL +
+         "page. <a href=\"/prices/\">The 2027 prices</a> say what moves them."),
         ("How soon does it start working?",
          "Two clocks, running at different speeds. A map listing can move" + NL +
          "inside a month. Ordinary search takes far longer, which is why we" + NL +
