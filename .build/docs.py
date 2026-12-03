@@ -253,11 +253,12 @@ PAGES = [
     },
 
     # ------------------------------------------------------------------ SAP --
-    # 2026-12-03, the owner: an SAP ABAP developer works with us. Never named until he
-    # confirms his contract allows it; nothing that reads as a negative; his Italian
-    # clients may be mentioned (the owner, later the same day). Every capability below is from his CV. The rate is ours:
-    # his company bills 150-200 a day, this is 20 an hour, 160 for 8 hours. The lead names
-    # the studio and answers on its own, so it can be quoted lifted out of the page.
+    # 2026-12-03, the owner: an SAP ABAP developer works with us. Never named until he confirms
+    # his contract allows it; nothing that reads as a negative; his Italian clients may be
+    # mentioned (the owner, later the same day). Every term below is from his CV. The rate is
+    # ours: his company bills 150-200 a day, this is 20 an hour, 160 for 8 hours. The lead names
+    # the studio and answers on its own, so it can be quoted lifted out of the page. v2 the same
+    # day: the meeting button and tags in the head, the CV's projects as cards, the task builder.
     {
         "url": "/sap/",
         "nav": "SAP development",
@@ -268,6 +269,9 @@ PAGES = [
                    "description": "ABAP development for SAP S/4HANA and ECC: CDS and RAP, OData services, IDoc, EDI and API interfaces, ALV reports and forms, enhancements in SD, MM, PP and FI, data migration and support after go-live."},
         "h1": "ABAP development for SAP S/4HANA and ECC, at €20 an hour.",
         "standfirst": "New S/4HANA processes, the move from ECC, interfaces with the systems around SAP, and the reports your users keep asking for.",
+        "hero_cta": "Book a meeting with the consultant",
+        "tags_label": "Systems, modules and tools",
+        "tags": ["S/4HANA", "ECC", "SD", "FI", "MM", "PP", "CDS", "RAP", "OData", "IDoc", "EDI", "ALV", "ATC", "Clean ABAP"],
         "blocks": [
             ("lead", "minarank studio writes ABAP for SAP S/4HANA and ECC: new processes on CDS and RAP, the conversion from ECC, IDoc, EDI and API interfaces, ALV reports and forms, enhancements in SD, MM, PP and FI, data migration and support after go-live. The work is remote, in English or Italian, at €20 an hour."),
             ("p", "Most SAP work is not a new system. It is a report the sales team has asked for twice, an interface to a partner, or a standard process that almost fits. That work is written in ABAP, and it is the work we take on."),
@@ -283,10 +287,60 @@ PAGES = [
             ]),
             ("h2", "Who does the work?"),
             ("p", "The developer on this work has delivered greenfield S/4HANA implementations, brownfield conversions and application support for large companies, Italian clients among them, from the first build through go-live and hypercare. He works side by side with functional consultants and business users, writes object-oriented ABAP to Clean ABAP rules with unit tests, and checks custom code with ATC before it is transported."),
+            ("p", "The projects on his CV, with the clients' names left out:"),
+            ("cards", [
+                ("S/4HANA greenfield implementation", "New processes and tools for users", [
+                    "CDS view models and RAP business objects, exposed as OData services.",
+                    "ALV reports and Excel upload and download tools for SD and MM users.",
+                    "Custom fields through key user extensibility, then cutover, go-live and hypercare.",
+                ]),
+                ("S/4HANA conversion (brownfield)", "Interfaces and partners", [
+                    "Inbound and outbound IDocs over ALE, with EDI to external partners.",
+                    "RFC, BAPI and REST integrations with third-party systems.",
+                    "SD, MM and FI processes extended with BAdIs, user exits and BTEs.",
+                ]),
+                ("S/4HANA greenfield implementation", "Data and services", [
+                    "Master and transaction data loaded with the Migration Cockpit, LSMW and BDC.",
+                    "OData services in SAP Gateway for front-ends and outside consumers.",
+                    "DDIC objects, and background jobs with logging for PP and FI.",
+                ]),
+                ("S/4HANA conversion (brownfield)", "Code and finance rules", [
+                    "Custom reports rewritten in ABAP 7.5+ with ABAP SQL and CDS views.",
+                    "FI substitutions and validations for posting rules.",
+                    "Implicit and explicit enhancements, and file interfaces in XML and JSON.",
+                ]),
+                ("Application management support (AMS)", "Incidents and changes", [
+                    "Incidents and change requests across SD, MM, PP and FI, solved at the root.",
+                    "Reports, module pool transactions and ALV applications, and Smart Forms adapted.",
+                    "Authorization checks, logging and job scheduling, users, roles and transports.",
+                ]),
+                ("Application management support (AMS)", "Code quality", [
+                    "Legacy programs refactored into object-oriented ABAP with ABAP Unit tests.",
+                    "ATC and Code Inspector findings fixed in line with Clean ABAP.",
+                    "Data issues traced in SD and MM document tables and corrected.",
+                ]),
+            ]),
             ("h2", "Your website and SAP, from one place"),
             ("p", "Most studios do one or the other. We also build websites, online shops and apps, so the OData service inside SAP and the page or app that reads it are made to fit each other, with one place to ask."),
             ("h2", "How is it priced?"),
             ("p", "€20 an hour, counting the hours actually worked. An 8-hour day is €160. Before a task starts you get the estimate in hours, and larger projects can be agreed as a block of days."),
+            ("h2", "What is the task?"),
+            ("p", "Pick what fits and the message writes itself. The consultant reads it before the meeting."),
+            ("builder", {
+                "groups": [
+                    ("System", False, ["S/4HANA", "ECC", "Conversion from ECC to S/4HANA"]),
+                    ("Modules", True, ["SD", "FI", "MM", "PP"]),
+                    ("The work", True, ["New development", "Interface (IDoc, EDI, API)", "Report or form", "Change to a standard process", "Data migration", "Support and incidents"]),
+                    ("Size", False, ["A few hours", "A few days", "A few weeks", "Not sure yet"]),
+                ],
+                "out_h": "Your message",
+                "empty": "Nothing picked yet.",
+                "hi": "Hello minarank studio, I would like to book a meeting with the SAP consultant about this task:",
+                "note": "The estimate in hours comes after the meeting.",
+                "wa": "Book the meeting on WhatsApp",
+                "mail": "or by email",
+                "subject": "SAP task",
+            }),
         ],
         "faq_h": "Questions before a call",
         "faq": [

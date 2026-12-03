@@ -123,6 +123,9 @@ IDENTICAL_BY_DESIGN = {
     # a <dt> with nothing around it, and check 35 correctly asked whether a
     # word identical in both languages had ever been translated. It had.
     "audit", "GEO",
+    # /sap/ (2026-12-03): SAP's own product, module and tool names. An Italian or
+    # Albanian SAP team says them in English, so a translation would be the error.
+    "S/4HANA", "ECC", "CDS", "RAP", "OData", "IDoc", "EDI", "ALV", "ATC", "Clean ABAP",
     # Italian took this one whole too. The trade says "hosting" in Milan
     # and in Durres, and the alternatives ("spazio web") name a product
     # nobody sells any more. Albanian declines it (hostingu) so only the

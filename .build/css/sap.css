@@ -1,0 +1,61 @@
+/* /sap/ only (2026-12-03), loaded by that page alone: the meeting button and the
+   tags in the head panel, the project cards, and the task builder.
+
+   The tags are the words an SAP manager scans for (modules, objects, tools), set
+   where the eye lands first, so a match is seen before a paragraph is read. The
+   cards are his CV's projects with the clients' names left out: proof shown is
+   read, proof described is skipped. The builder is the price board's sibling: it
+   adds nothing up, it writes the meeting request. */
+
+.hero-act { margin-top: var(--s-5); }
+/* the one action, solid ink, red on hover like the band's button. Its own class: check 52
+   keeps .btn for links to our own pages, and this one opens WhatsApp. */
+.go-wa { display: inline-flex; align-items: center; gap: 0.55em; min-height: 44px;
+  padding: 0.85em 1.3em; font-weight: 700; font-size: var(--fs-lead); line-height: 1.15;
+  text-decoration: none; background: var(--ink); color: var(--paper); border: 2px solid var(--ink);
+  transition: background 160ms ease, border-color 160ms ease; }
+.go-wa:hover { background: var(--red); border-color: var(--red); color: var(--paper); }
+.go-wa:focus-visible { outline-offset: 4px; }
+.go-wa .arrow { color: currentColor; }
+.tags { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: var(--s-5) 0 0;
+  padding: 0; max-width: 46rem; }
+.tags li { padding: 5px 11px; background: var(--paper); border: 1px solid var(--rule);
+  font-size: var(--fs-small); line-height: 1.35; font-weight: 600; }
+
+/* the projects, two across where the column allows */
+.prose .cards { list-style: none; margin: var(--s-5) 0 var(--s-7); padding: 0; display: grid;
+  gap: var(--s-4); grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); }
+.prose .cards > li { margin: 0; padding: var(--s-5); background: var(--surface);
+  border: 1px solid var(--edge); border-top: 3px solid var(--ink); }
+.prose .cards h3 { margin: 0; font-size: var(--fs-lead); line-height: 1.25; }
+.prose .card-focus { margin: 4px 0 var(--s-3); font-size: var(--fs-small); color: var(--slate); }
+.prose .cards ul { margin: 0; padding-left: 1.1em; font-size: var(--fs-small); line-height: 1.5; }
+.prose .cards ul li + li { margin-top: 6px; }
+
+/* the task builder: choices as toggles, the message beside the red rule */
+.tb { margin: var(--s-5) 0 var(--s-7); }
+.tb-group { border: 0; margin: 0 0 var(--s-5); padding: 0; min-width: 0; }
+.tb-group legend { padding: 0; margin-bottom: var(--s-3); font-weight: 700; }
+.tb-opts { display: flex; flex-wrap: wrap; gap: 8px; }
+.tb-opt { position: relative; display: inline-flex; align-items: center; min-height: 44px;
+  padding: 8px 14px; background: var(--surface); border: 1px solid var(--edge); cursor: pointer;
+  font-size: var(--fs-small); line-height: 1.3; }
+.tb-opt input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
+.tb-opt.is-on { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.tb-opt:has(:focus-visible) { outline: 3px solid var(--red); outline-offset: 2px; }
+.tb-out { padding: var(--s-5); background: var(--surface); border-left: 2px solid var(--red); }
+.tb-out-h { margin: 0 0 var(--s-3); font-weight: 700; }
+.tb-msg { margin: 0 0 var(--s-4); white-space: pre-line; font-size: var(--fs-small); }
+.tb-note { margin: 0 0 var(--s-4); font-size: var(--fs-small); color: var(--slate); }
+.tb-go { margin: 0; }
+.tb-mail { margin: var(--s-3) 0 0; font-size: var(--fs-small); }
+.tb-mail a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink);
+  text-underline-offset: 4px; }
+
+/* without js/sap.js the choices do nothing, so they are not shown; the link stays */
+.tb:not(.tb-live) .tb-group, .tb:not(.tb-live) .tb-out-h, .tb:not(.tb-live) .tb-msg { display: none; }
+
+@media (hover: hover) { .tb-opt:not(.is-on):hover { border-color: var(--ink); } }
+@media (prefers-reduced-motion: no-preference) {
+  .tb-opt { transition: background 180ms ease, color 180ms ease, border-color 180ms ease; }
+}

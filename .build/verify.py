@@ -2577,10 +2577,15 @@ for _p in all_pages:
     # Every OTHER wa.me link (band, footer, /start/, the line under a form)
     # opens with the audit request, in this page's language (2026-10-07).
     _want_audit = _WA_CHROME[_lg].WA_AUDIT.replace("{brand}", _shell.BRAND)
+    # /sap/ asks for a meeting with the SAP consultant instead (2026-12-03): its
+    # button and task builder open with WA_MEETING. Only there.
+    _ok = {_want_audit}
+    if _path == "/sap/":
+        _ok.add(_WA_CHROME[_lg].WA_MEETING.replace("{brand}", _shell.BRAND))
     for _href in re.findall(r'<a(?![^>]*class="wa")[^>]*href="(https://wa\.me/[^"]*)"', read(_p)):
         _txt = _urlparse.parse_qs(_urlparse.urlparse(_entities.unescape(_href)).query
                                   ).get("text", [""])[0]
-        if _txt != _want_audit:
+        if _txt not in _ok:
             findings.append(
                 f"[whatsapp] {rel(_p)}: a WhatsApp link opens with {_txt!r}, not "
                 f"the {_lg} WA_AUDIT {_want_audit!r}. Build it with "

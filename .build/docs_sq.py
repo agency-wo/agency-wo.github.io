@@ -252,7 +252,7 @@ PAGES = [
     # ------------------------------------------------------------------ SAP --
     {
         "url": "/sap/",
-     "src": "1679bd6b",
+     "src": "84cb5880",
         "nav": "Zhvillim SAP",
         "title": "Zhvillues SAP ABAP për S/4HANA",
         "description": "Një zhvillues SAP ABAP për S/4HANA dhe ECC: procese të reja, konvertime, ndërfaqe, raporte dhe mbështetje. Në distancë, në anglisht ose italisht, 20 € në orë.",
@@ -261,6 +261,9 @@ PAGES = [
                    "description": "Zhvillim ABAP për SAP S/4HANA dhe ECC: CDS dhe RAP, shërbime OData, ndërfaqe IDoc, EDI dhe API, raporte ALV dhe formularë, zgjerime në SD, MM, PP dhe FI, migrim të dhënash dhe mbështetje pas go-live."},
         "h1": "Zhvillim ABAP për SAP S/4HANA dhe ECC, me 20 € në orë.",
         "standfirst": "Procese të reja në S/4HANA, kalimi nga ECC, ndërfaqet me sistemet rreth SAP dhe raportet që përdoruesit e tu i kërkojnë vazhdimisht.",
+        "hero_cta": "Rezervo një takim me konsulentin",
+        "tags_label": "Sisteme, module dhe mjete",
+        "tags": ["S/4HANA", "ECC", "SD", "FI", "MM", "PP", "CDS", "RAP", "OData", "IDoc", "EDI", "ALV", "ATC", "Clean ABAP"],
         "blocks": [
             ("lead", "minarank studio shkruan ABAP për SAP S/4HANA dhe ECC: procese të reja me CDS dhe RAP, konvertimin nga ECC, ndërfaqe IDoc, EDI dhe API, raporte ALV dhe formularë, zgjerime në SD, MM, PP dhe FI, migrim të dhënash dhe mbështetje pas go-live. Puna bëhet në distancë, në anglisht ose italisht, me 20 € në orë."),
             ("p", "Shumicën e herëve puna në SAP nuk është një sistem i ri. Është një raport që shitjet e kanë kërkuar dy herë, një ndërfaqe me një partner, ose një proces standard që pothuajse përshtatet. Ajo punë shkruhet në ABAP, dhe është puna që marrim përsipër."),
@@ -276,10 +279,60 @@ PAGES = [
             ]),
             ("h2", "Kush e bën punën?"),
             ("p", "Zhvilluesi që e ndjek këtë punë ka realizuar implementime S/4HANA greenfield, konvertime brownfield dhe mbështetje aplikative për kompani të mëdha, edhe për klientë italianë, nga zhvillimi i parë deri te go-live dhe hypercare. Punon krah për krah me konsulentët funksionalë dhe përdoruesit, shkruan ABAP të orientuar nga objektet sipas rregullave Clean ABAP me teste njësie, dhe e kontrollon kodin me ATC para se të transportohet."),
+            ("p", "Projektet në CV-në e tij, pa emrat e klientëve:"),
+            ("cards", [
+                ("Implementim S/4HANA greenfield", "Procese të reja dhe mjete për përdoruesit", [
+                    "Modele pamjesh CDS dhe objekte biznesi RAP, të publikuara si shërbime OData.",
+                    "Raporte ALV dhe mjete ngarkimi e shkarkimi nga Excel për përdoruesit SD dhe MM.",
+                    "Fusha të personalizuara me key user extensibility, pastaj cutover, go-live dhe hypercare.",
+                ]),
+                ("Konvertim në S/4HANA (brownfield)", "Ndërfaqe dhe partnerë", [
+                    "IDoc hyrëse dhe dalëse përmes ALE, me EDI drejt partnerëve të jashtëm.",
+                    "Integrime RFC, BAPI dhe REST me sisteme të palëve të treta.",
+                    "Procese SD, MM dhe FI të zgjeruara me BAdI, user exit dhe BTE.",
+                ]),
+                ("Implementim S/4HANA greenfield", "Të dhëna dhe shërbime", [
+                    "Të dhëna bazë dhe transaksionesh të ngarkuara me Migration Cockpit, LSMW dhe BDC.",
+                    "Shërbime OData në SAP Gateway për ndërfaqet e përdoruesit dhe përdoruesit e jashtëm.",
+                    "Objekte DDIC, dhe punë në sfond me regjistrim për PP dhe FI.",
+                ]),
+                ("Konvertim në S/4HANA (brownfield)", "Kodi dhe rregullat financiare", [
+                    "Raporte të personalizuara rishkruar në ABAP modern me ABAP SQL dhe pamje CDS.",
+                    "Zëvendësime dhe validime FI për rregullat e regjistrimit.",
+                    "Zgjerime implicite dhe eksplicite, dhe ndërfaqe skedarësh në XML dhe JSON.",
+                ]),
+                ("Mbështetje aplikative (AMS)", "Incidente dhe ndryshime", [
+                    "Incidente dhe kërkesa për ndryshime në SD, MM, PP dhe FI, të zgjidhura që nga rrënja.",
+                    "Raporte, transaksione module pool dhe aplikacione ALV, dhe Smart Forms të përshtatura.",
+                    "Kontrolle autorizimi, regjistrim dhe planifikim punësh, përdorues, role dhe transporte.",
+                ]),
+                ("Mbështetje aplikative (AMS)", "Cilësia e kodit", [
+                    "Programe të vjetra të rishkruara në ABAP të orientuar nga objektet, me teste ABAP Unit.",
+                    "Gjetjet e ATC dhe Code Inspector të ndrequra sipas Clean ABAP.",
+                    "Probleme në të dhëna të gjetura në tabelat e dokumenteve SD dhe MM, dhe të ndrequra.",
+                ]),
+            ]),
             ("h2", "Faqja jote dhe SAP, nga një vend i vetëm"),
             ("p", "Shumica bëjnë njërën ose tjetrën. Ne ndërtojmë edhe faqe interneti, dyqane online dhe aplikacione, kështu që shërbimi OData brenda SAP dhe faqja ose aplikacioni që e lexon bëhen për t'u përshtatur me njëri-tjetrin, me një vend të vetëm ku pyet."),
             ("h2", "Si paguhet?"),
             ("p", "20 € në orë, duke numëruar orët e punuara vërtet. Një ditë me 8 orë kushton 160 €. Para se të nisë puna merr vlerësimin në orë, dhe projektet më të mëdha mund të rregullohen me paketa ditësh."),
+            ("h2", "Cila është puna?"),
+            ("p", "Zgjidh çfarë të përshtatet dhe mesazhi shkruhet vetë. Konsulenti e lexon para takimit."),
+            ("builder", {
+                "groups": [
+                    ("Sistemi", False, ["S/4HANA", "ECC", "Konvertim nga ECC në S/4HANA"]),
+                    ("Modulet", True, ["SD", "FI", "MM", "PP"]),
+                    ("Puna", True, ["Zhvillim i ri", "Ndërfaqe (IDoc, EDI, API)", "Raport ose formular", "Ndryshim në një proces standard", "Migrim të dhënash", "Mbështetje dhe incidente"]),
+                    ("Madhësia", False, ["Disa orë", "Disa ditë", "Disa javë", "Nuk e di ende"]),
+                ],
+                "out_h": "Mesazhi yt",
+                "empty": "Ende asgjë e zgjedhur.",
+                "hi": "Përshëndetje minarank studio, dua të rezervoj një takim me konsulentin SAP për këtë punë:",
+                "note": "Vlerësimi në orë vjen pas takimit.",
+                "wa": "Rezervo takimin në WhatsApp",
+                "mail": "ose me email",
+                "subject": "Punë në SAP",
+            }),
         ],
         "faq_h": "Pyetje para një telefonate",
         "faq": [

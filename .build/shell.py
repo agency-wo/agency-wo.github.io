@@ -742,6 +742,14 @@ def wa_audit_href(lang):
     return "https://wa.me/%s?text=%s" % (WHATSAPP, urllib.parse.quote(text))
 
 
+def wa_meeting_href(lang):
+    """/sap/'s button and task builder (2026-12-03): the chat opens asking for a
+    meeting with the SAP consultant, in the page's language. Check 53 accepts it on
+    /sap/ alone; everywhere else a WhatsApp link opens with the audit request."""
+    text = ch(lang).WA_MEETING.replace("{brand}", BRAND)
+    return "https://wa.me/%s?text=%s" % (WHATSAPP, urllib.parse.quote(text))
+
+
 def client_mark(c):
     """One business in the homepage logo row.
 

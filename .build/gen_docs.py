@@ -31,6 +31,8 @@ from gen_pages import (FIGS, CONTACT_PATTERN, Contents, aiq_block, form_source, 
 # /studio/ and /start/ get nothing: one is a person talking and the other is an
 # instruction sheet, and neither has a mechanism worth drawing.
 FIG_FOR = {"/systems/": "ledger", "/audit/": "scorecard"}
+# A page with parts no other page has gets its own stylesheet, so the rest do not carry it.
+CSS_FOR = {"/sap/": "/css/sap.css"}
 
 # The section photograph, keyed by URL for the same reason FIG_FOR is. Only
 # /systems/ takes one: it is the fifth service, and the other four live in
@@ -307,6 +309,51 @@ def block(indent, b, lang, en=None, toc=None):
             rows.append(f'{pad}    <p>{txt(indent + 6, bodytext, lang)}</p>')
             rows.append(pad + "  </li>")
         rows.append(pad + "</ol>")
+        return NL.join(rows)
+    if kind == "cards":
+        # Projects as cards (/sap/, 2026-12-03): a title, what it was about, and
+        # three lines of what was built. Proof shown, not proof described.
+        rows = [pad + '<ul class="cards">']
+        for title, focus, lines in b[1]:
+            rows += [pad + "  <li>",
+                     f'{pad}    <h3>{fill(title, lang)}</h3>',
+                     f'{pad}    <p class="card-focus">{fill(focus, lang)}</p>',
+                     pad + "    <ul>"]
+            rows += [f'{pad}      <li>{fill(x, lang)}</li>' for x in lines]
+            rows += [pad + "    </ul>", pad + "  </li>"]
+        rows.append(pad + "</ul>")
+        return NL.join(rows)
+    if kind == "builder":
+        # The task builder (/sap/, 2026-12-03), the price board's sibling: groups
+        # of choices that js/sap.js turns into the WhatsApp message and the email.
+        # Not a <form> (rule 20, check 32): nothing is sent from the page itself.
+        t = b[1]
+        q = lambda s: fill(s, lang).replace('"', "&quot;")             # noqa: E731
+        hi = fill(t["hi"], lang)
+        wa = shell.wa_meeting_href(lang)
+        mail = "mailto:%s?subject=%s&body=%s" % (shell.EMAIL, quote(fill(t["subject"], lang)),
+                                                 quote(hi))
+        rows = [f'{pad}<div class="tb" data-tb data-hi="{q(t["hi"])}" data-empty="{q(t["empty"])}" '
+                f'data-subject="{q(t["subject"])}">']
+        for g, (legend, many, options) in enumerate(t["groups"]):
+            kind_ = "checkbox" if many else "radio"
+            rows += [f'{pad}  <fieldset class="tb-group">',
+                     f'{pad}    <legend id="tb-{g}-h">{fill(legend, lang)}</legend>',
+                     f'{pad}    <div class="tb-opts">']
+            for o, opt in enumerate(options):
+                rows.append(f'{pad}      <label class="tb-opt" for="tb-{g}-{o}"><input id="tb-{g}-{o}" '
+                            f'type="{kind_}" name="tb-{g}" aria-describedby="tb-{g}-h"><span>{fill(opt, lang)}</span></label>')
+            rows += [f'{pad}    </div>', f'{pad}  </fieldset>']
+        rows += [f'{pad}  <div class="tb-out">',
+                 f'{pad}    <p class="tb-out-h">{fill(t["out_h"], lang)}</p>',
+                 f'{pad}    <p class="tb-msg" aria-live="polite"></p>',
+                 f'{pad}    <p class="tb-note">{fill(t["note"], lang)}</p>',
+                 f'{pad}    <p class="tb-go"><a class="go-wa tb-wa" href="{wa}" target="_blank" '
+                 f'rel="noopener noreferrer">{fill(t["wa"], lang)} {shell.ARROW}</a></p>',
+                 f'{pad}    <p class="tb-mail"><a href="{mail}">{fill(t["mail"], lang)}</a></p>',
+                 f'{pad}  </div>',
+                 f'{pad}</div>',
+                 f'{pad}<script src="{shell.stamped("/js/sap.js")}" defer></script>']
         return NL.join(rows)
     if kind == "links":
         rows = [pad + '<ul class="side-list">']
@@ -754,6 +801,8 @@ def render(rec, en_rec, lang):
          "jsonld": LD[rec["url"]](rec, lang)}
     if rec.get("board"):
         p["css"] = "/css/prices.css"
+    if rec["url"] in CSS_FOR:
+        p["css"] = CSS_FOR[rec["url"]]
 
     # .studio-prose is the wider column, and the page that gets it is the page
     # with nothing beside it. Deriving the class from the absence of an aside
@@ -764,9 +813,19 @@ def render(rec, en_rec, lang):
              '      <header class="page-head">',
              shell.crumbs(lang, rec["nav"]),
              f'        <h1 class="page-title">{fill(rec["h1"], lang)}</h1>',
-             f'        <p class="standfirst">{txt(10, rec["standfirst"], lang)}</p>',
-             "      </header>",
-             ""]
+             f'        <p class="standfirst">{txt(10, rec["standfirst"], lang)}</p>']
+    # /sap/ (2026-12-03): the one action in the head panel, then the words an SAP
+    # manager scans for. The button opens WhatsApp with the meeting request written.
+    if rec.get("hero_cta"):
+        label = rec["hero_cta"]
+        href = shell.wa_meeting_href(lang)
+        parts.append(f'        <p class="hero-act"><a class="go-wa" href="{href}" target="_blank" '
+                     f'rel="noopener noreferrer">{fill(label, lang)} {shell.ARROW}</a></p>')
+    if rec.get("tags"):
+        parts.append(f'        <ul class="tags" aria-label="{fill(rec["tags_label"], lang)}">')
+        parts += [f'          <li>{fill(t, lang)}</li>' for t in rec["tags"]]
+        parts.append('        </ul>')
+    parts += ["      </header>", ""]
     if rec.get("board"):
         parts += [board(rec, lang), ""]
     parts += ['      <div class="grid">',

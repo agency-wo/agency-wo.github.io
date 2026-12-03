@@ -262,7 +262,7 @@ PAGES = [
     # ------------------------------------------------------------------ SAP --
     {
         "url": "/sap/",
-     "src": "1679bd6b",
+     "src": "84cb5880",
         "nav": "Sviluppo SAP",
         "title": "Sviluppatore SAP ABAP per S/4HANA",
         "description": "Uno sviluppatore SAP ABAP per S/4HANA ed ECC: nuovi processi, conversioni, interfacce, report e supporto. Da remoto, in italiano o in inglese, 20 € l'ora.",
@@ -271,6 +271,9 @@ PAGES = [
                    "description": "Sviluppo ABAP per SAP S/4HANA ed ECC: CDS e RAP, servizi OData, interfacce IDoc, EDI e API, report ALV e moduli, enhancement in SD, MM, PP e FI, migrazione dati e supporto dopo il go-live."},
         "h1": "Sviluppo ABAP per SAP S/4HANA ed ECC, a 20 € l'ora.",
         "standfirst": "Nuovi processi S/4HANA, il passaggio da ECC, le interfacce con i sistemi intorno a SAP e i report che i tuoi utenti continuano a chiedere.",
+        "hero_cta": "Prenota un incontro con il consulente",
+        "tags_label": "Sistemi, moduli e strumenti",
+        "tags": ["S/4HANA", "ECC", "SD", "FI", "MM", "PP", "CDS", "RAP", "OData", "IDoc", "EDI", "ALV", "ATC", "Clean ABAP"],
         "blocks": [
             ("lead", "minarank studio scrive ABAP per SAP S/4HANA ed ECC: nuovi processi con CDS e RAP, la conversione da ECC, interfacce IDoc, EDI e API, report ALV e moduli, enhancement in SD, MM, PP e FI, migrazione dati e supporto dopo il go-live. Il lavoro è da remoto, in italiano o in inglese, a 20 € l'ora."),
             ("p", "Quasi mai il lavoro su SAP è un sistema nuovo. È un report che l'ufficio vendite ha già chiesto due volte, un'interfaccia con un partner, o un processo standard che va quasi bene. Quel lavoro si scrive in ABAP, ed è il lavoro che prendiamo in carico."),
@@ -286,10 +289,60 @@ PAGES = [
             ]),
             ("h2", "Chi fa il lavoro?"),
             ("p", "Lo sviluppatore che segue questo lavoro ha realizzato implementazioni S/4HANA greenfield, conversioni brownfield e supporto applicativo per grandi aziende, anche per clienti italiani, dal primo sviluppo fino al go-live e all'hypercare. Lavora a fianco dei consulenti funzionali e degli utenti, scrive ABAP a oggetti secondo le regole Clean ABAP con test unitari, e controlla il codice custom con ATC prima che venga trasportato."),
+            ("p", "I progetti del suo CV, senza i nomi dei clienti:"),
+            ("cards", [
+                ("Implementazione S/4HANA greenfield", "Nuovi processi e strumenti per gli utenti", [
+                    "Modelli di viste CDS e business object RAP, esposti come servizi OData.",
+                    "Report ALV e strumenti di upload e download da Excel per gli utenti SD e MM.",
+                    "Campi custom con la key user extensibility, poi cutover, go-live e hypercare.",
+                ]),
+                ("Conversione a S/4HANA (brownfield)", "Interfacce e partner", [
+                    "IDoc in entrata e in uscita su ALE, con EDI verso partner esterni.",
+                    "Integrazioni RFC, BAPI e REST con sistemi di terze parti.",
+                    "Processi SD, MM e FI estesi con BAdI, user exit e BTE.",
+                ]),
+                ("Implementazione S/4HANA greenfield", "Dati e servizi", [
+                    "Dati anagrafici e transazionali caricati con il Migration Cockpit, LSMW e BDC.",
+                    "Servizi OData in SAP Gateway per i front-end e per chi li usa da fuori.",
+                    "Oggetti DDIC, e job in background con log per PP e FI.",
+                ]),
+                ("Conversione a S/4HANA (brownfield)", "Codice e regole contabili", [
+                    "Report custom riscritti in ABAP moderno con ABAP SQL e viste CDS.",
+                    "Sostituzioni e validazioni FI per le regole di registrazione.",
+                    "Enhancement impliciti ed espliciti, e interfacce su file in XML e JSON.",
+                ]),
+                ("Supporto applicativo (AMS)", "Incident e modifiche", [
+                    "Incident e change request su SD, MM, PP e FI, risolti alla radice.",
+                    "Report, transazioni module pool e applicazioni ALV, e Smart Forms adattati.",
+                    "Controlli di autorizzazione, log e pianificazione dei job, utenti, ruoli e trasporti.",
+                ]),
+                ("Supporto applicativo (AMS)", "Qualità del codice", [
+                    "Programmi legacy riscritti in ABAP a oggetti con test ABAP Unit.",
+                    "Rilievi di ATC e Code Inspector corretti secondo Clean ABAP.",
+                    "Problemi nei dati trovati nelle tabelle dei documenti SD e MM, e corretti.",
+                ]),
+            ]),
             ("h2", "Il tuo sito e SAP, da un posto solo"),
             ("p", "Quasi tutti fanno l'uno o l'altro. Noi costruiamo anche siti, negozi online e app, così il servizio OData dentro SAP e la pagina o l'app che lo legge sono fatti per stare insieme, con un solo posto a cui chiedere."),
             ("h2", "Come si paga?"),
             ("p", "20 € l'ora, contando le ore lavorate davvero. Una giornata di 8 ore costa 160 €. Prima di iniziare ricevi la stima in ore, e i progetti più grandi si possono concordare a pacchetti di giornate."),
+            ("h2", "Qual è il lavoro?"),
+            ("p", "Scegli cosa c'entra e il messaggio si scrive da solo. Il consulente lo legge prima dell'incontro."),
+            ("builder", {
+                "groups": [
+                    ("Sistema", False, ["S/4HANA", "ECC", "Conversione da ECC a S/4HANA"]),
+                    ("Moduli", True, ["SD", "FI", "MM", "PP"]),
+                    ("Il lavoro", True, ["Nuovo sviluppo", "Interfaccia (IDoc, EDI, API)", "Report o stampa", "Modifica a un processo standard", "Migrazione dati", "Supporto e incident"]),
+                    ("Dimensione", False, ["Qualche ora", "Qualche giorno", "Qualche settimana", "Non lo so ancora"]),
+                ],
+                "out_h": "Il tuo messaggio",
+                "empty": "Ancora niente di scelto.",
+                "hi": "Ciao minarank studio, vorrei prenotare un incontro con il consulente SAP per questo lavoro:",
+                "note": "La stima in ore arriva dopo l'incontro.",
+                "wa": "Prenota l'incontro su WhatsApp",
+                "mail": "oppure per email",
+                "subject": "Lavoro SAP",
+            }),
         ],
         "faq_h": "Domande prima di una call",
         "faq": [

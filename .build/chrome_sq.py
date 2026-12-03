@@ -56,6 +56,7 @@ SRC = {
     "BAND_CTA_FOR": "a8f748cb",
     "REPLY_NOTE": "a2ac906b",
     "WA_PAGE": "620088c8",
+    "WA_MEETING": "2c347d7f",
     "MAIL_SUBJECT": "ab915a6b",
     "PAGE_NAMES": "3e85799f",
     "ARIA_CRUMBS": "3a789919",
@@ -370,6 +371,8 @@ BAND_CTA_FOR = {
 }
 REPLY_NOTE = "Përgjigjemi në WhatsApp dhe me email {turnaround}, nga e hëna në të shtunën."
 WA_PAGE = "Përshëndetje {brand}, të shkruaj nga faqja: {page}."
+# /sap/'s button and task builder (2026-12-03): a meeting with the SAP consultant.
+WA_MEETING = "Përshëndetje {brand}, dua të rezervoj një takim me konsulentin SAP."
 MAIL_SUBJECT = "Kërkesë nga faqja: {page}"
 PAGE_NAMES = {
     "/sap/": "zhvillim SAP",

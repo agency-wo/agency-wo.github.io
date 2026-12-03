@@ -256,6 +256,8 @@ REPLY_NOTE = "We answer WhatsApp and email {turnaround}, Monday to Saturday."
 # The floating button and the band's email say which page the visitor wrote
 # from, so enquiries can be counted by page without any tracker.
 WA_PAGE = "Hello {brand}, I'm writing from the {page} page."
+# /sap/'s button and task builder (2026-12-03): a meeting with the SAP consultant.
+WA_MEETING = "Hello {brand}, I would like to book a meeting with the SAP consultant."
 MAIL_SUBJECT = "Enquiry from the {page} page"
 PAGE_NAMES = {
     "/sap/": "SAP development",
