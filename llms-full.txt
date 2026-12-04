@@ -5109,6 +5109,13 @@ https://minarankstudio.com/studio/
 How we work, and what we will not do.
 Everything here is written to be argued with. If you
 disagree with any of it, we are probably not the right studio for you.
+The studio, in short
+Based inDurres, Albania
+Works inEnglish, Italian and Albanian
+Client sites live7
+Websitesfrom €400
+Monthly fee for a siteNone
+The work
 minarank studio works across search, AI search, websites, ads and
 the software behind them, for small businesses in Albania, Italy and
 anywhere else the work fits.
@@ -5339,6 +5346,7 @@ We measure the site you already have.
 Send us the address and nothing else. The audit comes
 back within 24 hours: what the site does well, where it's losing you
 customers, and what we'd fix first.
+A page from an audit of a shop we built for, run on 30 August 2026: the 5 scores, and the 2 that fell since the audit before.
 It's free and there's nothing attached to it. Most of what it finds
 sits behind the design rather than in it: whether somebody in your town
 searching for what you sell ever arrives, and whether they stay once they
@@ -5384,7 +5392,6 @@ cheap. A plan, not 60 problems with no priority on them.
 Where you stand next to your competition: the businesses
 that come up when somebody searches for what you sell, and what they're
 doing that you aren't.
-A page from an audit of a shop we built for, run on 30 August 2026: the 5 scores, and the 2 that fell since the audit before.
 The problems that quietly waste your advertising
 You can pay for the click and still lose the customer on arrival. A page
 that takes 6 seconds to open on a phone. A contact button that goes
@@ -5621,6 +5628,20 @@ EDI
 ALV
 ATC
 Clean ABAP
+ABAP as it is written today
+@AccessControl.authorizationCheck: #CHECK
+@EndUserText.label: 'Sales order items'
+define view entity ZI_SalesOrderItem
+as select from I_SalesDocumentItem
+{
+key SalesDocument,
+key SalesDocumentItem,
+Material,
+@Semantics.quantity.unitOfMeasure: 'OrderQuantityUnit'
+OrderQuantity,
+OrderQuantityUnit
+}
+An example: a CDS view entity over S/4HANA's standard sales document items.
 minarank studio writes ABAP for SAP S/4HANA and ECC: new processes on CDS and RAP, the conversion from ECC, IDoc, EDI and API interfaces, ALV reports and forms, enhancements in SD, MM, PP and FI, data migration and support after go-live. The work is remote, in English or Italian, at €20 an hour.
 Most SAP work is not a new system. It is a report the sales team has asked for twice, an interface to a partner, or a standard process that almost fits. That work is written in ABAP, and it is the work we take on.
 What do we build in SAP?

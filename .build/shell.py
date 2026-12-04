@@ -1217,3 +1217,22 @@ def crumbs(lang, *trail):
             parts.append(f'          <span aria-current="page">{item}</span>')
     parts.append('        </nav>')
     return chr(10).join(parts)
+
+
+_ANSWER_AT = re.compile(r"(?s)<h2\b[^>]*>(.*?)</h2>\s*<p>")
+
+
+def mark_answer(html):
+    """The paragraph under a page body's first heading becomes the answer card
+    (css: .svc-body p.answer), but only when that heading asks a question, the
+    shape check 47 asks of a service page. On /start/ the first heading is a way
+    to reach us, not a question, and a card there would read as one."""
+    a = html.find('class="grid svc-body"')
+    h = html.find("<h2", a) if a >= 0 else -1
+    if h < 0:
+        return html
+    hit = _ANSWER_AT.match(html, h)
+    if not hit or not re.sub(r"<[^>]+>", "", hit.group(1)).strip().endswith("?"):
+        return html
+    i = hit.end() - len("<p>")
+    return html[:i] + '<p class="answer">' + html[hit.end():]

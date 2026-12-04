@@ -34,7 +34,7 @@
   <link rel="preload" href="/assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/tokens.css?v=96ddd9bd">
   <link rel="stylesheet" href="/css/fonts.css?v=be58daa6">
-  <link rel="stylesheet" href="/css/main.css?v=27d71f5e">
+  <link rel="stylesheet" href="/css/main.css?v=d5445fef">
   <link rel="stylesheet" href="/css/tools.css?v=dd71f127">
 
 
@@ -135,7 +135,8 @@
   <main id="main">
     <div class="zone-surface">
     <div class="wrap">
-      <header class="page-head">
+      <header class="page-head has-side">
+        <div class="ph-main">
         <nav class="crumbs" aria-label="Breadcrumb">
           <a href="/">minarank studio</a>
           <span aria-hidden="true">/</span>
@@ -160,13 +161,30 @@
           <li>ATC</li>
           <li>Clean ABAP</li>
         </ul>
+        </div>
+        <figure class="ph-side side-code on-ink">
+          <p class="side-h">ABAP as it is written today</p>
+          <pre tabindex="0"><code><span class="an">@AccessControl.authorizationCheck: #CHECK</span>
+<span class="an">@EndUserText.label: &#x27;Sales order items&#x27;</span>
+<span class="kw">define view entity</span> ZI_SalesOrderItem
+<span class="kw">  as select from</span> I_SalesDocumentItem
+{
+<span class="kw">  key</span> SalesDocument,
+<span class="kw">  key</span> SalesDocumentItem,
+      Material,
+<span class="an">      @Semantics.quantity.unitOfMeasure: &#x27;OrderQuantityUnit&#x27;</span>
+      OrderQuantity,
+      OrderQuantityUnit
+}</code></pre>
+          <figcaption>An example: a CDS view entity over S/4HANA's standard sales document items.</figcaption>
+        </figure>
       </header>
     </div>
     </div>
 
     <div class="wrap">
 
-      <div class="grid">
+      <div class="grid svc-body">
         <div class="prose">
           <p class="lead">minarank studio writes ABAP for SAP S/4HANA and ECC: new processes on CDS and RAP, the conversion from ECC, IDoc, EDI and API interfaces, ALV reports and forms, enhancements in SD, MM, PP and FI, data migration and support after go-live. The work is remote, in English or Italian, at €20 an hour.</p>
           <p>Most SAP work is not a new system. It is a report the sales team has asked for twice, an interface to a partner, or a standard process that almost fits. That work is written in ABAP, and it is the work we take on.</p>
@@ -183,7 +201,7 @@
           </ul>
 
           <h2 id="s-who-does-the-work">Who does the work?</h2>
-          <p>The developer on this work has delivered greenfield S/4HANA implementations, brownfield conversions and application support for large companies, Italian clients among them, from the first build through go-live and hypercare. He works side by side with functional consultants and business users, writes object-oriented ABAP to Clean ABAP rules with unit tests, and checks custom code with ATC before it is transported.</p>
+          <p class="answer">The developer on this work has delivered greenfield S/4HANA implementations, brownfield conversions and application support for large companies, Italian clients among them, from the first build through go-live and hypercare. He works side by side with functional consultants and business users, writes object-oriented ABAP to Clean ABAP rules with unit tests, and checks custom code with ATC before it is transported.</p>
           <p>The projects on his CV, with the clients' names left out:</p>
           <ul class="cards">
             <li>

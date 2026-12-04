@@ -276,13 +276,15 @@ PAGES = [
     # ------------------------------------------------------------------ SAP --
     {
         "url": "/sap/",
-     "src": "36e2e5ca",
+     "src": "69c0dc36",
         "nav": "Sviluppo SAP",
         "title": "Sviluppatore SAP ABAP per S/4HANA",
         "description": "Uno sviluppatore SAP ABAP per S/4HANA ed ECC: nuovi processi, conversioni, interfacce, report e supporto. Da remoto, in italiano o in inglese, 20 € l'ora.",
         "og_desc": "ABAP per S/4HANA ed ECC, dallo sviluppo al go-live, a 20 € l'ora.",
         "schema": {"name": "Sviluppo SAP ABAP", "type": "Sviluppo SAP ABAP",
                    "description": "Sviluppo ABAP per SAP S/4HANA ed ECC: CDS e RAP, servizi OData, interfacce IDoc, EDI e API, report ALV e moduli, enhancement in SD, MM, PP e FI, migrazione dati e supporto dopo il go-live."},
+        "code_h": "ABAP come si scrive oggi",
+        "code_cap": "Un esempio: una CDS view entity sulle posizioni standard dei documenti di vendita di S/4HANA.",
         "h1": "Sviluppo ABAP per SAP S/4HANA ed ECC, a 20 € l'ora.",
         "standfirst": "Nuovi processi S/4HANA, il passaggio da ECC, le interfacce con i sistemi intorno a SAP e i report che i tuoi utenti continuano a chiedere.",
         "hero_cta": "Prenota un incontro con il consulente",
@@ -377,7 +379,7 @@ PAGES = [
     # --------------------------------------------------------------- STUDIO --
     {
         "url": "/studio/",
-     "src": "57bc1ed0",
+     "src": "efd08219",
         "nav": "Studio",
         "title": "Come lavoriamo",
         "description": "Come lavoriamo: prove prima delle opinioni, un documento "
@@ -394,6 +396,9 @@ PAGES = [
         # The comma the English keeps before "and" is dropped: Italian does not
         # need it, and check 20 has no Italian verb list, so a verbless-looking
         # heading with a comma in it would warn for a reason that is grammar.
+        "facts_h": "Lo studio, in breve",
+        "facts_more": "I lavori",
+        "facts": [["Sede", "Durazzo, Albania"], ["Lavora in", "inglese, italiano e albanese"], ["Siti di clienti online", "{clients}"], ["Siti web", "da {site_from}"], ["Canone mensile per un sito", "Nessuno"]],
         "h1": "Come lavoriamo e cosa non facciamo.",
         "standfirst": "Tutto quello che c'è qui è scritto per essere" + NL +
                       "contestato. Se non sei d'accordo con qualcosa, probabilmente non "

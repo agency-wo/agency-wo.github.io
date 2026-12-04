@@ -33,7 +33,7 @@
   <link rel="preload" href="/assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/tokens.css?v=96ddd9bd">
   <link rel="stylesheet" href="/css/fonts.css?v=be58daa6">
-  <link rel="stylesheet" href="/css/main.css?v=27d71f5e">
+  <link rel="stylesheet" href="/css/main.css?v=d5445fef">
   <link rel="stylesheet" href="/css/tools.css?v=dd71f127">
 
 
@@ -134,7 +134,8 @@
   <main id="main">
     <div class="zone-surface">
     <div class="wrap">
-      <header class="page-head">
+      <header class="page-head has-side">
+        <div class="ph-main">
         <nav class="crumbs" aria-label="Shtegu">
           <a href="/sq/">minarank studio</a>
           <span aria-hidden="true">/</span>
@@ -159,13 +160,30 @@
           <li>ATC</li>
           <li>Clean ABAP</li>
         </ul>
+        </div>
+        <figure class="ph-side side-code on-ink">
+          <p class="side-h">ABAP siç shkruhet sot</p>
+          <pre tabindex="0"><code><span class="an">@AccessControl.authorizationCheck: #CHECK</span>
+<span class="an">@EndUserText.label: &#x27;Sales order items&#x27;</span>
+<span class="kw">define view entity</span> ZI_SalesOrderItem
+<span class="kw">  as select from</span> I_SalesDocumentItem
+{
+<span class="kw">  key</span> SalesDocument,
+<span class="kw">  key</span> SalesDocumentItem,
+      Material,
+<span class="an">      @Semantics.quantity.unitOfMeasure: &#x27;OrderQuantityUnit&#x27;</span>
+      OrderQuantity,
+      OrderQuantityUnit
+}</code></pre>
+          <figcaption>Një shembull: një CDS view entity mbi zërat standardë të dokumenteve të shitjes në S/4HANA.</figcaption>
+        </figure>
       </header>
     </div>
     </div>
 
     <div class="wrap">
 
-      <div class="grid">
+      <div class="grid svc-body">
         <div class="prose">
           <p class="lead">minarank studio shkruan ABAP për SAP S/4HANA dhe ECC: procese të reja me CDS dhe RAP, konvertimin nga ECC, ndërfaqe IDoc, EDI dhe API, raporte ALV dhe formularë, zgjerime në SD, MM, PP dhe FI, migrim të dhënash dhe mbështetje pas go-live. Puna bëhet në distancë, në anglisht ose italisht, me 20 € në orë.</p>
           <p>Shumicën e herëve puna në SAP nuk është një sistem i ri. Është një raport që shitjet e kanë kërkuar dy herë, një ndërfaqe me një partner, ose një proces standard që pothuajse përshtatet. Ajo punë shkruhet në ABAP, dhe është puna që marrim përsipër.</p>
@@ -182,7 +200,7 @@
           </ul>
 
           <h2 id="s-who-does-the-work">Kush e bën punën?</h2>
-          <p>Zhvilluesi që e ndjek këtë punë ka realizuar implementime S/4HANA greenfield, konvertime brownfield dhe mbështetje aplikative për kompani të mëdha, edhe për klientë italianë, nga zhvillimi i parë deri te go-live dhe hypercare. Punon krah për krah me konsulentët funksionalë dhe përdoruesit, shkruan ABAP të orientuar nga objektet sipas rregullave Clean ABAP me teste njësie, dhe e kontrollon kodin me ATC para se të transportohet.</p>
+          <p class="answer">Zhvilluesi që e ndjek këtë punë ka realizuar implementime S/4HANA greenfield, konvertime brownfield dhe mbështetje aplikative për kompani të mëdha, edhe për klientë italianë, nga zhvillimi i parë deri te go-live dhe hypercare. Punon krah për krah me konsulentët funksionalë dhe përdoruesit, shkruan ABAP të orientuar nga objektet sipas rregullave Clean ABAP me teste njësie, dhe e kontrollon kodin me ATC para se të transportohet.</p>
           <p>Projektet në CV-në e tij, pa emrat e klientëve:</p>
           <ul class="cards">
             <li>

@@ -495,7 +495,7 @@ def render(svc, en_svc, posts, lang):
             a(under + "\n")
         a('        </div>\n' + side + "\n")
     a('      </header>\n\n')
-    a('      <div class="grid">\n        <div class="prose">\n')
+    a('      <div class="grid svc-body">\n        <div class="prose">\n')
     a(f'          <p class="lead">{shell.localise_html(svc["lead"], lang)}</p>\n\n')
 
     # This page emits h2 from 4 places, not 1: the sections below, then the
@@ -600,7 +600,7 @@ def render(svc, en_svc, posts, lang):
     a('            </ul>\n          </div>\n        </aside>\n      </div>\n')
     parts.append(shell.main_block(''.join(mid)))
     parts.append(shell.footer(lang, url, svc["tail"], shell.ch(lang).SERVICE_BAND_NOTE))
-    return "".join(parts)
+    return shell.mark_answer("".join(parts))
 
 
 def out(path, lang):

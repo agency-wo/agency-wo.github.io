@@ -281,6 +281,8 @@ PAGES = [
         "og_desc": "ABAP for S/4HANA and ECC, from build to go-live, at €20 an hour.",
         "schema": {"name": "SAP ABAP development", "type": "SAP ABAP development",
                    "description": "ABAP development for SAP S/4HANA and ECC: CDS and RAP, OData services, IDoc, EDI and API interfaces, ALV reports and forms, enhancements in SD, MM, PP and FI, data migration and support after go-live."},
+        "code_h": "ABAP as it is written today",
+        "code_cap": "An example: a CDS view entity over S/4HANA's standard sales document items.",
         "h1": "ABAP development for SAP S/4HANA and ECC, at €20 an hour.",
         "standfirst": "New S/4HANA processes, the move from ECC, interfaces with the systems around SAP, and the reports your users keep asking for.",
         "hero_cta": "Book a meeting with the consultant",
@@ -387,6 +389,9 @@ PAGES = [
                             "Meta advertising", "Custom software development",
                             "Logo design", "Product catalogue design"],
         },
+        "facts_h": "The studio, in short",
+        "facts_more": "The work",
+        "facts": [["Based in", "Durres, Albania"], ["Works in", "English, Italian and Albanian"], ["Client sites live", "{clients}"], ["Websites", "from {site_from}"], ["Monthly fee for a site", "None"]],
         "h1": "How we work, and what we will not do.",
         "standfirst": "Everything here is written to be argued with. If you" + NL +
                       "disagree with any of it, we are probably not the right studio "

@@ -247,8 +247,11 @@ def short_runs(html):
     One text node, not one sentence: a heading, a button, a nav label and a
     <title> are each exactly one, and each is the sort of string a translation
     pass walks past. A sentence split does not find them, because most of them
-    never end in a full stop."""
-    body = re.sub(r"(?s)<script.*?</script>|<style.*?</style>|<svg.*?</svg>",
+    never end in a full stop.
+
+    A <pre> block is skipped: it holds code (the ABAP on /sap/), and code is
+    the same in every language by design, so it is never a missed translation."""
+    body = re.sub(r"(?s)<script.*?</script>|<style.*?</style>|<svg.*?</svg>|<pre\b.*?</pre>",
                   " ", html)
     out = set()
     for t in re.split(r"(?s)<[^>]+>", body):

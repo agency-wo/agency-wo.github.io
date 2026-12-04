@@ -266,13 +266,15 @@ PAGES = [
     # ------------------------------------------------------------------ SAP --
     {
         "url": "/sap/",
-     "src": "36e2e5ca",
+     "src": "69c0dc36",
         "nav": "Zhvillim SAP",
         "title": "Zhvillues SAP ABAP për S/4HANA",
         "description": "Një zhvillues SAP ABAP për S/4HANA dhe ECC: procese të reja, konvertime, ndërfaqe, raporte dhe mbështetje. Në distancë, në anglisht ose italisht, 20 € në orë.",
         "og_desc": "ABAP për S/4HANA dhe ECC, nga zhvillimi te go-live, me 20 € në orë.",
         "schema": {"name": "Zhvillim SAP ABAP", "type": "Zhvillim SAP ABAP",
                    "description": "Zhvillim ABAP për SAP S/4HANA dhe ECC: CDS dhe RAP, shërbime OData, ndërfaqe IDoc, EDI dhe API, raporte ALV dhe formularë, zgjerime në SD, MM, PP dhe FI, migrim të dhënash dhe mbështetje pas go-live."},
+        "code_h": "ABAP siç shkruhet sot",
+        "code_cap": "Një shembull: një CDS view entity mbi zërat standardë të dokumenteve të shitjes në S/4HANA.",
         "h1": "Zhvillim ABAP për SAP S/4HANA dhe ECC, me 20 € në orë.",
         "standfirst": "Procese të reja në S/4HANA, kalimi nga ECC, ndërfaqet me sistemet rreth SAP dhe raportet që përdoruesit e tu i kërkojnë vazhdimisht.",
         "hero_cta": "Rezervo një takim me konsulentin",
@@ -367,7 +369,7 @@ PAGES = [
     # --------------------------------------------------------------- STUDIO --
     {
         "url": "/studio/",
-     "src": "57bc1ed0",
+     "src": "efd08219",
         "nav": "Studio",
         "title": "Si punojmë",
         "description": "Si punojmë: prova para mendimeve, një dokument i qartë, i bërë "
@@ -383,6 +385,9 @@ PAGES = [
         # The comma the English keeps before "and" is dropped: Albanian does not
         # need it, and check 20 has no Albanian verb list, so a verbless-looking
         # heading with a comma in it would warn for a reason that is grammar.
+        "facts_h": "Studio, shkurt",
+        "facts_more": "Punët",
+        "facts": [["Seli", "Durrës, Shqipëri"], ["Punon në", "anglisht, italisht dhe shqip"], ["Faqe klientësh në internet", "{clients}"], ["Faqe interneti", "nga {site_from}"], ["Tarifë mujore për një faqe", "Asnjë"]],
         "h1": "Si punojmë dhe çfarë nuk bëjmë.",
         "standfirst": "Gjithçka këtu është shkruar që të kundërshtohet." + NL +
                       "Nëse nuk je dakord me ndonjë pjesë, ndoshta nuk jemi studioja e "

@@ -11,6 +11,7 @@ form's field names, and the addresses.
 
 Run from the project root:  python .build/gen_docs.py
 """
+import html
 import json
 import os
 import sys
@@ -33,9 +34,30 @@ from gen_pages import (FIGS, CONTACT_PATTERN, Contents, aiq_block, form_source, 
 FIG_FOR = {"/systems/": "ledger", "/audit/": "scorecard"}
 # A page with parts no other page has gets its own stylesheet, so the rest do not carry it.
 CSS_FOR = {"/sap/": "/css/tools.css", "/systems/": "/css/tools.css"}
-# Pages whose task builder (and the line introducing it) sits in the hero's right half, beside
-# the headline, the way /prices/ opens on its board (2026-12-04, the owner picked it).
-BUILDER_IN_HEAD = ("/systems/",)
+# The hero's right half, per page (2026-12-04): each page's own module beside its headline, the
+# way /prices/ opens on its board. builder: the task builder and the line introducing it;
+# fig: the page's first figure (the real audit page); form: the page's form, so the action is in
+# the first screen; facts: the studio's checkable facts; code: an ABAP example for /sap/. A block
+# taken into the hero leaves the body, so nothing shows twice.
+SIDE_FOR = {"/systems/": "builder", "/audit/": "fig", "/start/": "form", "/studio/": "facts", "/sap/": "code"}
+
+# The ABAP shown on /sap/: a CDS view entity over S/4HANA's released sales document items. Code is
+# the same in every language; only the title and caption around it are translated.
+SAP_CODE = (
+    ("an", "@AccessControl.authorizationCheck: #CHECK"),
+    ("an", "@EndUserText.label: 'Sales order items'"),
+    ("kw", "define view entity", " ZI_SalesOrderItem"),
+    ("kw", "  as select from", " I_SalesDocumentItem"),
+    ("", "{"),
+    ("kw", "  key", " SalesDocument,"),
+    ("kw", "  key", " SalesDocumentItem,"),
+    ("", "      Material,"),
+    ("an", "      @Semantics.quantity.unitOfMeasure: 'OrderQuantityUnit'"),
+    ("", "      OrderQuantity,"),
+    ("", "      OrderQuantityUnit"),
+    ("", "}"),
+)
+
 
 # The section photograph, keyed by URL for the same reason FIG_FOR is. Only
 # /systems/ takes one: it is the fifth service, and the other four live in
@@ -799,17 +821,50 @@ def render(rec, en_rec, lang):
     # keeps every class name out of docs.py, which is the point of the split.
     prose_class = "prose" if rec.get("aside") else "studio-prose"
 
+    # The hero's right half (SIDE_FOR). The block a page takes into the hero leaves its body.
     side = None
-    body_blocks, en_body_blocks = rec["blocks"], en_rec["blocks"]
-    if rec["url"] in BUILDER_IN_HEAD:
+    body_blocks, en_body_blocks = list(rec["blocks"]), list(en_rec["blocks"])
+    kind = SIDE_FOR.get(rec["url"])
+    if kind == "builder":
         k = next(i for i, b in enumerate(rec["blocks"]) if b[0] == "builder")
-        intro = rec["blocks"][k - 1][1]
         side = NL.join(['        <div class="ph-side side-build">',
-                        f'          <p class="side-h">{fill(intro, lang)}</p>',
+                        f'          <p class="side-h">{fill(rec["blocks"][k - 1][1], lang)}</p>',
                         block(10, rec["blocks"][k], lang),
                         '        </div>'])
-        body_blocks = rec["blocks"][:k - 1] + rec["blocks"][k + 1:]
-        en_body_blocks = en_rec["blocks"][:k - 1] + en_rec["blocks"][k + 1:]
+        del body_blocks[k - 1:k + 1]
+        del en_body_blocks[k - 1:k + 1]
+    elif kind == "fig":
+        k = next(i for i, b in enumerate(rec["blocks"]) if b[0] == "fig")
+        side = NL.join(['        <div class="ph-side side-fig">',
+                        block(10, rec["blocks"][k], lang).replace(' loading="lazy"', ""),
+                        '        </div>'])
+        del body_blocks[k]
+        del en_body_blocks[k]
+    elif kind == "form":
+        side = NL.join(['        <div class="ph-side side-form">', audit_section(rec, lang), '        </div>'])
+    elif kind == "facts":
+        rows = []
+        for label, value in rec["facts"]:
+            value = (fill(value, lang).replace("{clients}", str(len(i18n.load("clients", "CLIENTS", lang))))
+                     .replace("{site_from}", money(PRICES["site"][0], lang)))
+            rows.append(f'            <div><dt>{fill(label, lang)}</dt><dd>{value}</dd></div>')
+        side = NL.join(['        <div class="ph-side side-facts on-ink">',
+                        f'          <p class="side-h">{fill(rec["facts_h"], lang)}</p>',
+                        '          <dl class="facts">', NL.join(rows), '          </dl>',
+                        f'          <p class="side-more"><a href="{shell.localise("/work/", lang)}">'
+                        f'{fill(rec["facts_more"], lang)} {shell.ARROW}</a></p>',
+                        '        </div>'])
+    elif kind == "code":
+        def line(c):
+            cls, text = c[0], c[1]
+            rest = html.escape(c[2]) if len(c) > 2 else ""
+            return (f'<span class="{cls}">{html.escape(text)}</span>{rest}' if cls else html.escape(text))
+        code = NL.join(line(c) for c in SAP_CODE)
+        side = NL.join(['        <figure class="ph-side side-code on-ink">',
+                        f'          <p class="side-h">{fill(rec["code_h"], lang)}</p>',
+                        f'          <pre tabindex="0"><code>{code}</code></pre>',
+                        f'          <figcaption>{fill(rec["code_cap"], lang)}</figcaption>',
+                        '        </figure>'])
     parts = ["",
              '      <header class="page-head%s">' % (" has-side" if side else "")]
     if side:
@@ -817,8 +872,6 @@ def render(rec, en_rec, lang):
     parts += [shell.crumbs(lang, rec["nav"]),
              f'        <h1 class="page-title">{fill(rec["h1"], lang)}</h1>',
              f'        <p class="standfirst">{txt(10, rec["standfirst"], lang)}</p>']
-    if side:
-        parts += ['        </div>', side]
     # /sap/ (2026-12-03): the one action in the head panel, then the words an SAP
     # manager scans for. The button opens WhatsApp with the meeting request written.
     if rec.get("hero_cta"):
@@ -830,15 +883,17 @@ def render(rec, en_rec, lang):
         parts.append(f'        <ul class="tags" aria-label="{fill(rec["tags_label"], lang)}">')
         parts += [f'          <li>{fill(t, lang)}</li>' for t in rec["tags"]]
         parts.append('        </ul>')
+    if side:
+        parts += ['        </div>', side]
     parts += ["      </header>", ""]
     if rec.get("board"):
         parts += [board(rec, lang), ""]
-    parts += ['      <div class="grid">',
+    parts += ['      <div class="grid svc-body">',
              f'        <div class="{prose_class}">']
 
     chunks = []
     form_last = rec["url"] in FORM_LAST
-    if rec.get("form") and not form_last:
+    if rec.get("form") and not form_last and kind != "form":
         chunks.append(audit_section(rec, lang))
     chunks += blocks(10, body_blocks, en_body_blocks, lang, toc)
     if rec.get("faq"):
@@ -886,7 +941,7 @@ def render(rec, en_rec, lang):
     if rec.get("aside"):
         parts += ["", aside(8, rec["aside"], lang, toc)]
     parts += ["      </div>", ""]
-    body = NL.join(parts)
+    body = shell.mark_answer(NL.join(parts))
 
     return (shell.head(p, lang) + shell.header(lang, rec["url"]) +
             shell.main_block(body) +
