@@ -7306,6 +7306,43 @@ POSTS = [
         "related": [("/web-design/", "Websites"), ("/systems/", "Custom software"),
                     ("/prices/", "Prices for 2027")],
     },
+    {
+        "slug": "abap-code-after-sap-ecc",
+        "date": "2026-12-04",
+        "updated": "2026-12-04",
+        "topic": "Custom software",
+        "work": None,
+        "service": ("/systems/", "Custom software"),
+
+        "title": "What happens to your ABAP code after SAP ECC",
+        "h1": "Your custom ABAP code has to be ready for S/4HANA before ECC's support ends in 2027.",
+        "summary": "The 2027 date, what breaks in custom code during a conversion, and how we size the work in hours.",
+        "standfirst": "Mainstream maintenance for SAP ECC ends on 31 December 2027. In most conversions the custom code is the part that takes longest to get right.",
+        "description": "SAP ECC mainstream maintenance ends in 2027. What happens to custom ABAP code in a move to S/4HANA, what usually needs adapting, and how the work is sized.",
+        "og_desc": "What happens to custom ABAP code when ECC moves to S/4HANA.",
+
+        "body": [
+            ("ECC's dates are fixed", [
+                "<p>For ERP 6.0 with enhancement package 6, 7 or 8, SAP's mainstream maintenance ends on 31 December 2027. Extended maintenance to the end of 2030 is optional and costs extra. <a href=\"https://blogs.sap.com/2022/09/20/maintenance-timelines-for-sap-erp-6.0/\" target=\"_blank\" rel=\"noopener\">SAP's maintenance timeline</a> sets out both.</p>",
+            ]),
+            ("A conversion moves the code, then the work starts", [
+                "<p>In a brownfield conversion, SAP's Software Update Manager carries every custom program into the new system as it is. The adaptation comes after, and it is ABAP work.</p>",
+                "<p>SAP's own <a href=\"https://help.sap.com/doc/9dcbc5e47ba54a5cbb509afaa49dd5a1/2022.001/en-US/CustomCodeMigration_EndtoEnd.pdf\" target=\"_blank\" rel=\"noopener\">custom code migration guide</a> describes three steps: decide what to keep, check it against S/4HANA, then adapt it.</p>",
+            ]),
+            ("What usually needs adapting", [
+                "<p>S/4HANA changed parts of the data model that custom code reads directly. Customers and vendors become business partners, material documents move to one table, MATDOC, and accounting documents to the universal journal, ACDOCA.</p>",
+                "<p>The material number grew to 40 characters, so code that cuts or compares it at 18 needs a look. SAP keeps compatibility views for many of the old tables, so much of the code still runs. The S/4HANA readiness checks in ATC show where it does not.</p>",
+            ]),
+            ("Retire what nobody uses", [
+                "<p>A system that has run for years carries programs nobody has started in a long time. Usage data from the ABAP call monitor shows which ones, and every program retired before the conversion is one less to adapt and test.</p>",
+            ]),
+            ("How we size the work", [
+                "<p>We run the readiness checks on your code, sort the findings by what they touch, and give the estimate in hours before any work starts. The work is done remotely at €20 an hour by the developer described on <a href=\"/sap/\">our SAP page</a>.</p>",
+            ]),
+        ],
+        "payoff": "Tell us your ECC release and roughly how many custom programs you run, and we will tell you how the checks would run on your system.",
+        "related": [("/sap/", "SAP development"), ("/systems/", "Custom software"), ("/prices/", "Prices for 2027")],
+    },
     # =========================================================== RESEARCH ===
     # The Lombardy study (2026-11-22). Every figure is read from the published
     # spreadsheet by study_lombardy.py and never typed, so the page cannot say a

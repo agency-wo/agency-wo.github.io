@@ -7466,6 +7466,44 @@ POSTS = [
         "related": [("/web-design/", "Siti web"), ("/systems/", "Software su misura"),
                     ("/prices/", "Prezzi 2027")],
     },
+    {
+        "slug": "abap-code-after-sap-ecc",
+        "src": "0c812e32",
+        "date": "2026-12-04",
+        "updated": "2026-12-04",
+        "topic": "Software su misura",
+        "work": None,
+        "service": ("/systems/", "Software su misura"),
+
+        "title": "Cosa succede al tuo codice ABAP dopo SAP ECC",
+        "h1": "Il tuo codice ABAP custom deve essere pronto per S/4HANA prima che finisca il supporto di ECC nel 2027.",
+        "summary": "La data del 2027, cosa si rompe nel codice custom durante una conversione, e come stimiamo il lavoro in ore.",
+        "standfirst": "La manutenzione mainstream di SAP ECC finisce il 31 dicembre 2027. Nella maggior parte delle conversioni il codice custom è la parte che richiede più tempo.",
+        "description": "La manutenzione mainstream di SAP ECC finisce nel 2027. Cosa succede al codice ABAP custom nel passaggio a S/4HANA, cosa va adattato e come si stima il lavoro.",
+        "og_desc": "Cosa succede al codice ABAP custom quando ECC passa a S/4HANA.",
+
+        "body": [
+            ("Le date di ECC sono fissate", [
+                "<p>Per ECC 6 con enhancement package 6, 7 o 8, la manutenzione mainstream di SAP finisce il 31 dicembre 2027. La manutenzione estesa fino alla fine del 2030 è facoltativa e costa di più. <a href=\"https://blogs.sap.com/2022/09/20/maintenance-timelines-for-sap-erp-6.0/\" target=\"_blank\" rel=\"noopener\">Il calendario di manutenzione di SAP</a> le riporta entrambe.</p>",
+            ]),
+            ("La conversione sposta il codice, poi inizia il lavoro", [
+                "<p>In una conversione brownfield, il Software Update Manager di SAP porta ogni programma custom nel nuovo sistema così com'è. L'adattamento viene dopo, ed è lavoro ABAP.</p>",
+                "<p>La <a href=\"https://help.sap.com/doc/9dcbc5e47ba54a5cbb509afaa49dd5a1/2022.001/en-US/CustomCodeMigration_EndtoEnd.pdf\" target=\"_blank\" rel=\"noopener\">guida di SAP alla migrazione del codice custom</a> descrive tre passi: decidere cosa tenere, controllarlo rispetto a S/4HANA, poi adattarlo.</p>",
+            ]),
+            ("Cosa va adattato di solito", [
+                "<p>S/4HANA ha cambiato parti del modello dati che il codice custom legge direttamente. Clienti e fornitori diventano business partner, i documenti materiale passano in una sola tabella, MATDOC, e i documenti contabili nel giornale universale, ACDOCA.</p>",
+                "<p>Il numero materiale è passato a 40 caratteri, quindi il codice che lo taglia o lo confronta a 18 va controllato. SAP mantiene viste di compatibilità per molte delle vecchie tabelle, quindi buona parte del codice continua a funzionare. I controlli di readiness per S/4HANA in ATC mostrano dove non funziona.</p>",
+            ]),
+            ("Togli quello che nessuno usa", [
+                "<p>Un sistema in uso da anni contiene programmi che nessuno avvia da molto tempo. I dati d'uso dell'ABAP call monitor mostrano quali sono, e ogni programma tolto prima della conversione è uno in meno da adattare e testare.</p>",
+            ]),
+            ("Come stimiamo il lavoro", [
+                "<p>Eseguiamo i controlli di readiness sul tuo codice, ordiniamo i risultati per quello che toccano e diamo la stima in ore prima di iniziare. Il lavoro si fa da remoto a 20 € l'ora, con lo sviluppatore descritto nella <a href=\"/sap/\">nostra pagina SAP</a>.</p>",
+            ]),
+        ],
+        "payoff": "Dicci la tua release di ECC e quanti programmi custom usi, anche a occhio, e ti diciamo come si farebbero i controlli sul tuo sistema.",
+        "related": [("/sap/", "Sviluppo SAP"), ("/systems/", "Software su misura"), ("/prices/", "Prezzi 2027")],
+    },
     # ============================================================ RICERCA ===
     {
         "slug": "lombard-small-business-websites-2026",

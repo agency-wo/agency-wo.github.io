@@ -276,7 +276,7 @@ PAGES = [
     # ------------------------------------------------------------------ SAP --
     {
         "url": "/sap/",
-     "src": "683fa0f2",
+     "src": "36e2e5ca",
         "nav": "Sviluppo SAP",
         "title": "Sviluppatore SAP ABAP per S/4HANA",
         "description": "Uno sviluppatore SAP ABAP per S/4HANA ed ECC: nuovi processi, conversioni, interfacce, report e supporto. Da remoto, in italiano o in inglese, 20 € l'ora.",
@@ -368,7 +368,7 @@ PAGES = [
         ],
         "aside": ("In sintesi", [
             ("La tariffa", [("p", "20 € l'ora, da remoto. Una giornata di 8 ore costa 160 €.")]),
-            ("Vedi anche", [("links", [("/systems/", "Software su misura"), ("/prices/", "Tutti i prezzi"), ("/start/", "Inizia un progetto")])]),
+            ("Vedi anche", [("links", [("/systems/", "Software su misura"), ("/prices/", "Tutti i prezzi"), ("/blog/abap-code-after-sap-ecc/", "Il tuo codice ABAP dopo ECC"), ("/start/", "Inizia un progetto")])]),
         ]),
         "cta": "Raccontaci il tuo sistema SAP.",
         "cta_note": "La versione, i moduli e il lavoro da fare. Fissiamo una call, e dopo arriva la stima in ore.",

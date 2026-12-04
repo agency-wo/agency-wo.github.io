@@ -7371,6 +7371,44 @@ POSTS = [
         "related": [("/web-design/", "Faqe interneti"), ("/systems/", "Software me porosi"),
                     ("/prices/", "Çmimet e 2027")],
     },
+    {
+        "slug": "abap-code-after-sap-ecc",
+        "src": "0c812e32",
+        "date": "2026-12-04",
+        "updated": "2026-12-04",
+        "topic": "Software me porosi",
+        "work": None,
+        "service": ("/systems/", "Software me porosi"),
+
+        "title": "Çfarë ndodh me kodin tënd ABAP pas SAP ECC",
+        "h1": "Kodi yt ABAP i personalizuar duhet të jetë gati për S/4HANA para se të mbarojë mbështetja e ECC në 2027.",
+        "summary": "Data e 2027, çfarë prishet në kodin e personalizuar gjatë një konvertimi, dhe si e vlerësojmë punën në orë.",
+        "standfirst": "Mirëmbajtja kryesore e SAP ECC mbaron më 31 dhjetor 2027. Në shumicën e konvertimeve kodi i personalizuar është pjesa që merr më shumë kohë.",
+        "description": "Mirëmbajtja kryesore e SAP ECC mbaron në 2027. Çfarë ndodh me kodin ABAP të personalizuar në kalimin te S/4HANA, çfarë duhet përshtatur dhe si vlerësohet puna.",
+        "og_desc": "Çfarë ndodh me kodin ABAP të personalizuar kur ECC kalon te S/4HANA.",
+
+        "body": [
+            ("Datat e ECC janë të caktuara", [
+                "<p>Për ECC 6 me enhancement package 6, 7 ose 8, mirëmbajtja kryesore e SAP mbaron më 31 dhjetor 2027. Mirëmbajtja e zgjatur deri në fund të 2030 është me zgjedhje dhe kushton më shumë. <a href=\"https://blogs.sap.com/2022/09/20/maintenance-timelines-for-sap-erp-6.0/\" target=\"_blank\" rel=\"noopener\">Kalendari i mirëmbajtjes i SAP</a> i jep të dyja.</p>",
+            ]),
+            ("Konvertimi e çon kodin, pastaj fillon puna", [
+                "<p>Në një konvertim brownfield, Software Update Manager i SAP e çon çdo program të personalizuar në sistemin e ri ashtu siç është. Përshtatja vjen pas, dhe është punë ABAP.</p>",
+                "<p><a href=\"https://help.sap.com/doc/9dcbc5e47ba54a5cbb509afaa49dd5a1/2022.001/en-US/CustomCodeMigration_EndtoEnd.pdf\" target=\"_blank\" rel=\"noopener\">Udhëzuesi i SAP për migrimin e kodit të personalizuar</a> përshkruan tre hapa: vendos çfarë mbahet, kontrolloje kundrejt S/4HANA, pastaj përshtate.</p>",
+            ]),
+            ("Çfarë duhet përshtatur zakonisht", [
+                "<p>S/4HANA ndryshoi pjesë të modelit të të dhënave që kodi i personalizuar i lexon drejtpërdrejt. Klientët dhe furnitorët bëhen business partner, dokumentet e materialeve kalojnë në një tabelë të vetme, MATDOC, dhe dokumentet kontabël në librin universal, ACDOCA.</p>",
+                "<p>Numri i materialit u zgjat në 40 karaktere, ndaj kodi që e pret ose e krahason në 18 duhet parë. SAP mban pamje përputhshmërie për shumë nga tabelat e vjetra, ndaj pjesa më e madhe e kodit vazhdon të punojë. Kontrollet e gatishmërisë për S/4HANA në ATC tregojnë ku nuk punon.</p>",
+            ]),
+            ("Hiq atë që nuk e përdor askush", [
+                "<p>Një sistem që punon prej vitesh mban programe që askush nuk i ka nisur prej kohësh. Të dhënat e përdorimit nga ABAP call monitor tregojnë cilat janë, dhe çdo program i hequr para konvertimit është një më pak për t'u përshtatur dhe testuar.</p>",
+            ]),
+            ("Si e vlerësojmë punën", [
+                "<p>Kryejmë kontrollet e gatishmërisë mbi kodin tënd, i rendisim gjetjet sipas asaj që prekin, dhe japim vlerësimin në orë para se të nisë puna. Puna bëhet në distancë me 20 € në orë, nga zhvilluesi i përshkruar në <a href=\"/sap/\">faqen tonë për SAP</a>.</p>",
+            ]),
+        ],
+        "payoff": "Na thuaj versionin tënd të ECC dhe afërsisht sa programe të personalizuara përdor, dhe të themi si do të bëheshin kontrollet në sistemin tënd.",
+        "related": [("/sap/", "Zhvillim SAP"), ("/systems/", "Software me porosi"), ("/prices/", "Çmimet e 2027")],
+    },
     # ============================================================ KËRKIME ===
     {
         "slug": "lombard-small-business-websites-2026",

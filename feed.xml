@@ -6,7 +6,14 @@
     <description>What we have learned doing search, AI search and custom software for small businesses in Durres, written so you can check it.</description>
     <language>en</language>
     <atom:link href="https://minarankstudio.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 22 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>What happens to your ABAP code after SAP ECC</title>
+      <link>https://minarankstudio.com/blog/abap-code-after-sap-ecc/</link>
+      <guid isPermaLink="true">https://minarankstudio.com/blog/abap-code-after-sap-ecc/</guid>
+      <description>SAP ECC mainstream maintenance ends in 2027. What happens to custom ABAP code in a move to S/4HANA, what usually needs adapting, and how the work is sized.</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>50 Lombard small business websites, measured</title>
       <link>https://minarankstudio.com/blog/lombard-small-business-websites-2026/</link>

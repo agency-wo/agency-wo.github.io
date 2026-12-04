@@ -266,7 +266,7 @@ PAGES = [
     # ------------------------------------------------------------------ SAP --
     {
         "url": "/sap/",
-     "src": "683fa0f2",
+     "src": "36e2e5ca",
         "nav": "Zhvillim SAP",
         "title": "Zhvillues SAP ABAP për S/4HANA",
         "description": "Një zhvillues SAP ABAP për S/4HANA dhe ECC: procese të reja, konvertime, ndërfaqe, raporte dhe mbështetje. Në distancë, në anglisht ose italisht, 20 € në orë.",
@@ -358,7 +358,7 @@ PAGES = [
         ],
         "aside": ("Në pak fjalë", [
             ("Tarifa", [("p", "20 € në orë, në distancë. Një ditë me 8 orë kushton 160 €.")]),
-            ("Shih edhe", [("links", [("/systems/", "Software me porosi"), ("/prices/", "Të gjitha çmimet"), ("/start/", "Nis një projekt")])]),
+            ("Shih edhe", [("links", [("/systems/", "Software me porosi"), ("/prices/", "Të gjitha çmimet"), ("/blog/abap-code-after-sap-ecc/", "Kodi yt ABAP pas ECC"), ("/start/", "Nis një projekt")])]),
         ]),
         "cta": "Na trego për sistemin tënd SAP.",
         "cta_note": "Versioni, modulet dhe puna që duhet bërë. Caktojmë një telefonatë, dhe pas saj vjen vlerësimi në orë.",

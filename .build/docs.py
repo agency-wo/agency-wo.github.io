@@ -366,7 +366,7 @@ PAGES = [
         ],
         "aside": ("At a glance", [
             ("The rate", [("p", "€20 an hour, remote. An 8-hour day is €160.")]),
-            ("Also", [("links", [("/systems/", "Custom software"), ("/prices/", "All prices"), ("/start/", "Start a project")])]),
+            ("Also", [("links", [("/systems/", "Custom software"), ("/prices/", "All prices"), ("/blog/abap-code-after-sap-ecc/", "Your ABAP code after ECC"), ("/start/", "Start a project")])]),
         ]),
         "cta": "Tell us about your SAP system.",
         "cta_note": "The version, the modules and the task. We set up a call, and the estimate in hours follows it.",
