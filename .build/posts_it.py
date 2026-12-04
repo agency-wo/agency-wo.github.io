@@ -4455,6 +4455,216 @@ POSTS = [
     },
 
     {
+        "slug": "construction-company-websites",
+        "src": "b3d4c60f",
+        "ask": ("impresa di costruzioni", "Durazzo"),
+        "date": "2026-12-04",
+        "updated": "2026-12-04",
+        "topic": "Siti web",
+        "work": "toni-konstruksion",
+        "service": ("/web-design/", "Siti web"),
+
+        "title": "Un sito web per un'impresa di costruzioni",
+        "h1": "Un'impresa di costruzioni si sceglie dagli edifici che può mostrare.",
+        "summary": "Cosa deve mostrare il sito di un'impresa di costruzioni "
+                   "prima della prima telefonata: i progetti finiti con i loro "
+                   "numeri, l'officina e i documenti.",
+        "standfirst": "Un contratto per un edificio si firma dopo che il "
+                      "cliente ha visto cosa hai costruito prima. Il sito è "
+                      "il primo posto dove guarda.",
+        "description": "Cosa serve al sito di un'impresa di costruzioni: una "
+                       "pagina per progetto con superficie e acciaio, "
+                       "l'officina e le macchine, le certificazioni, e ogni "
+                       "lingua dei suoi clienti.",
+        "og_desc": "Una pagina per progetto, con i suoi numeri, vende più di "
+                   "qualsiasi slogan.",
+
+        "body": [
+            ("Ogni progetto ha la sua pagina", [
+                "<p>Una galleria di 50 foto dice che costruisci. Una pagina "
+                "per progetto dice cosa: che cos'era, dove, quanto è grande e "
+                "con che cosa è stato costruito. È la pagina che un cliente "
+                "inoltra al socio prima di chiamarti.</p>",
+                "<p>Per <a href=\"/work/toni-konstruksion/\">Toni "
+                "Konstruksion</a> sono state 8 pagine di progetto, ricavate "
+                "dal suo portfolio, ognuna con la superficie e, dove il "
+                "portfolio lo riporta, l'acciaio in tonnellate.</p>",
+            ]),
+            ("Mostra l'officina e le macchine", [
+                "<p>Un'impresa che produce il proprio acciaio, taglia la "
+                "propria lamiera o usa le proprie gru deve mostrarle. Chi "
+                "confronta 3 preventivi legge un'officina come il segno che "
+                "l'impresa controlla il proprio lavoro.</p>",
+                "<p>Il laser di Toni Konstruksion ha una pagina sua, fatta con "
+                "i video del titolare: 4 clip, 5 foto e le misure della "
+                "macchina. Prima era una riga in un elenco.</p>",
+            ]),
+            ("Metti i documenti dove il cliente guarda", [
+                "<p>Certificazioni, assicurazione, le norme che rispettano le "
+                "tue saldature o il tuo calcestruzzo. Un grande cliente le "
+                "chiede comunque, e un sito che le elenca con l'ente che le ha "
+                "rilasciate e la data risponde prima che la domanda "
+                "arrivi.</p>",
+                "<p>Collega la scansione di ogni certificato. Una fila di "
+                "loghi che nessuno può cliccare dimostra molto meno.</p>",
+            ]),
+            ("Scrivilo nella lingua dei tuoi clienti", [
+                "<p>Un capannone a Durazzo può essere pagato da un'azienda in "
+                "Italia, il cui responsabile legge e cerca in italiano. Le "
+                "pagine dei progetti devono esistere in italiano, scritte e "
+                "non passate in un traduttore.</p>",
+                "<p>Conta anche il profilo aziendale. Il sito di Toni "
+                "Konstruksion ne ha uno in PDF in ciascuna delle sue 3 lingue, "
+                "pronto da inviare dopo una prima telefonata.</p>",
+            ]),
+            ("Rendi facile il primo messaggio", [
+                "<p>Un modulo che chiede l'uso dell'edificio, la sua misura "
+                "indicativa e il comune ti dà abbastanza per richiamare con "
+                "una risposta vera. Un pulsante WhatsApp fa lo stesso per chi "
+                "preferisce scrivere che parlare.</p>",
+                "<p>Una pagina contatti con solo un indirizzo email perde "
+                "contro l'impresa che ha reso più facile scrivere.</p>",
+            ]),
+            ("Cos'altro può servire a un'impresa di costruzioni", [
+                "<p>Un <a href=\"/prices/\">catalogo</a> di quello che "
+                "costruisci e fornisci, impaginato con le tue foto. <a "
+                "href=\"/meta-ads/\">Meta ads</a> mirate ai comuni dove vuoi "
+                "il prossimo lavoro. La <a href=\"/seo/\">SEO</a>, perché "
+                "ogni pagina di progetto sia trovata da chi cerca quel tipo di "
+                "edificio.</p>",
+                "<p>E quando lavori, materiali e pagamenti superano il foglio "
+                "di calcolo, un <a href=\"/systems/\">software fatto per "
+                "loro</a> che apri in cantiere dal telefono.</p>",
+            ]),
+        ],
+        "payoff": "Mandaci il tuo sito, o i tuoi ultimi 3 progetti, e ti "
+                  "diciamo cosa un cliente può verificare oggi e cosa no.",
+        "faq": [
+            ("Di quante pagine di progetto abbiamo bisogno?",
+             "Parti dai 5 progetti di cui sei più orgoglioso, ognuno con i "
+             "suoi numeri, e aggiungine uno ogni volta che consegni un "
+             "edificio. Poche pagine vere battono una galleria di tutti i "
+             "lavori."),
+            ("Il sito ci serve in italiano?",
+             "Sì, se qualcuno dei tuoi clienti, soci o fornitori lavora "
+             "dall'Italia. Cercano in italiano, e una pagina che possono "
+             "inoltrare a un collega nella loro lingua ti risparmia una "
+             "riunione."),
+            ("Quanto costa un sito così?",
+             "Sta sul gradino per più pagine o lingue, da 800 €. <a "
+             "href=\"/prices/\">Il listino</a> dice cosa aggiunge ogni "
+             "gradino."),
+        ],
+        "related": [("/web-design/", "Siti web"),
+                    ("/seo/", "SEO e ricerca locale")],
+    },
+    {
+        "slug": "solar-panel-installers",
+        "src": "c022b357",
+        "ask": ("installatore di pannelli solari", "Durazzo"),
+        "date": "2026-12-04",
+        "updated": "2026-12-04",
+        "topic": "Siti web",
+        "work": None,
+        "service": ("/web-design/", "Siti web"),
+
+        "title": "Un sito web per installatori di pannelli solari",
+        "h1": "Il fotovoltaico si compra sui numeri. Mostra i tuoi, con una data.",
+        "summary": "Cosa serve al sito di un installatore fotovoltaico: "
+                   "impianti veri con la loro potenza, risparmi con una data, "
+                   "e una richiesta di preventivo che chiede la bolletta.",
+        "standfirst": "Un preventivo fotovoltaico è una promessa su anni di "
+                      "bollette. Il sito è dove il cliente decide se "
+                      "crederci.",
+        "description": "Siti per installatori fotovoltaici in Italia e "
+                       "Albania: impianti con i kilowatt, risparmi datati, un "
+                       "modulo che chiede la bolletta, e manuali tradotti.",
+        "og_desc": "Ogni numero sul sito di un installatore ha bisogno di una "
+                   "data e di una fonte, o sembra una promessa da venditore.",
+
+        "body": [
+            ("Mostra gli impianti, non i pannelli", [
+                "<p>Le foto di repertorio di pannelli su un tetto non "
+                "convincono nessuno, perché ogni installatore ha le stesse. "
+                "Una pagina per impianto convince: l'edificio, il comune, la "
+                "potenza in kilowatt, l'inverter e il mese "
+                "dell'allacciamento.</p>",
+                "<p>Chiedi a ogni proprietario se puoi nominare il comune e "
+                "fotografare il tetto. Quasi tutti dicono di sì, e una mappa "
+                "di impianti veri vicino al cliente è una prova che un "
+                "concorrente non può copiare.</p>",
+            ]),
+            ("Metti una data su ogni numero", [
+                "<p>Il risparmio dipende dalla tariffa, e le tariffe cambiano. "
+                "Un risparmio senza data diventa una promessa da venditore il "
+                "giorno in cui la tariffa si muove. Scrivi la tariffa che hai "
+                "usato, e il mese in cui l'hai controllata, accanto a ogni "
+                "cifra che pubblichi.</p>",
+                "<p>Abbiamo costruito calcolatori con questa regola per <a "
+                "href=\"/work/census-properties/\">Census Properties</a>, "
+                "dove ogni cifra porta la sua data o dice che non è "
+                "confermata. Una stima fotovoltaica si guadagna la fiducia "
+                "allo stesso modo.</p>",
+            ]),
+            ("Chiedi la bolletta, non solo un numero di telefono", [
+                "<p>Una richiesta di preventivo utile chiede l'ultima bolletta "
+                "della luce, il tipo di tetto, e se l'edificio è una casa o "
+                "un'azienda. Con questi, la prima telefonata parla di un "
+                "impianto vero e non di un depliant.</p>",
+                "<p>Su WhatsApp le stesse domande possono essere scritte nel "
+                "primo messaggio, come la richiesta di prenotazione di <a "
+                "href=\"/work/vila-flamuri/\">Vila Flamuri</a> scrive le date "
+                "e gli ospiti per i suoi visitatori.</p>",
+            ]),
+            ("Dai ai tetti delle aziende pagine loro", [
+                "<p>Il titolare di una fabbrica e il proprietario di una casa "
+                "fanno domande diverse. L'azienda vuole il rientro in anni, "
+                "la superficie di tetto che serve all'impianto e chi lo "
+                "mantiene. Quelle risposte meritano pagine proprie, separate "
+                "dalle case.</p>",
+            ]),
+            ("Consegna i manuali nella lingua del cliente", [
+                "<p>Inverter e batterie arrivano con manuali in inglese o in "
+                "un'altra lingua, di rado in quella del cliente. Chi può "
+                "leggere la garanzia e i codici di errore nella propria lingua "
+                "si ricorda di chi gliel'ha data.</p>",
+                "<p>Traduciamo manuali in italiano o in albanese mantenendo "
+                "l'impaginazione, a <a href=\"/prices/\">8 € a pagina</a>, e "
+                "in albanese ne abbiamo già portati più di 100.</p>",
+            ]),
+            ("Da dove arriva il resto del lavoro", [
+                "<p>Un catalogo dei pannelli, degli inverter e delle batterie "
+                "che installi, impaginato dalle schede tecniche dei produttori "
+                "e dalle tue foto. <a href=\"/meta-ads/\">Meta ads</a> nei mesi "
+                "in cui le bollette sono più alte. La <a href=\"/seo/\">SEO "
+                "ogni mese</a>, perché ogni comune in cui lavori merita una "
+                "pagina sua.</p>",
+                "<p>Quando gli impianti superano il quaderno, un <a "
+                "href=\"/systems/\">software che segue ogni lavoro</a> dal "
+                "preventivo al giorno dell'allacciamento.</p>",
+            ]),
+        ],
+        "payoff": "Mandaci il tuo sito e i comuni in cui installi, e ti "
+                  "diciamo in quali un cliente ti trova oggi.",
+        "faq": [
+            ("Un installatore deve pubblicare i prezzi?",
+             "Pubblica una forbice per taglia d'impianto, con la data e cosa "
+             "comprende: pannelli, inverter, struttura, installazione. Una "
+             "forbice con data aiuta più di un numero solo, e resta onesta "
+             "quando i prezzi dei componenti si muovono."),
+            ("Serve una pagina per ogni comune?",
+             "Solo per i comuni dove hai installato o vuoi farlo. Ogni pagina "
+             "ha bisogno di qualcosa di vero su quel comune: un impianto lì, "
+             "quanto ti sposti, chi risponde."),
+            ("Quanto costa il sito di un installatore?",
+             "Pagine di impianti in due o tre lingue lo mettono sul gradino da "
+             "800 €. <a href=\"/prices/\">Il listino</a> ha ogni gradino e "
+             "cosa aggiunge."),
+        ],
+        "related": [("/web-design/", "Siti web"),
+                    ("/seo/", "SEO e ricerca locale")],
+    },
+    {
         "slug": "seo-durres",
         "src": "4bece568",
         "date": "2026-08-22",

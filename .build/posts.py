@@ -4359,6 +4359,211 @@ POSTS = [
     },
 
     {
+        "slug": "construction-company-websites",
+        "ask": ("construction company", "Durres"),
+        "date": "2026-12-04",
+        "updated": "2026-12-04",
+        "topic": "Websites",
+        "work": "toni-konstruksion",
+        "service": ("/web-design/", "Websites"),
+
+        "title": "A website for a construction company",
+        "h1": "Buyers choose a construction firm by the buildings it can show them.",
+        "summary": "What a construction company's site has to show before the "
+                   "first call: finished projects with their figures, the "
+                   "workshop, and the papers.",
+        "standfirst": "A building contract is signed after the buyer has seen "
+                      "what you built before. The site is where most of them "
+                      "look first.",
+        "description": "What a construction company's website needs: a page "
+                       "per project with its area and steel, the workshop and "
+                       "machines, certificates, and every language its buyers "
+                       "read.",
+        "og_desc": "A page per project, with its figures, sells more than any "
+                   "slogan a builder can write.",
+
+        "body": [
+            ("Every project gets its own page", [
+                "<p>A gallery of 50 photographs says you build things. A page "
+                "per project says which things: what it was, where, how big, "
+                "and what it was built from. That is the page a buyer "
+                "forwards to a partner before anyone calls you.</p>",
+                "<p>For <a href=\"/work/toni-konstruksion/\">Toni "
+                "Konstruksion</a> that meant 8 project pages, built from its "
+                "own portfolio, each giving the floor area and, where the "
+                "portfolio has it, the steel in tonnes.</p>",
+            ]),
+            ("Show the workshop and the machines", [
+                "<p>A firm that makes its own steel, cuts its own sheet or "
+                "runs its own cranes should show them. A buyer comparing 3 "
+                "quotes reads a workshop as a sign that the firm controls its "
+                "own work.</p>",
+                "<p>Toni Konstruksion's laser has a page of its own, made from "
+                "the owner's footage: 4 clips, 5 photographs and the machine's "
+                "sizes. Before, it was one line in a list.</p>",
+            ]),
+            ("Put the papers where buyers look", [
+                "<p>Certificates, insurance, the standards your welding or "
+                "your concrete meets. A large client asks for them anyway, and "
+                "a site that lists each one with the body that issued it and "
+                "its date answers the question before it is asked.</p>",
+                "<p>Link a scan of each certificate. A row of logos nobody can "
+                "click proves much less.</p>",
+            ]),
+            ("Write it in your buyers' language", [
+                "<p>A warehouse in Durres may be paid for by a company in "
+                "Italy, whose manager reads and searches in Italian. The "
+                "project pages need to exist in Italian, written rather than "
+                "run through a translator.</p>",
+                "<p>The company profile counts here too. Toni Konstruksion's "
+                "site carries one as a PDF in each of its 3 languages, ready "
+                "to send after a first call.</p>",
+            ]),
+            ("Make the first message easy to send", [
+                "<p>A form that asks for the building's use, its rough size "
+                "and the town gives you enough to call back with a real "
+                "answer. A WhatsApp button does the same for the buyer who "
+                "would rather write than talk.</p>",
+                "<p>A contact page with only an email address loses to the "
+                "firm that made writing easier.</p>",
+            ]),
+            ("What else a construction firm can use", [
+                "<p>A <a href=\"/prices/\">catalogue</a> of what you build and "
+                "supply, laid out from your own photographs. <a "
+                "href=\"/meta-ads/\">Meta ads</a> aimed at the towns where you "
+                "want the next job. <a href=\"/seo/\">SEO</a>, so each project "
+                "page is found by people searching for that kind of "
+                "building.</p>",
+                "<p>And when the jobs, the materials and the payments outgrow a "
+                "spreadsheet, <a href=\"/systems/\">software made for them</a> "
+                "that you open on site from a phone.</p>",
+            ]),
+        ],
+        "payoff": "Send us your site, or your last 3 projects, and we will "
+                  "tell you what a buyer can check today and what they "
+                  "cannot.",
+        "faq": [
+            ("How many project pages do we need?",
+             "Start with the 5 you are proudest of, each with its figures, "
+             "and add one every time a building is handed over. A few real "
+             "pages beat a gallery of every job."),
+            ("Do we need the site in Italian?",
+             "Yes, if any of your buyers, partners or suppliers work from "
+             "Italy. They search in Italian, and a page they can forward to a "
+             "colleague in their own language saves you a meeting."),
+            ("What does a site like this cost?",
+             "It sits on the step for more pages or languages, from €800. <a "
+             "href=\"/prices/\">The price list</a> says what each step "
+             "adds."),
+        ],
+        "related": [("/web-design/", "Websites"),
+                    ("/seo/", "SEO and local search")],
+    },
+    {
+        "slug": "solar-panel-installers",
+        "ask": ("solar panel installer", "Durres"),
+        "date": "2026-12-04",
+        "updated": "2026-12-04",
+        "topic": "Websites",
+        "work": None,
+        "service": ("/web-design/", "Websites"),
+
+        "title": "A website for solar panel installers",
+        "h1": "People buy solar on the numbers. Show yours, and date them.",
+        "summary": "What a solar installer's site needs: real installations "
+                   "with their size, savings that carry a date, and a quote "
+                   "request that asks for the bill.",
+        "standfirst": "A solar quote is a promise about years of electricity "
+                      "bills. The site is where the buyer decides whether to "
+                      "believe it.",
+        "description": "Solar installer websites in Albania and Italy: "
+                       "installations with their kilowatts, dated savings, a "
+                       "quote form that asks for the bill, and manuals in "
+                       "Albanian.",
+        "og_desc": "Every number on a solar site needs a date and a source, or "
+                   "it reads as a sales pitch.",
+
+        "body": [
+            ("Show installations, not panels", [
+                "<p>Stock photographs of panels on a roof persuade nobody, "
+                "because every installer has the same ones. A page per "
+                "installation does: the building, the town, the size in "
+                "kilowatts, the inverter, and the month it was switched "
+                "on.</p>",
+                "<p>Ask each owner whether you may name the town and "
+                "photograph the roof. Most say yes, and a map of real "
+                "installations near the buyer is proof a competitor cannot "
+                "copy.</p>",
+            ]),
+            ("Put a date on every number", [
+                "<p>Savings depend on the tariff, and tariffs change. A saving "
+                "with no date turns into a sales pitch the day the tariff "
+                "moves. Write the tariff you used, and the month you checked "
+                "it, beside every figure you publish.</p>",
+                "<p>We built calculators on this rule for <a "
+                "href=\"/work/census-properties/\">Census Properties</a>, "
+                "where each figure carries its date or says it is "
+                "unconfirmed. A solar estimate earns trust the same way.</p>",
+            ]),
+            ("Ask for the bill, not only a phone number", [
+                "<p>A useful quote request asks for the last electricity bill, "
+                "the kind of roof, and whether the building is a home or a "
+                "business. With those, the first call is about a real system "
+                "instead of a brochure.</p>",
+                "<p>On WhatsApp the same questions can be written into the "
+                "first message, the way <a href=\"/work/vila-flamuri/\">Vila "
+                "Flamuri</a>'s booking request writes the dates and guests "
+                "for its visitors.</p>",
+            ]),
+            ("Give business roofs their own pages", [
+                "<p>A factory owner and a homeowner ask different questions. "
+                "The business wants the payback in years, the roof area the "
+                "system needs and who maintains it. Those answers belong on "
+                "pages of their own, apart from the homes.</p>",
+            ]),
+            ("Hand over the manuals in Albanian", [
+                "<p>Inverters and batteries arrive with manuals in English or "
+                "another language, rarely in Albanian. A buyer who can read "
+                "the warranty and the error codes in their own language "
+                "remembers who gave them that.</p>",
+                "<p>We put manuals into Albanian with the layout kept, at <a "
+                "href=\"/prices/\">€8 a page</a>, and have done it for more "
+                "than 100 technical manuals so far.</p>",
+            ]),
+            ("Where the rest of the work comes from", [
+                "<p>A catalogue of the panels, inverters and batteries you "
+                "install, laid out from the makers' datasheets and your own "
+                "photographs. <a href=\"/meta-ads/\">Meta ads</a> in the "
+                "months when the bills are highest. <a href=\"/seo/\">SEO by "
+                "the month</a>, because each town you work in deserves a page "
+                "of its own.</p>",
+                "<p>When the installations outgrow the notebook, <a "
+                "href=\"/systems/\">software that follows each job</a> from "
+                "the quote to the day it is switched on.</p>",
+            ]),
+        ],
+        "payoff": "Send us your site and the towns you install in, and we "
+                  "will tell you in which of them a buyer can find you "
+                  "today.",
+        "faq": [
+            ("Should a solar installer publish prices?",
+             "Publish a range per system size, with its date and what it "
+             "includes: panels, inverter, mounting, installation. A dated "
+             "range helps more than a single number, and it stays honest when "
+             "equipment prices move."),
+            ("Do we need a page for every town?",
+             "Only for the towns where you have installed or want to. Each "
+             "page needs something true about that town: an installation "
+             "there, how far you travel, who answers."),
+            ("What does an installer's site cost?",
+             "Installation pages in two or three languages put it on the step "
+             "from €800. <a href=\"/prices/\">The price list</a> has every "
+             "step and what it adds."),
+        ],
+        "related": [("/web-design/", "Websites"),
+                    ("/seo/", "SEO and local search")],
+    },
+    {
         "slug": "seo-durres",
         "date": "2026-08-22",
         "updated": "2026-08-22",
@@ -7570,6 +7775,8 @@ INDUSTRY = {
     # landlord and a lawyer each have a page here and none of them could find
     # it by filtering for his own trade.
     "builders-and-contractors",
+    "construction-company-websites",
+    "solar-panel-installers",
     "gyms-and-fitness-studios",
     "holiday-apartments",
     "lawyers-and-notaries",

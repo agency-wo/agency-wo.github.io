@@ -394,6 +394,8 @@ A website for an estate agency in Albania
 A website for holiday apartments in Durres
 What a product catalogue needs before print
 What a small business logo has to do
+A website for a construction company
+A website for solar panel installers
 Also
 SEO and local search
 Custom software
@@ -890,6 +892,8 @@ Toni Konstruksion, tonikonstruksion.al
 What we did
 Websites
 SEO and local search
+Written about this
+A website for a construction company
 Next
 Iglisi Watch
 All the work
@@ -1081,7 +1085,15 @@ AI search for hotels in Durres
 14 August 2026 Your trade
 Search is a smaller front door for hotels than it was, and somebody else is charging you for the guests who use theirs.
 Read it
-Websites 24
+Websites 26
+A website for solar panel installers
+4 December 2026 Your trade
+What a solar installer's site needs: real installations with their size, savings that carry a date, and a quote request that asks for the bill.
+Read it
+A website for a construction company
+4 December 2026 Your trade
+What a construction company's site has to show before the first call: finished projects with their figures, the workshop, and the papers.
+Read it
 What a small business logo has to do
 31 October 2026
 The first test a logo meets is the smallest one: the tab in a browser.
@@ -3392,6 +3404,117 @@ Read next
 SEO for heating engineers in Durres
 Add us as a preferred source on Google
 
+## A website for solar panel installers
+https://minarankstudio.com/blog/solar-panel-installers/
+
+People buy solar on the numbers. Show yours, and date them.
+A solar quote is a promise about years of electricity bills. The site is where the buyer decides whether to believe it.
+By minarank studio - 4 December 2026
+Show installations, not panels
+Stock photographs of panels on a roof persuade nobody, because every installer has the same ones. A page per installation does: the building, the town, the size in kilowatts, the inverter, and the month it was switched on.
+Ask each owner whether you may name the town and photograph the roof. Most say yes, and a map of real installations near the buyer is proof a competitor cannot copy.
+Put a date on every number
+Savings depend on the tariff, and tariffs change. A saving with no date turns into a sales pitch the day the tariff moves. Write the tariff you used, and the month you checked it, beside every figure you publish.
+We built calculators on this rule for Census Properties, where each figure carries its date or says it is unconfirmed. A solar estimate earns trust the same way.
+Ask for the bill, not only a phone number
+A useful quote request asks for the last electricity bill, the kind of roof, and whether the building is a home or a business. With those, the first call is about a real system instead of a brochure.
+On WhatsApp the same questions can be written into the first message, the way Vila Flamuri's booking request writes the dates and guests for its visitors.
+Give business roofs their own pages
+A factory owner and a homeowner ask different questions. The business wants the payback in years, the roof area the system needs and who maintains it. Those answers belong on pages of their own, apart from the homes.
+Hand over the manuals in Albanian
+Inverters and batteries arrive with manuals in English or another language, rarely in Albanian. A buyer who can read the warranty and the error codes in their own language remembers who gave them that.
+We put manuals into Albanian with the layout kept, at €8 a page, and have done it for more than 100 technical manuals so far.
+Where the rest of the work comes from
+A catalogue of the panels, inverters and batteries you install, laid out from the makers' datasheets and your own photographs. Meta ads in the months when the bills are highest. SEO by the month, because each town you work in deserves a page of its own.
+When the installations outgrow the notebook, software that follows each job from the quote to the day it is switched on.
+Questions worth asking
+Should a solar installer publish prices?
+Publish a range per system size, with its date and what it includes: panels, inverter, mounting, installation. A dated range helps more than a single number, and it stays honest when equipment prices move.
+Do we need a page for every town?
+Only for the towns where you have installed or want to. Each page needs something true about that town: an installation there, how far you travel, who answers.
+What does an installer's site cost?
+Installation pages in two or three languages put it on the step from €800. The price list has every step and what it adds.
+Is your business in the answer?
+Ask now. Each link opens with the question asked.
+What you sell
+Your town
+Ask ChatGPT
+Ask Perplexity
+Ask Google
+See the map
+Not named? The free audit shows why.
+Send us your site and the towns you install in, and we will tell you in which of them a buyer can find you today.
+Get a free audit.
+Updated 4 December 2026
+The service
+Websites
+Also
+Who owns your website?
+New website, or fix the one I have?
+A website for a lingerie shop
+Websites
+SEO and local search
+Read next
+A website for a construction company
+Add us as a preferred source on Google
+
+## A website for a construction company
+https://minarankstudio.com/blog/construction-company-websites/
+
+Buyers choose a construction firm by the buildings it can show them.
+A building contract is signed after the buyer has seen what you built before. The site is where most of them look first.
+By minarank studio - 4 December 2026
+Every project gets its own page
+A gallery of 50 photographs says you build things. A page per project says which things: what it was, where, how big, and what it was built from. That is the page a buyer forwards to a partner before anyone calls you.
+For Toni Konstruksion that meant 8 project pages, built from its own portfolio, each giving the floor area and, where the portfolio has it, the steel in tonnes.
+Show the workshop and the machines
+A firm that makes its own steel, cuts its own sheet or runs its own cranes should show them. A buyer comparing 3 quotes reads a workshop as a sign that the firm controls its own work.
+Toni Konstruksion's laser has a page of its own, made from the owner's footage: 4 clips, 5 photographs and the machine's sizes. Before, it was one line in a list.
+Put the papers where buyers look
+Certificates, insurance, the standards your welding or your concrete meets. A large client asks for them anyway, and a site that lists each one with the body that issued it and its date answers the question before it is asked.
+Link a scan of each certificate. A row of logos nobody can click proves much less.
+Write it in your buyers' language
+A warehouse in Durres may be paid for by a company in Italy, whose manager reads and searches in Italian. The project pages need to exist in Italian, written rather than run through a translator.
+The company profile counts here too. Toni Konstruksion's site carries one as a PDF in each of its 3 languages, ready to send after a first call.
+Make the first message easy to send
+A form that asks for the building's use, its rough size and the town gives you enough to call back with a real answer. A WhatsApp button does the same for the buyer who would rather write than talk.
+A contact page with only an email address loses to the firm that made writing easier.
+What else a construction firm can use
+A catalogue of what you build and supply, laid out from your own photographs. Meta ads aimed at the towns where you want the next job. SEO, so each project page is found by people searching for that kind of building.
+And when the jobs, the materials and the payments outgrow a spreadsheet, software made for them that you open on site from a phone.
+Questions worth asking
+How many project pages do we need?
+Start with the 5 you are proudest of, each with its figures, and add one every time a building is handed over. A few real pages beat a gallery of every job.
+Do we need the site in Italian?
+Yes, if any of your buyers, partners or suppliers work from Italy. They search in Italian, and a page they can forward to a colleague in their own language saves you a meeting.
+What does a site like this cost?
+It sits on the step for more pages or languages, from €800. The price list says what each step adds.
+Is your business in the answer?
+Ask now. Each link opens with the question asked.
+What you sell
+Your town
+Ask ChatGPT
+Ask Perplexity
+Ask Google
+See the map
+Not named? The free audit shows why.
+Send us your site, or your last 3 projects, and we will tell you what a buyer can check today and what they cannot.
+Get a free audit.
+Updated 4 December 2026
+The service
+Websites
+The business in this post
+Toni Konstruksion
+Also
+What an Italian website must show
+An agency or a freelancer?
+A website for a salon in Durres
+Websites
+SEO and local search
+Read next
+What happens to your ABAP code after SAP ECC
+Add us as a preferred source on Google
+
 ## What a small business logo has to do
 https://minarankstudio.com/blog/what-a-small-business-logo-has-to-do/
 
@@ -3421,8 +3544,8 @@ The business in this post
 Vila Flamuri
 Also
 Web design in Milan
-An agency or a freelancer?
-A website for a lingerie shop
+WordPress or a site built for you
+A website for a boutique in Durres
 Websites
 SEO and local search
 Prices for 2027
@@ -3455,8 +3578,8 @@ The service
 Websites
 Also
 What to write on your website
-WordPress or a site built for you
-A website for a salon in Durres
+What a website costs in Albania in 2027
+A website for a dental clinic in Durres
 Websites
 Custom software
 Prices for 2027
@@ -3516,8 +3639,8 @@ The business in this post
 Vila Flamuri
 Also
 The website mistakes we see most often
-What a website costs in Albania in 2027
-A website for a boutique in Durres
+A website, or just Instagram?
+A website in Albanian, Italian and English
 Websites
 SEO and local search
 Read next
@@ -3566,8 +3689,8 @@ The business in this post
 Census Properties
 Also
 How to sell online in Albania
-A website, or just Instagram?
-A website for a dental clinic in Durres
+Web design in Tirana
+A website you update yourself from a phone
 Websites
 SEO and local search
 Read next
@@ -3618,8 +3741,8 @@ The business in this post
 Iglisi Watch
 Also
 How to choose a web designer
-Web design in Tirana
-A website in Albanian, Italian and English
+Web design in Durres
+A website for solar panel installers
 Websites
 Studio
 A free audit
@@ -3664,8 +3787,8 @@ The service
 Websites
 Also
 New website, or fix the one I have?
-Web design in Durres
-A website you update yourself from a phone
+A website for a lingerie shop
+A website for a construction company
 Websites
 A free audit
 Read next
@@ -3707,7 +3830,7 @@ The service
 Websites
 Also
 An agency or a freelancer?
-A website for a lingerie shop
+A website for a salon in Durres
 What a small business logo has to do
 Websites
 SEO in Milan
@@ -3756,7 +3879,7 @@ The service
 Websites
 Also
 WordPress or a site built for you
-A website for a salon in Durres
+A website for a boutique in Durres
 What a product catalogue needs before print
 Websites
 SEO and local search
@@ -3805,7 +3928,7 @@ The service
 Websites
 Also
 What a website costs in Albania in 2027
-A website for a boutique in Durres
+A website for a dental clinic in Durres
 A website for holiday apartments in Durres
 Websites
 SEO and local search
@@ -3852,7 +3975,7 @@ The service
 Websites
 Also
 A website, or just Instagram?
-A website for a dental clinic in Durres
+A website in Albanian, Italian and English
 A website for an estate agency in Albania
 Websites
 Custom software
@@ -3900,7 +4023,7 @@ The service
 Websites
 Also
 Web design in Tirana
-A website in Albanian, Italian and English
+A website you update yourself from a phone
 Who owns your website?
 Websites
 Custom software
@@ -3951,7 +4074,7 @@ The service
 Websites
 Also
 Web design in Durres
-A website you update yourself from a phone
+A website for solar panel installers
 What an Italian website must show
 Websites
 SEO and local search
@@ -4002,7 +4125,7 @@ The service
 Websites
 Also
 A website for a lingerie shop
-What a small business logo has to do
+A website for a construction company
 What to write on your website
 Websites
 SEO and local search
@@ -4053,7 +4176,7 @@ The service
 Websites
 Also
 A website for a salon in Durres
-What a product catalogue needs before print
+What a small business logo has to do
 What to write on your website
 Websites
 Custom software
@@ -4102,7 +4225,7 @@ The service
 Websites
 Also
 A website for a boutique in Durres
-A website for holiday apartments in Durres
+What a product catalogue needs before print
 The website mistakes we see most often
 Websites
 SEO and local search
@@ -4154,7 +4277,7 @@ The service
 Websites
 Also
 A website for a dental clinic in Durres
-A website for an estate agency in Albania
+A website for holiday apartments in Durres
 How to sell online in Albania
 Websites
 Meta ads
@@ -4198,7 +4321,7 @@ The service
 Websites
 Also
 A website in Albanian, Italian and English
-Who owns your website?
+A website for an estate agency in Albania
 How to choose a web designer
 Websites
 SEO and local search
@@ -4244,7 +4367,7 @@ The business in this post
 Iglisi Watch
 Also
 A website you update yourself from a phone
-What an Italian website must show
+Who owns your website?
 New website, or fix the one I have?
 Websites
 SEO and local search
@@ -4299,8 +4422,8 @@ Websites
 The business in this post
 Intimo Bruna
 Also
-What a small business logo has to do
-Web design in Milan
+A website for solar panel installers
+What an Italian website must show
 An agency or a freelancer?
 Websites
 Meta ads
@@ -4354,8 +4477,8 @@ Updated 4 December 2026
 The service
 Websites
 Also
-What a product catalogue needs before print
-What to write on your website
+A website for a construction company
+Web design in Milan
 WordPress or a site built for you
 Websites
 SEO and local search
@@ -4411,8 +4534,8 @@ Websites
 The business in this post
 Victoria Boutique
 Also
-A website for holiday apartments in Durres
-The website mistakes we see most often
+What a small business logo has to do
+What to write on your website
 What a website costs in Albania in 2027
 Websites
 SEO and local search
@@ -4467,8 +4590,8 @@ Updated 4 December 2026
 The service
 Websites
 Also
-A website for an estate agency in Albania
-How to sell online in Albania
+What a product catalogue needs before print
+The website mistakes we see most often
 A website, or just Instagram?
 Websites
 SEO and local search
@@ -4503,8 +4626,8 @@ Websites
 The business in this post
 Iglisi Watch
 Also
-Who owns your website?
-How to choose a web designer
+A website for holiday apartments in Durres
+How to sell online in Albania
 Web design in Tirana
 Websites
 Custom software
@@ -4537,13 +4660,13 @@ Websites
 The business in this post
 Victoria Boutique
 Also
-What an Italian website must show
-New website, or fix the one I have?
+A website for an estate agency in Albania
+How to choose a web designer
 Web design in Durres
 Websites
 Custom software
 Read next
-What happens to your ABAP code after SAP ECC
+A website for solar panel installers
 Add us as a preferred source on Google
 
 ## What Instagram ads cost in Italy

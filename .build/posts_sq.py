@@ -4412,6 +4412,212 @@ POSTS = [
     },
 
     {
+        "slug": "construction-company-websites",
+        "src": "b3d4c60f",
+        "ask": ("kompani ndërtimi", "Durrës"),
+        "date": "2026-12-04",
+        "updated": "2026-12-04",
+        "topic": "Faqe interneti",
+        "work": "toni-konstruksion",
+        "service": ("/web-design/", "Faqe interneti"),
+
+        "title": "Faqe interneti për një kompani ndërtimi",
+        "h1": "Një kompani ndërtimi zgjidhet nga ndërtesat që mund të tregojë.",
+        "summary": "Çfarë duhet të tregojë faqja e një kompanie ndërtimi para "
+                   "telefonatës së parë: projektet e mbaruara me shifrat e "
+                   "tyre, punishtja dhe dokumentet.",
+        "standfirst": "Një kontratë ndërtimi firmoset pasi klienti ka parë "
+                      "çfarë ke ndërtuar më parë. Faqja është vendi i parë ku "
+                      "shikon.",
+        "description": "Çfarë i duhet faqes së një kompanie ndërtimi: një "
+                       "nënfaqe për çdo projekt me sipërfaqen dhe çelikun, "
+                       "punishtja dhe makineritë, certifikatat, dhe çdo gjuhë "
+                       "që lexojnë klientët.",
+        "og_desc": "Një nënfaqe për çdo projekt, me shifrat e saj, shet më "
+                   "shumë se çdo slogan.",
+
+        "body": [
+            ("Çdo projekt ka nënfaqen e vet", [
+                "<p>Një galeri me 50 foto thotë që ndërton. Një nënfaqe për "
+                "çdo projekt thotë çfarë: çfarë ishte, ku, sa e madhe dhe me "
+                "çfarë u ndërtua. Është faqja që klienti ia dërgon ortakut "
+                "para se të të telefonojë.</p>",
+                "<p>Për <a href=\"/work/toni-konstruksion/\">Toni "
+                "Konstruksion</a> kjo do të thoshte 8 nënfaqe projektesh, të "
+                "ndërtuara nga portofoli i vet, secila me sipërfaqen dhe, aty "
+                "ku portofoli e jep, çelikun në ton.</p>",
+            ]),
+            ("Trego punishten dhe makineritë", [
+                "<p>Një kompani që prodhon çelikun e vet, pret llamarinën e "
+                "vet ose ka vinçat e vet duhet t'i tregojë. Kush krahason 3 "
+                "oferta e lexon punishten si shenjë që kompania e kontrollon "
+                "punën e vet.</p>",
+                "<p>Lazeri i Toni Konstruksion ka nënfaqen e vet, të bërë me "
+                "videot e pronarit: 4 klipe, 5 foto dhe përmasat e makinës. "
+                "Më parë ishte një rresht në një listë.</p>",
+            ]),
+            ("Vendos dokumentet aty ku shikon klienti", [
+                "<p>Certifikatat, sigurimi, standardet që plotësojnë saldimet "
+                "ose betoni yt. Një klient i madh i kërkon gjithsesi, dhe një "
+                "faqe që i rendit me institucionin që i lëshoi dhe datën i "
+                "përgjigjet pyetjes para se të bëhet.</p>",
+                "<p>Lidh skanimin e çdo certifikate. Një rresht logosh ku nuk "
+                "klikon dot askush provon shumë më pak.</p>",
+            ]),
+            ("Shkruaje në gjuhën e klientëve të tu", [
+                "<p>Një magazinë në Durrës mund të paguhet nga një kompani në "
+                "Itali, menaxheri i së cilës lexon dhe kërkon në italisht. "
+                "Nënfaqet e projekteve duhet të ekzistojnë në italisht, të "
+                "shkruara e jo të kaluara në përkthyes automatik.</p>",
+                "<p>Profili i kompanisë ka rëndësi edhe këtu. Faqja e Toni "
+                "Konstruksion ka një të tillë në PDF në secilën nga 3 gjuhët e "
+                "saj, gati për t'u dërguar pas telefonatës së parë.</p>",
+            ]),
+            ("Bëje të lehtë mesazhin e parë", [
+                "<p>Një formular që pyet për përdorimin e ndërtesës, madhësinë "
+                "e përafërt dhe qytetin të jep mjaftueshëm për të telefonuar "
+                "me një përgjigje të vërtetë. Një buton WhatsApp bën të "
+                "njëjtën gjë për klientin që preferon të shkruajë sesa të "
+                "flasë.</p>",
+                "<p>Një faqe kontakti vetëm me një adresë email humbet ndaj "
+                "kompanisë që e bëri më të lehtë shkrimin.</p>",
+            ]),
+            ("Çfarë tjetër i duhet një kompanie ndërtimi", [
+                "<p>Një <a href=\"/prices/\">katalog</a> i asaj që ndërton dhe "
+                "furnizon, i faqosur me fotot e tua. <a "
+                "href=\"/meta-ads/\">Meta ads</a> drejt qyteteve ku do punën e "
+                "radhës. <a href=\"/seo/\">SEO</a>, që çdo nënfaqe projekti "
+                "të gjendet nga kush kërkon atë lloj ndërtese.</p>",
+                "<p>Dhe kur punët, materialet dhe pagesat e kalojnë tabelën "
+                "Excel, një <a href=\"/systems/\">software i bërë për to</a> "
+                "që e hap në kantier nga telefoni.</p>",
+            ]),
+        ],
+        "payoff": "Na dërgo faqen tënde, ose 3 projektet e fundit, dhe të "
+                  "themi çfarë mund të verifikojë sot një klient dhe çfarë "
+                  "jo.",
+        "faq": [
+            ("Sa nënfaqe projektesh na duhen?",
+             "Nis me 5 projektet për të cilat je më krenar, secili me shifrat "
+             "e veta, dhe shto një sa herë dorëzon një ndërtesë. Pak nënfaqe "
+             "të vërteta mundin një galeri me çdo punë."),
+            ("Na duhet faqja në italisht?",
+             "Po, nëse ndonjë nga klientët, ortakët ose furnitorët e tu punon "
+             "nga Italia. Kërkojnë në italisht, dhe një faqe që mund t'ia "
+             "dërgojnë një kolegu në gjuhën e tyre të kursen një takim."),
+            ("Sa kushton një faqe e tillë?",
+             "Qëndron te shkalla për më shumë faqe ose gjuhë, nga 800 €. <a "
+             "href=\"/prices/\">Lista e çmimeve</a> thotë çfarë shton çdo "
+             "shkallë."),
+        ],
+        "related": [("/web-design/", "Faqe interneti"),
+                    ("/seo/", "SEO dhe kërkim lokal")],
+    },
+    {
+        "slug": "solar-panel-installers",
+        "src": "c022b357",
+        "ask": ("instalues panelesh diellore", "Durrës"),
+        "date": "2026-12-04",
+        "updated": "2026-12-04",
+        "topic": "Faqe interneti",
+        "work": None,
+        "service": ("/web-design/", "Faqe interneti"),
+
+        "title": "Faqe interneti për instaluesit e paneleve diellore",
+        "h1": "Panelet diellore blihen me shifra. Trego të tuat, me datë.",
+        "summary": "Çfarë i duhet faqes së një instaluesi panelesh: instalime "
+                   "të vërteta me fuqinë e tyre, kursime me datë, dhe një "
+                   "kërkesë oferte që pyet për faturën.",
+        "standfirst": "Një ofertë për panele diellore është një premtim për "
+                      "vite faturash drite. Faqja është vendi ku klienti "
+                      "vendos nëse i beson.",
+        "description": "Faqe për instalues panelesh diellore në Shqipëri dhe "
+                       "Itali: instalime me kilovatët, kursime me datë, "
+                       "formular që kërkon faturën, dhe manuale në shqip.",
+        "og_desc": "Çdo shifër në faqen e një instaluesi panelesh do datë dhe "
+                   "burim, përndryshe duket si premtim shitësi.",
+
+        "body": [
+            ("Trego instalimet, jo panelet", [
+                "<p>Fotot e gatshme të paneleve mbi një çati nuk bindin "
+                "askënd, sepse çdo instalues ka të njëjtat. Një nënfaqe për "
+                "çdo instalim bind: ndërtesa, qyteti, fuqia në kilovat, "
+                "invertori dhe muaji kur u ndez.</p>",
+                "<p>Pyet çdo pronar nëse mund ta përmendësh qytetin dhe ta "
+                "fotografosh çatinë. Shumica thonë po, dhe një hartë me "
+                "instalime të vërteta pranë klientit është provë që një "
+                "konkurrent nuk e kopjon dot.</p>",
+            ]),
+            ("Vendos një datë mbi çdo shifër", [
+                "<p>Kursimi varet nga tarifa, dhe tarifat ndryshojnë. Një "
+                "kursim pa datë kthehet në premtim shitësi ditën që lëviz "
+                "tarifa. Shkruaj tarifën që përdore, dhe muajin kur e "
+                "kontrollove, pranë çdo shifre që publikon.</p>",
+                "<p>Kemi ndërtuar kalkulatorë me këtë rregull për <a "
+                "href=\"/work/census-properties/\">Census Properties</a>, ku "
+                "çdo shifër ka datën e vet ose thotë që nuk është e "
+                "konfirmuar. Një vlerësim për panele fiton besim në të "
+                "njëjtën mënyrë.</p>",
+            ]),
+            ("Kërko faturën, jo vetëm një numër telefoni", [
+                "<p>Një kërkesë oferte e dobishme pyet për faturën e fundit të "
+                "dritave, llojin e çatisë, dhe nëse ndërtesa është shtëpi apo "
+                "biznes. Me to, telefonata e parë flet për një sistem të "
+                "vërtetë e jo për një broshurë.</p>",
+                "<p>Në WhatsApp të njëjtat pyetje mund të shkruhen në mesazhin "
+                "e parë, ashtu si kërkesa për rezervim e <a "
+                "href=\"/work/vila-flamuri/\">Vila Flamuri</a> shkruan datat "
+                "dhe mysafirët për vizitorët e saj.</p>",
+            ]),
+            ("Jepu çative të bizneseve nënfaqe më vete", [
+                "<p>Pronari i një fabrike dhe pronari i një shtëpie bëjnë "
+                "pyetje të ndryshme. Biznesi do kthimin e investimit në vite, "
+                "sipërfaqen e çatisë që i duhet sistemit dhe kush e "
+                "mirëmban. Ato përgjigje meritojnë nënfaqe të veta, larg "
+                "shtëpive.</p>",
+            ]),
+            ("Dorëzo manualet në shqip", [
+                "<p>Invertorët dhe bateritë vijnë me manuale në anglisht ose "
+                "në një gjuhë tjetër, rrallë në shqip. Klienti që lexon "
+                "garancinë dhe kodet e gabimeve në gjuhën e vet e mban mend "
+                "kush ia dha.</p>",
+                "<p>I kthejmë manualet në shqip duke ruajtur faqosjen, me <a "
+                "href=\"/prices/\">8 € faqja</a>, dhe e kemi bërë për më "
+                "shumë se 100 manuale teknike deri tani.</p>",
+            ]),
+            ("Nga vjen pjesa tjetër e punës", [
+                "<p>Një katalog i paneleve, invertorëve dhe baterive që "
+                "instalon, i faqosur nga fletët teknike të prodhuesve dhe "
+                "fotot e tua. <a href=\"/meta-ads/\">Meta ads</a> në muajt kur "
+                "faturat janë më të larta. <a href=\"/seo/\">SEO çdo "
+                "muaj</a>, sepse çdo qytet ku punon meriton nënfaqen e "
+                "vet.</p>",
+                "<p>Kur instalimet e kalojnë fletoren, një <a "
+                "href=\"/systems/\">software që ndjek çdo punë</a> nga oferta "
+                "deri ditën kur ndizet sistemi.</p>",
+            ]),
+        ],
+        "payoff": "Na dërgo faqen tënde dhe qytetet ku instalon, dhe të themi "
+                  "në cilat prej tyre të gjen sot një klient.",
+        "faq": [
+            ("A duhet të publikojë çmime një instalues?",
+             "Publiko një interval për çdo madhësi sistemi, me datën dhe "
+             "çfarë përfshin: panelet, invertorin, strukturën, instalimin. Një "
+             "interval me datë ndihmon më shumë se një numër i vetëm, dhe "
+             "mbetet i ndershëm kur lëvizin çmimet e pajisjeve."),
+            ("Na duhet një nënfaqe për çdo qytet?",
+             "Vetëm për qytetet ku ke instaluar ose do të instalosh. Çdo "
+             "nënfaqe do diçka të vërtetë për atë qytet: një instalim atje, "
+             "sa larg udhëton, kush përgjigjet."),
+            ("Sa kushton faqja e një instaluesi?",
+             "Nënfaqe instalimesh në dy ose tri gjuhë e vendosin te shkalla "
+             "nga 800 €. <a href=\"/prices/\">Lista e çmimeve</a> ka çdo "
+             "shkallë dhe çfarë shton."),
+        ],
+        "related": [("/web-design/", "Faqe interneti"),
+                    ("/seo/", "SEO dhe kërkim lokal")],
+    },
+    {
         "slug": "seo-durres",
         "src": "4bece568",
         "date": "2026-08-22",
