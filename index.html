@@ -34,7 +34,7 @@
   <link rel="preload" href="/assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/tokens.css?v=96ddd9bd">
   <link rel="stylesheet" href="/css/fonts.css?v=be58daa6">
-  <link rel="stylesheet" href="/css/main.css?v=d5445fef">
+  <link rel="stylesheet" href="/css/main.css?v=f59cebde">
 
 
   <script type="application/ld+json">
@@ -560,7 +560,14 @@
             </ul>
             <p class="stat-note">Three months, 2 June to 30 August 2026. Search
             Console reports clicks, which is not the same as people.</p>
-            <figure class="chart-fig" data-reveal>
+            <!-- The drawn chart and the real screenshot side by side (the user,
+                 2026-12-04: "the stuff you have drawn with the brand colors, that
+                 takes half the screen, and on the other half a mini version of the
+                 actual screenshot, and then the text below"). The screenshot is
+                 there as proof that the chart is real, so it is small and opens
+                 full size; until then it ran 1152px wide on its own band. -->
+            <div class="proof-pair">
+              <figure class="chart-fig" data-reveal>
             <svg class="chart chart-wide" viewBox="0 0 1240 300" aria-hidden="true" focusable="false">
               <path class="chart-grid" d="M60 248.0 H1120"/>
               <text class="chart-ax" x="48" y="254.0" text-anchor="end">0</text>
@@ -601,7 +608,20 @@
               <text class="chart-ax" x="774.6" y="710" text-anchor="middle">1 Aug</text>
               <text class="chart-ax" x="1120.0" y="710" text-anchor="end">30 Aug</text>
             </svg>
-            </figure>
+              </figure>
+              <figure class="gsc-mini" data-reveal>
+                <a href="/assets/proof/watch-al-3-months.webp?v=8a8a16ff">
+                  <img src="/assets/proof/watch-al-3-months-720.webp?v=6ce628ae" width="1440" height="571"
+                    srcset="/assets/proof/watch-al-3-months-720.webp?v=6ce628ae 720w, /assets/proof/watch-al-3-months.webp?v=8a8a16ff 1440w"
+                    sizes="(min-width: 1280px) 560px, (min-width: 721px) 45vw, 46vw"
+                    alt="Google Search Console for watch.al. Clicks and impressions both start
+              near zero in early June 2026 and climb through August."
+                    loading="lazy" decoding="async">
+                </a>
+                <figcaption>The purple line is how often the shop came up in Google. The
+              blue line is how many people clicked.</figcaption>
+              </figure>
+            </div>
           </div>
         </div>
       </div>
@@ -609,17 +629,6 @@
       <div class="zone">
         <div class="wrap">
           <div class="proof-body">
-            <figure class="gsc" data-reveal>
-              <img src="/assets/proof/watch-al-3-months.webp?v=8a8a16ff" width="1440" height="571"
-                srcset="/assets/proof/watch-al-3-months-720.webp?v=6ce628ae 720w, /assets/proof/watch-al-3-months.webp?v=8a8a16ff 1440w"
-                sizes="(min-width: 1280px) 1152px, 90vw"
-                alt="Google Search Console for watch.al. Clicks and impressions both start
-              near zero in early June 2026 and climb through August."
-                loading="lazy" decoding="async">
-              <figcaption>The purple line is how often the shop came up in Google. The
-              blue line is how many people clicked.</figcaption>
-            </figure>
-
             <p>Ads stop the day you stop paying for them. From June to August
             2026, search sent people to the shop every week, with nothing
             spent on ads.</p>

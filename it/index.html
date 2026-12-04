@@ -33,7 +33,7 @@
   <link rel="preload" href="/assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/tokens.css?v=96ddd9bd">
   <link rel="stylesheet" href="/css/fonts.css?v=be58daa6">
-  <link rel="stylesheet" href="/css/main.css?v=d5445fef">
+  <link rel="stylesheet" href="/css/main.css?v=f59cebde">
 
 
   <script type="application/ld+json">
@@ -558,7 +558,14 @@
             </ul>
             <p class="stat-note">Tre mesi, dal 2 giugno al 30 agosto 2026. Search Console
             riporta i clic, che non sono la stessa cosa delle persone.</p>
-            <figure class="chart-fig" data-reveal>
+            <!-- The drawn chart and the real screenshot side by side (the user,
+                 2026-12-04: "the stuff you have drawn with the brand colors, that
+                 takes half the screen, and on the other half a mini version of the
+                 actual screenshot, and then the text below"). The screenshot is
+                 there as proof that the chart is real, so it is small and opens
+                 full size; until then it ran 1152px wide on its own band. -->
+            <div class="proof-pair">
+              <figure class="chart-fig" data-reveal>
             <svg class="chart chart-wide" viewBox="0 0 1240 300" aria-hidden="true" focusable="false">
               <path class="chart-grid" d="M60 248.0 H1120"/>
               <text class="chart-ax" x="48" y="254.0" text-anchor="end">0</text>
@@ -599,7 +606,21 @@
               <text class="chart-ax" x="774.6" y="710" text-anchor="middle">1 ago</text>
               <text class="chart-ax" x="1120.0" y="710" text-anchor="end">30 ago</text>
             </svg>
-            </figure>
+              </figure>
+              <figure class="gsc-mini" data-reveal>
+                <a href="/assets/proof/watch-al-3-months.webp?v=8a8a16ff">
+                  <img src="/assets/proof/watch-al-3-months-720.webp?v=6ce628ae" width="1440" height="571"
+                    srcset="/assets/proof/watch-al-3-months-720.webp?v=6ce628ae 720w, /assets/proof/watch-al-3-months.webp?v=8a8a16ff 1440w"
+                    sizes="(min-width: 1280px) 560px, (min-width: 721px) 45vw, 46vw"
+                    alt="Google Search Console per watch.al. I clic e le volte in cui il sito è
+              stato mostrato partono entrambi quasi da zero a inizio giugno 2026 e salgono
+              per tutto agosto."
+                    loading="lazy" decoding="async">
+                </a>
+                <figcaption>La linea viola mostra quante volte il negozio è comparso su
+              Google. La linea blu mostra quante persone hanno cliccato.</figcaption>
+              </figure>
+            </div>
           </div>
         </div>
       </div>
@@ -607,18 +628,6 @@
       <div class="zone">
         <div class="wrap">
           <div class="proof-body">
-            <figure class="gsc" data-reveal>
-              <img src="/assets/proof/watch-al-3-months.webp?v=8a8a16ff" width="1440" height="571"
-                srcset="/assets/proof/watch-al-3-months-720.webp?v=6ce628ae 720w, /assets/proof/watch-al-3-months.webp?v=8a8a16ff 1440w"
-                sizes="(min-width: 1280px) 1152px, 90vw"
-                alt="Google Search Console per watch.al. I clic e le volte in cui il sito è
-              stato mostrato partono entrambi quasi da zero a inizio giugno 2026 e salgono
-              per tutto agosto."
-                loading="lazy" decoding="async">
-              <figcaption>La linea viola mostra quante volte il negozio è comparso su
-              Google. La linea blu mostra quante persone hanno cliccato.</figcaption>
-            </figure>
-
             <p>La pubblicità si ferma il giorno in cui smetti di pagarla. Da
             giugno ad agosto 2026 la ricerca ha mandato persone al negozio ogni
             settimana, senza spendere niente in pubblicità.</p>

@@ -583,9 +583,27 @@ def render(lang):
 {stats}
             </ul>
             <p class="stat-note">{txt(12, h["stat_note"], lang)}</p>
-            <figure class="chart-fig" data-reveal>
+            <!-- The drawn chart and the real screenshot side by side (the user,
+                 2026-12-04: "the stuff you have drawn with the brand colors, that
+                 takes half the screen, and on the other half a mini version of the
+                 actual screenshot, and then the text below"). The screenshot is
+                 there as proof that the chart is real, so it is small and opens
+                 full size; until then it ran 1152px wide on its own band. -->
+            <div class="proof-pair">
+              <figure class="chart-fig" data-reveal>
 {chart}
-            </figure>
+              </figure>
+              <figure class="gsc-mini" data-reveal>
+                <a href="{shell.stamped(CHART)}">
+                  <img src="{shell.stamped(CHART_720)}" width="1440" height="{CHART_H}"
+                    srcset="{shell.stamped(CHART_720)} 720w, {shell.stamped(CHART)} 1440w"
+                    sizes="(min-width: 1280px) 560px, (min-width: 721px) 45vw, 46vw"
+                    alt="{txt(14, h["fig_alt"], lang)}"
+                    loading="lazy" decoding="async">
+                </a>
+                <figcaption>{txt(14, h["fig_caption"], lang)}</figcaption>
+              </figure>
+            </div>
           </div>
         </div>
       </div>
@@ -593,15 +611,6 @@ def render(lang):
       <div class="zone">
         <div class="wrap">
           <div class="proof-body">
-            <figure class="gsc" data-reveal>
-              <img src="{shell.stamped(CHART)}" width="1440" height="{CHART_H}"
-                srcset="{shell.stamped(CHART_720)} 720w, {shell.stamped(CHART)} 1440w"
-                sizes="(min-width: 1280px) 1152px, 90vw"
-                alt="{txt(14, h["fig_alt"], lang)}"
-                loading="lazy" decoding="async">
-              <figcaption>{txt(14, h["fig_caption"], lang)}</figcaption>
-            </figure>
-
             <p>{txt(12, h["proof_p1"], lang)}</p>
             <div class="check">
               <p>{txt(14, h["check"], lang)}</p>
