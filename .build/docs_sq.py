@@ -1233,7 +1233,7 @@ PAGES = [
     # ---------------------------------------------------------------- TERMS --
     {
         "url": "/terms/",
-     "src": "960da7ff",
+     "src": "cd2d73ce",
         "nav": "Kushtet",
         "title": "Kushtet e përdorimit dhe të punës",
         "description": "Kushtet për përdorimin e kësaj faqeje dhe për punën me ne: për "
@@ -1293,9 +1293,7 @@ PAGES = [
             ("h2", "Çfarë nuk mund të premtojmë"),
             ("p", "Google, Meta dhe asistentët e AI drejtohen nga kompani të tjera dhe "
                   "ndryshojnë pa njoftim. Premtojmë punën e planit, të bërë me kujdes, jo "
-                  "një pozicion në rezultatet e tyre. Përgjegjësia jonë për një projekt "
-                  "kufizohet te shuma e paguar për të, përveç kur ligji nuk e lejon këtë "
-                  "kufi."),
+                  "një pozicion në rezultatet e tyre."),
 
             ("h2", "Ajo që na dërgon"),
             ("p", "Konfirmon se tekstet, fotot dhe logot që na jep ke të drejtë t'i "
@@ -1312,7 +1310,7 @@ PAGES = [
             ("h2", "Ligji dhe mosmarrëveshjet"),
             ("p", "Këto kushte ndjekin ligjin shqiptar. Nëse diçka shkon keq, përpiqemi "
                   "ta zgjidhim fillimisht duke folur, dhe nëse kjo nuk mjafton, vendos "
-                  "gjykata e Durrësit."),
+                  "gjykata kompetente."),
         ],
         "aside": ("Detaje", [
             ("Kontakt", [

@@ -1247,7 +1247,7 @@ PAGES = [
     # ---------------------------------------------------------------- TERMS --
     {
         "url": "/terms/",
-     "src": "960da7ff",
+     "src": "cd2d73ce",
         "nav": "Termini",
         "title": "Termini d'uso e di lavoro",
         "description": "I termini per usare questo sito e lavorare con noi: per chi "
@@ -1307,9 +1307,7 @@ PAGES = [
             ("h2", "Cosa non possiamo promettere"),
             ("p", "Google, Meta e gli assistenti AI sono gestiti da altre aziende e "
                   "cambiano senza preavviso. Promettiamo il lavoro del piano, fatto con "
-                  "cura, non una posizione nei loro risultati. La nostra responsabilità "
-                  "per un progetto è limitata a quanto pagato per esso, salvo dove la "
-                  "legge non consente questo limite."),
+                  "cura, non una posizione nei loro risultati."),
 
             ("h2", "Quello che ci mandi"),
             ("p", "Confermi di poter usare i testi, le foto e i loghi che ci dai, e che i "
@@ -1326,7 +1324,7 @@ PAGES = [
             ("h2", "Legge e controversie"),
             ("p", "Questi termini seguono la legge albanese. Se qualcosa va storto "
                   "proviamo prima a risolverlo parlandone, e se non basta decide il "
-                  "tribunale di Durazzo."),
+                  "tribunale competente."),
         ],
         "aside": ("Dettagli", [
             ("Contatti", [

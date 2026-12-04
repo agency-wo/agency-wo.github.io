@@ -1286,6 +1286,10 @@ PAGES = [
     # plan, said once: businesses only, the audit is an opinion, the plan is the
     # agreement, what is whose. Figures stay on /prices/ (rule 25), never retyped here.
     # "Ours" (tools reused across projects) is what lets an engine be offered to others.
+    # NO liability cap and NO named court, checked against the Albanian Civil Code in Jur (2026-12-04):
+    # neni 479 voids any agreement that excludes or limits liability for non-performance, neni 610 the same
+    # for fault, and neni 686 gives a standard-terms choice of court no effect unless the client approves it
+    # separately in writing. Put either one in a signed plan only, after checking the law again.
     {
         "url": "/terms/",
         "nav": "Terms",
@@ -1347,9 +1351,7 @@ PAGES = [
             ("h2", "What we cannot promise"),
             ("p", "Google, Meta and the AI assistants are run by other companies and "
                   "change without notice. We promise the work in your plan, done with "
-                  "care, not a position in their results. Our liability for a project is "
-                  "limited to what was paid for it, except where the law does not allow "
-                  "that limit."),
+                  "care, not a position in their results."),
 
             ("h2", "What you send us"),
             ("p", "You confirm that the texts, photographs and logos you give us are "
@@ -1365,8 +1367,8 @@ PAGES = [
 
             ("h2", "Law and disputes"),
             ("p", "These terms follow Albanian law. If something goes wrong we try to "
-                  "settle it by talking first, and if that fails, the courts of Durres "
-                  "decide."),
+                  "settle it by talking first, and if that fails, the competent court "
+                  "decides."),
         ],
         "aside": ("Details", [
             ("Contact", [
