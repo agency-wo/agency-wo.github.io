@@ -725,7 +725,7 @@ PAGES = [
     # --------------------------------------------------------------- PRICES --
     {
         "url": "/prices/",
-     "src": "47d4bfec",
+     "src": "bdd38bad",
         "nav": "Çmimet",
         "title": "Çmimet 2027: faqe interneti, SEO, logo, katalogë",
         "description": "Çmimet e vitit 2027, në euro: faqe interneti nga 400 €, me "
@@ -863,14 +863,14 @@ PAGES = [
                "kategoritë, shërbimet, oraret dhe fotot. <a href=\"/seo/\">Si "
                "bëhet ajo punë</a> ka faqen e vet."),
               ("p",
-               "Pas saj, SEO mujore kushton 300 €. Rregullojmë atë që tregon "
+               "SEO mujore kushton 300 €, me ose pa punën e parë. Rregullojmë atë që tregon "
                "Search Console, mbajmë të përditësuar profilin tënd të Google "
                "dhe përmirësojmë nënfaqet ku njerëzit të gjejnë tashmë. Çdo "
                "muaj merr një shënim të shkurtër për çfarë lëvizi dhe çfarë "
                "jo, dhe mund të ndalosh në çdo muaj."),
               ("p",
                "Kontrata për një vit kushton 3.000 €, dy muaj më pak se "
-               "pagesa muaj pas muaji. Faqet e reja dhe tekstet e tjera "
+               "pagesa muaj pas muaji, dhe vlen për gjithë vitin. Faqet e reja dhe tekstet e tjera "
                "marrin ofertë kur i do."),
               ("p",
                "Profili i Google më vete, pa faqen, nis nga 80 €."),

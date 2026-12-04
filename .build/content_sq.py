@@ -36,7 +36,7 @@ SERVICES = [
     # ------------------------------------------------------------------ SEO --
     {
         "slug": "seo",
-        "src": "6b8abaa1",
+        "src": "f2746966",
         "nav": "SEO",
         "schema_name": "Optimizim për motorët e kërkimit dhe kërkim lokal",
         # 21 characters, 2 fewer than the English.
@@ -160,8 +160,8 @@ SERVICES = [
              "700 €, vetëm një herë. Përfshin difektet e faqes, çfarë thotë "
              "çdo nënfaqe, dhe profilin e Google. Disa degë në tri gjuhë janë "
              "punë më e madhe, dhe atë numër e merr pasi të kemi parë. "
-             "Profili më vete nis nga 80 €. Vazhdimi i punës pas saj kushton "
-             "300 € në muaj, ose 3.000 € për një vit. <a "
+             "Profili më vete nis nga 80 €. SEO mujore, me ose pa atë punë "
+             "të parë, kushton 300 € në muaj, ose 3.000 € për një vit. <a "
              "href=\"/prices/\">Të gjitha çmimet</a> janë në një faqe."),
             ("A punoni vetëm në Durrës?",
              "Durrësi është aty ku jemi dhe ku janë klientët tanë, prandaj "

@@ -5506,7 +5506,7 @@ POSTS = [
     },
     {
         "slug": "what-seo-costs-in-italy",
-        "src": "616847cd",
+        "src": "d920db1b",
         "date": "2026-08-30",
         "updated": "2026-12-04",
         "topic": "Kërkim lokal",
@@ -5540,7 +5540,7 @@ POSTS = [
                 "<p>Puna e parë është gati e njëjta për të gjithë: difektet e "
                 "faqes, çfarë thotë çdo nënfaqe, dhe profili i Google. Ajo "
                 "mund të ketë një çmim, dhe i yni është 700 €, vetëm një herë. "
-                "Mund ta ketë edhe puna e çdo muaji pas saj: 300 €. "
+                "Mund ta ketë edhe puna mujore, me ose pa të parën: 300 €. "
                 "Të konkurrosh mbi fjalët më të kërkuara jo, sepse varet nga "
                 "kush rri tashmë mbi ty.</p>",
                 "<p>Një pjesë e punës së parë nuk kushton asgjë, dhe themi "
@@ -5573,9 +5573,9 @@ POSTS = [
              "krahasosh është puna dhe çfarë të mbetet në fund, jo kodi postar nga i "
              "cili u bë."),
             ("Punoni me tarifë mujore apo me projekt?",
-             "Të dyja. Puna e parë kushton 700 €, vetëm një herë. Pas saj, "
-             "puna mujore kushton 300 € dhe ndalet kur ta thuash ti, ose "
-             "3.000 € për një vit. Konkurrimi mbi fjalët më të kërkuara merr "
+             "Të dyja. Puna e parë kushton 700 €, vetëm një herë. Puna "
+             "mujore, me ose pa të parën, kushton 300 € dhe ndalet kur ta thuash ti, dhe "
+             "një kontratë për një vit kushton 3.000 €. Konkurrimi mbi fjalët më të kërkuara merr "
              "ofertë pas auditimit."),
             ("Çfarë më mbetet nëse ndalemi?",
              "Domeni, kodi dhe çdo llogari, në emrin tënd që ditën e parë. Është e "

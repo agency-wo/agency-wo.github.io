@@ -120,8 +120,8 @@ SERVICES = [
              "€700, one time. That covers the faults on the site, what each "
              "page says, and the Google Business Profile. Several branches in "
              "three languages is a larger job, and you get that number after "
-             "we look. The profile on its own starts at €80. Keeping the work "
-             "going after that is €300 a month, or €3,000 for a year. "
+             "we look. The profile on its own starts at €80. SEO by the month, "
+             "with or without that first job, is €300 a month, or €3,000 for a year. "
              "<a href=\"/prices/\">All the prices</a> are on one page."),
             ("Do you only work in Durres?",
              "Durres is where we are and where our clients are, which is why "

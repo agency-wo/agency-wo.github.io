@@ -5491,7 +5491,7 @@ POSTS = [
                 "<p>The first job is nearly the same for everybody: the faults "
                 "on the site, what each page says, and the Google Business "
                 "Profile. That can have a price, and ours is €700, one time. "
-                "So can the work each month after it: €300. "
+                "So can the monthly work, with or without it: €300. "
                 "Competing for crowded words cannot, because it "
                 "depends on who already sits above you.</p>",
                 "<p>Some of the first work costs nothing at all, and we say "
@@ -5525,9 +5525,9 @@ POSTS = [
              "is the work and what you own at the end, not the postcode it was done "
              "from."),
             ("Do you charge monthly or per project?",
-             "Both. The first job is €700, one time. After it, the monthly "
-             "work is €300 and stops whenever you say, or €3,000 for a "
-             "year. Competing for crowded words is quoted after the audit."),
+             "Both. The first job is €700, one time. The monthly work, with "
+             "or without it, is €300 and stops whenever you say, and a "
+             "contract for a year is €3,000. Competing for crowded words is quoted after the audit."),
             ("What do I own if we stop?",
              "The domain, the code and every account, in your name from day one. That is "
              "the only arrangement that leaves you free to walk away from us without "

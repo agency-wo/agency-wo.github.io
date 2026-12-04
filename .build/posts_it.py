@@ -5557,7 +5557,7 @@ POSTS = [
     },
     {
         "slug": "what-seo-costs-in-italy",
-        "src": "616847cd",
+        "src": "d920db1b",
         "date": "2026-08-30",
         "updated": "2026-12-04",
         "topic": "Ricerca locale",
@@ -5591,7 +5591,7 @@ POSTS = [
                 "<p>Il primo lavoro è quasi uguale per tutti: i difetti del "
                 "sito, quello che dice ogni pagina, e la scheda Google. Quello "
                 "può avere un prezzo, e il nostro è 700 €, una volta sola. "
-                "Lo può avere anche il lavoro di ogni mese dopo: 300 €. "
+                "Lo può avere anche il lavoro mensile, con o senza il primo: 300 €. "
                 "Competere su parole contese no, perché dipende da "
                 "chi ti sta già sopra.</p>",
                 "<p>Una parte del primo lavoro non costa niente, e diciamo "
@@ -5624,9 +5624,9 @@ POSTS = [
              "devi confrontare è il lavoro e cosa resta tuo alla fine, non il codice "
              "postale da cui è stato fatto."),
             ("Lavorate a canone o a progetto?",
-             "Entrambi. Il primo lavoro costa 700 €, una volta sola. Dopo, "
-             "il lavoro mensile costa 300 € e si ferma quando lo dici tu, "
-             "oppure 3.000 € per un anno. Competere su parole contese ha un "
+             "Entrambi. Il primo lavoro costa 700 €, una volta sola. Il lavoro "
+             "mensile, con o senza il primo, costa 300 € e si ferma quando lo dici tu, "
+             "e un contratto di un anno costa 3.000 €. Competere su parole contese ha un "
              "preventivo dopo l'audit."),
             ("Cosa resta mio se ci fermiamo?",
              "Il dominio, il codice e ogni account, a tuo nome dal primo giorno. È "

@@ -909,14 +909,14 @@ PAGES = [
                "categories, services, hours and photographs. <a "
                "href=\"/seo/\">How that work is done</a> has its own page."),
               ("p",
-               "After that, monthly SEO is €300. We fix what Search Console "
+               "Monthly SEO is €300, with or without that first job. We fix what Search Console "
                "shows, keep your Google Business Profile current and improve "
                "the pages people already find you on. Each month you get a "
                "short note of what moved and what did not, and you can stop "
                "any month."),
               ("p",
                "A contract for a year is €3,000, two months less than paying "
-               "month by month. New pages and more writing get a quote when "
+               "month by month, and it runs the full year. New pages and more writing get a quote when "
                "you want them."),
               ("p",
                "The Google Business Profile on its own, without the site, "

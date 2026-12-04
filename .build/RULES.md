@@ -120,7 +120,8 @@ everything checkable is checked by `verify.py`, which fails the build.
     SEO at 700 already includes it); a deposit set per project, written beside the price (no
     figure). 2026-12-04, the owner: monthly SEO 300 a month (stop any month), or 3,000 for a
     year's contract (two months off); faults fixed, the profile kept current, pages improved, a
-    note each month; new pages quoted apart. A board extra beside SEO 700, which stays the first job.
+    note each month; new pages quoted apart. A board extra beside SEO 700 and independent of it: monthly SEO needs no first job, and the
+    yearly contract runs its full year (owner, same day).
     Each /work/ case says what a site like it starts at today (gen_cases.CASE_TIER), never what
     the client paid. Changes after delivery 25 an hour, only when the client asks, never a
     subscription (the owner: "25 per hour whenever requested ... not constant like a subscripiton");

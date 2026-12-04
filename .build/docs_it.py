@@ -738,7 +738,7 @@ PAGES = [
     # --------------------------------------------------------------- PRICES --
     {
         "url": "/prices/",
-     "src": "47d4bfec",
+     "src": "bdd38bad",
         "nav": "Prezzi",
         "title": "Prezzi 2027: siti web, SEO, loghi, cataloghi",
         "description": "I prezzi del 2027, in euro: siti web da 400 €, con funzioni su "
@@ -878,14 +878,14 @@ PAGES = [
                "categorie, servizi, orari e foto. <a href=\"/seo/\">Come si fa "
                "quel lavoro</a> ha una pagina sua."),
               ("p",
-               "Dopo, la SEO mensile costa 300 €. Correggiamo quello che mostra "
+               "La SEO mensile costa 300 €, con o senza il primo lavoro. Correggiamo quello che mostra "
                "Search Console, teniamo aggiornata la tua scheda Google e "
                "miglioriamo le pagine su cui la gente già ti trova. Ogni mese "
                "ricevi una breve nota su cosa si è mosso e cosa no, e puoi "
                "smettere in qualsiasi mese."),
               ("p",
                "Un contratto di un anno costa 3.000 €, due mesi in meno del "
-               "pagamento mese per mese. Pagine nuove e altri testi hanno un "
+               "pagamento mese per mese, e vale per tutto l'anno. Pagine nuove e altri testi hanno un "
                "preventivo quando li vuoi."),
               ("p",
                "La scheda Google da sola, senza il sito, parte da 80 €."),
