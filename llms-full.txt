@@ -1356,6 +1356,9 @@ So the page for the airport run wants its price and a WhatsApp link in the langu
 Apps take the city rides, not the bookings from abroad
 Uber doesn't operate in Albania. Local apps such as Speed Taxi take the city rides instead, a travel guide explains.
 A family in Milan arranging a car for a 23:40 landing is making a different search. They want a name, a price and a reply before they board, and that booking is still open to a taxi with a page.
+What else a transfer service can use
+AI search, since a visitor may ask ChatGPT how to get from Tirana airport to Durres and take the first name it gives. Meta ads in Italy in the spring, while summer flights are being booked.
+An automation that turns each booking request into a calendar entry with the flight number, so no landing is missed. A logo for the car door and the sign held up at arrivals.
 Questions worth asking
 Do I need a website if I'm on a taxi app?
 The app brings you city rides at its price. A page is where a visitor finds you before they arrive and books you directly, and an app has no room for your airport price or your languages.
@@ -2155,6 +2158,9 @@ Property here is bought by people who do not read Albanian. An office that publi
 The listing does more here than usual
 People choose an office near the property or near the court, so proximity decides more of this than of most trades. Hours, the exact address, and a phone number somebody answers are the whole listing.
 Add the services as separate entries rather than one line. Each one is a thing somebody searches for by name.
+What else a law office can use
+AI search: some people now put the legal question to ChatGPT first, and an office with its answers in writing is the one it can point to. Monthly SEO, so each document page stays right when a fee or a procedure changes.
+An automation that puts each request from the site into one list with the day it arrived, so nothing waits unread in an inbox. A logo sober enough for the letterhead and the plate by the door.
 Questions worth asking
 Is it acceptable to publish prices?
 For standard, fixed work it is normal and it filters your calls. For anything that varies with the matter, publish the range and what moves it. The alternative is that people assume and usually assume high.
@@ -2257,6 +2263,9 @@ Each of those is a page you can have and most competitors will not bother to wri
 The seasonal part, planned instead of endured
 Enquiries spike in January and September and collapse in summer. That is predictable, so the pages that answer January questions should be written in November rather than during the rush.
 Search takes months to move. Publishing a page in the week you need it is publishing it a season late.
+What else a gym can use
+A website with the price, the timetable and photographs of the room, the things this post found people check first. A simple CRM of trial visitors, with a reminder to call each one before the week is out.
+Monthly SEO from October, so the January pages are found when January comes. A logo that works on a T-shirt, a water bottle and the front window.
 Questions worth asking
 Should we really publish prices?
 Yes, and the objection is always that competitors will see them. They already know. The person who does not know is the one deciding, and they decide against silence more often than against a number.
@@ -2313,6 +2322,9 @@ If you are on a roof and cannot answer, say on the site when you do call back, a
 The awkward things
 Whether you are licensed and insured. Whether there is a guarantee and for how long. What happens if the job runs over. Everybody wonders and almost nobody publishes it.
 Answering in writing is the cheapest way to separate yourself from the operators who make this trade hard to trust.
+What else a builder can use
+Meta ads showing a finished kitchen or bathroom to homeowners in the streets around it, while the neighbours still remember the scaffolding. A logo for the van, the board outside the job and the quote.
+Quotes, materials and payments for each job in one place on your phone, instead of 3 notebooks. A catalogue of the finishes you offer, from tiles to doors, for the customer choosing at home.
 Questions worth asking
 We have no photographs of old work. What now?
 Start today with the current job and ask two past clients if you may photograph the finished room. Most say yes. Within a season you have a page that did not exist and could not be bought.
@@ -2511,6 +2523,9 @@ Running only the fast half means starting from nothing every quarter. Running on
 What it took at a shop in Durres
 Iglisi Watch had no website at all, so there is nothing flattering in the starting number: it was zero. A page for each of 58 watches, in 3 languages, plus the map listing.
 From 2 June to 30 August 2026 Google sent 900 clicks, at an average position of 8.8 and a 1.1% click rate. Both of those last 2 numbers are weak, and they are on the chart on their page with the screenshot they came from. Taken in August 2026, and search does not hold still, so your own check will show something else.
+What else a watch shop can use
+A printed catalogue of the pieces in stock, for the buyer who wants to think it over at home. Meta ads when a new brand or a batch of secondhand pieces arrives, shown to people within driving distance.
+When a watch sold at the counter has to leave the site too, that is software made for the shop, and Iglisi Watch runs it. Manuals and warranty cards can be put into Albanian with their layout kept.
 Questions worth asking
 Most of my work is repairs, not sales. Does search help with that?
 Repairs are the easier half. Somebody with a stopped watch types the problem, the brand or the strap, and they are looking within a few kilometres. That is a search you can win. Selling is harder, because there you are against every online seller in Europe.
@@ -2603,6 +2618,9 @@ People look at pictures of the food and the room before they read a word. Photog
 What to do this week
 Type the menu out as text on a page, with prices, and keep the pretty version as well if you want it. Fill in the hours, including the ones that change in summer. Put up photographs from your own kitchen.
 None of that is a project and all of it is the part that gets read.
+What else a restaurant can use
+The menu in Italian and English beside the Albanian, laid out like the original, for summer visitors who would otherwise order by pointing. Meta ads within a few kilometres, at the hours people decide where to eat.
+AI search, because some travellers now ask ChatGPT where to eat, and its answer is built from what is written about each place. A logo that works on the sign, the menu and the receipt.
 Questions worth asking
 Do I need a website if I already have Instagram and a Google listing?
 For a lot of places the listing does most of the work. What it cannot do is hold a menu that search can read, or a page for the dish you are known for. Start with the listing, add the menu as text, and worry about the rest of a site after that.
@@ -2701,6 +2719,9 @@ A firm can win the search and still lose the job by not picking up, which is the
 They fail separately and they are fixed separately. Being reachable does nothing if you were never in the list of 3, and being in the list does nothing if the phone rings out.
 What to do in the quiet season
 Claim the listing, get the service areas and hours right, and ask the customers you helped last winter for a review while they still remember. None of that costs money and all of it takes time to count.
+What else a heating and cooling firm can use
+Monthly SEO through the quiet months, so the pages are ready before the first cold week. A logo that reads on the side of a van from across the street.
+A reminder to each customer when the yearly service is due, sent by an automation rather than from memory. Manuals for the air conditioners and boilers you fit, in Albanian with their diagrams kept, to leave behind after the job.
 Questions worth asking
 My work is seasonal. Is it worth paying for this all year?
 The work is seasonal, the searching is not, and the ranking takes months to arrive. Start in November and you have missed the winter. The reason to build it in the quiet months is that it is already there on the first cold day.
@@ -2758,6 +2779,9 @@ Somebody stopped at the roadside is not reading. They want the nearest place tha
 Trust is the whole difficulty in this trade
 Every driver has been quoted for work they suspect was invented. That suspicion is the real competitor, not the garage down the road.
 Photographs of the work, a written quote before starting, and naming what you will not do are worth more than anything a page can claim about quality.
+What else a garage can use
+A job and parts system that keeps each car's history: what was done, which parts went in, what was quoted. A written record like that is also the answer to the suspicion this trade lives with.
+A reminder when a customer's service or inspection is due, sent by an automation. Meta ads before summer for air conditioning checks and before winter for tyres, and a logo for the sign over the door.
 Questions worth asking
 Nobody searches for my name. So what do they search?
 The problem and the place. A noise, a warning light, a make, and near me. Those are pages you can win, and almost nobody in the trade bothers to write them.
@@ -3367,6 +3391,9 @@ The same report found 18% of travellers who start on an agency go on to book dir
 That person is already sold. They are looking for your own page to confirm the place is real and to see whether booking direct is easier. If there is nothing to find, they go back and book the expensive way.
 What a small place should have
 Real photographs of the actual rooms, the price, and a way to book or ask that does not need an account. Then the map listing, filled in properly, because a guest standing in the street with a suitcase is searching the map and nothing else.
+What else a small hotel can use
+Meta ads before the season, aimed at the cities last year's guests came from. A logo for the sign by the road, the keyring and the booking confirmation.
+Room information, house rules and the breakfast menu in Italian, English and Albanian, laid out as they are now. Monthly SEO between seasons, so the map listing and the room pages are current when the searching starts.
 Questions worth asking
 The booking platforms already send me guests. Why bother with this?
 Because they take a cut of every one, and a guest who finds you directly is worth more and comes back to you rather than to them. Keep the platforms. This is about the guests who ask somewhere else first.
@@ -3610,6 +3637,9 @@ The pages are in the languages the guests actually search in, and the site asks 
 What this means beyond apartments
 Any business that gets its first customer through a marketplace has the same arithmetic to do. The marketplace earns the introduction and then charges for the relationship.
 The site worth building is the one that takes the relationship back, and it does that by being easier to write to than the listing is to reopen.
+What else an apartment owner can use
+A simple CRM of past guests, kept by you rather than by the portal, so the message about next summer goes straight to the people who stayed. An AI assistant on the site that answers parking, the walk to the beach and check-in times, then hands booking questions to your WhatsApp.
+Meta ads in late winter, when many families start planning the summer. AI search, for the guest who asks ChatGPT for an apartment near the beach in Durres.
 Questions worth asking
 Should I leave the portals altogether?
 No, and almost nobody should. They find the people who have never heard of your village, which is work you cannot do yourself. The point is to stop paying for the guests they are no longer finding.
@@ -4394,6 +4424,9 @@ At Intimo Bruna customers were already messaging rather than filling in forms, s
 Every product page hands off to WhatsApp with the item already named in the message, so the owner is not asking which one you mean. Stock and prices are kept current from a phone.
 What this means beyond lingerie
 The lesson is not about underwear. It is that a shop should look at how its customers already buy and build that, rather than buying the checkout everybody sells because every other shop has one.
+What else a lingerie shop can use
+SEO for the questions customers are shy to ask at the counter: how a size runs, how to measure, how 2 cuts differ. A page that answers them gets read late at night, on a phone, in private.
+A simple CRM of who asked for which size, so the customer waiting for a size to come back in stock hears first. A logo discreet enough for the bag a customer carries out of the shop.
 Questions worth asking
 Will a website feel too impersonal for what I sell?
 It can, if it is built like a supermarket. What sells here is the conversation, so the site's job is to get somebody far enough to start one: sizes, fit, what you stock, and an easy way to ask. Not a checkout for something nobody buys without a question first.
@@ -4451,6 +4484,9 @@ A way to book on your own site, and a listing that lets somebody book or call wi
 The test is simple: if the app closed tomorrow, would you still have the phone number of the woman who comes in every month.
 The photographs are the portfolio
 Hair is the one trade where the work is the advertisement. Photographs of what you did, on real clients who agreed, do more than any words on the page. That is also what somebody scrolls before deciding to trust you with their head.
+What else a salon can use
+A message to each client when their usual 6 weeks are up, sent by an automation from your own list rather than by an app that also shows them other salons. Meta ads made from photographs of your own work, shown to people nearby.
+A logo that still reads on an appointment card, the mirror and a profile picture. A printed price list for the counter that matches the one on the site, laid out with the logo.
 Questions worth asking
 My clients rebook in the chair. What would a website do?
 Nothing for them. It is for the people who moved here last month and are looking for somebody. If your chair is full, spend the money elsewhere. If there are gaps on a Tuesday, this is what fills them.
@@ -4506,6 +4542,9 @@ Victoria Boutique brings Greek labels into Albania and changes stock with the se
 No content system to license, no monthly fee, nobody to ring. The site is in Albanian, English and Italian, and the language switch works with JavaScript turned off.
 What it means for your shop
 Ask what it would take you to put a piece online right now, from where you are standing. If the honest answer involves another person, the site will be out of date by next season and there is nothing you can do about it.
+What else a boutique can use
+Meta ads in the week a new collection lands, pointing at the pieces already on the site rather than at the home page. A logo that still reads on a shopping bag, a label and a phone screen.
+A lookbook each season, laid out as a catalogue from your own photographs and sent to regulars on WhatsApp. SEO for the brands you stock, since many shoppers type a brand before they know the name of any shop.
 Questions worth asking
 My stock changes every week. Will the site be out of date in a month?
 Only if it is built so that changing it needs us. Yours is built so you change it from a phone, the way you post: what is in, what is gone, what just arrived. A site nobody can update starts lying about your stock in the second week.
@@ -4564,6 +4603,9 @@ Prices are a decision rather than an obligation, and whichever you choose, sayin
 Where search still earns its keep
 Two cases. The emergency, where somebody in pain searches and takes whoever can see them. And the newcomer who knows nobody in the city yet, which in a town with this much movement is not a small group.
 Both are found on the map rather than through the site, which makes the listing the cheaper half of this job.
+What else a clinic can use
+Treatment and aftercare sheets in Italian and English, laid out like the originals, for patients who travel to be treated. AI search, since some of those patients ask ChatGPT about a clinic before they ask anyone they know.
+A simple CRM on the front desk's phone, every enquiry with its next step and a reminder, so a price asked for in March is not forgotten by May. A logo calm enough for the waiting room and the appointment card.
 Questions worth asking
 Most of my patients arrive recommended. Does this change that?
 It supports it. Somebody given your name still looks you up before they ring, and what they find decides whether they do. Half of this work is for people who already heard about you.
@@ -4916,6 +4958,9 @@ Pages about the streets you actually sell in, what went recently and roughly for
 That is a smaller audience and a much shorter distance to an instruction.
 The photographs are the product
 A seller judges you by the last listing you published, because it is the only evidence of how theirs will look. Bad photographs do not just cost you that sale. They cost you the next instruction, from somebody who saw them and quietly decided.
+What else an agency can use
+A simple CRM for sellers as well as buyers: every valuation request in one list, with the next call and a reminder. Property search with a map and a shortlist, which Census Properties runs in 3 languages.
+SEO for the neighbourhood pages a seller reads before choosing an agent. A printed brochure for each property that deserves one, laid out from your own photographs.
 Questions worth asking
 My listings are on the portals. Why my own site?
 The portals sell you to buyers. Your site sells you to sellers, and sellers are where the money is. That is a different page making a different argument.

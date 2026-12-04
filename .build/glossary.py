@@ -131,6 +131,11 @@ IDENTICAL_BY_DESIGN = {
     # nobody sells any more. Albanian declines it (hostingu) so only the
     # Italian pages ever match.
     "hosting",
+    # The trade posts' service sections (2026-12-04) link the bare word. Italian and
+    # Albanian both say "logo" (Albanian declines it, logoja, only with the article),
+    # and Italian says "brochure" for a printed property leaflet; "opuscolo" is a
+    # pamphlet nobody in an agency would ask for.
+    "logo", "brochure",
     # The nav label, in all 3 languages. Italian and Albanian both take the
     # loanword whole, and it is the word that matches the /blog/ URL, which is
     # why chrome_it.py and chrome_sq.py each reversed a documented decision to

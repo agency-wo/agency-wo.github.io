@@ -659,10 +659,10 @@ POSTS = [
     # ====================================================== INDUSTRY: WATCH ===
     {
         "slug": "watch-shops-and-jewellers",
-        "src": "9c591945",
+        "src": "ab66c833",
         "ask": ("dyqan orësh", "Durrës"),
         "date": "2026-08-14",
-        "updated": "2026-11-19",
+        "updated": "2026-12-04",
         "topic": "Kërkim lokal",
         "work": "iglisi-watch",
         "service": ("/seo/", "SEO dhe kërkim lokal"),
@@ -729,6 +729,18 @@ POSTS = [
                 "në vend, prandaj kontrolli yt do të tregojë diçka "
                 "tjetër.</p>",
             ]),
+            ("Çfarë tjetër i duhet një dyqani orësh", [
+                "<p>Një <a href=\"/prices/\">katalog</a> i shtypur i orëve që "
+                "ke në dyqan, për blerësin që do ta mendojë në shtëpi. <a "
+                "href=\"/meta-ads/\">Meta ads</a> kur vjen një markë e re ose "
+                "një grup orësh të përdorura, që t'u shfaqen njerëzve që mund "
+                "të vijnë me makinë.</p>",
+                "<p>Kur një orë e shitur në banak duhet të hiqet edhe nga "
+                "faqja, kjo bëhet me një <a href=\"/systems/\">software të bërë "
+                "për dyqanin</a>, si ai që përdor Iglisi Watch. Manualet dhe "
+                "fletët e garancisë mund t'i <a href=\"/prices/\">sjellim në "
+                "shqip</a> duke ruajtur faqosjen.</p>",
+            ]),
         ],
         "payoff": "Na thuaj cila gjysmë e dyqanit tënd rri e qetë, riparimet "
                   "apo shitjet, dhe ta themi cili kërkim po të mungon.",
@@ -770,10 +782,10 @@ POSTS = [
     # ==================================================== INDUSTRY: FASHION ===
     {
         "slug": "fashion-boutiques",
-        "src": "6dfdd1cf",
+        "src": "53d73cf7",
         "ask": ("butik veshjesh", "Durrës"),
         "date": "2026-08-14",
-        "updated": "2026-08-14",
+        "updated": "2026-12-04",
         "topic": "Faqe interneti",
         "work": "victoria-boutique",
         "service": ("/web-design/", "Faqe interneti"),
@@ -830,6 +842,18 @@ POSTS = [
                 "një njeri tjetër, faqja do të ketë mbetur jashtë kohe brenda "
                 "sezonit tjetër dhe s'ke ç'i bën.</p>",
             ]),
+            ("Çfarë tjetër i duhet një butiku", [
+                "<p><a href=\"/meta-ads/\">Meta ads</a> në javën kur vjen një "
+                "koleksion i ri, që të çojnë te rrobat që janë tashmë në faqe e "
+                "jo te faqja kryesore. Një <a href=\"/prices/\">logo</a> që "
+                "lexohet edhe mbi një qese, një etiketë dhe ekranin e "
+                "telefonit.</p>",
+                "<p>Një lookbook për çdo stinë, i faqosur si <a "
+                "href=\"/prices/\">katalog</a> me fotot e tua dhe i dërguar "
+                "klientëve të rregullt në WhatsApp. <a href=\"/seo/\">SEO</a> "
+                "për markat që mban, sepse shumë njerëz shkruajnë emrin e "
+                "markës para se të dinë emrin e ndonjë dyqani.</p>",
+            ]),
         ],
         "payoff": "Na dërgo fotografinë e diçkaje që e vure në vitrinë këtë "
                   "javë, dhe ta themi sa do të zgjaste ta vije online.",
@@ -869,10 +893,10 @@ POSTS = [
     # =================================================== INDUSTRY: LINGERIE ===
     {
         "slug": "lingerie-shops",
-        "src": "43afefd6",
+        "src": "1233ca11",
         "ask": ("dyqan të brendshmesh", "Durrës"),
         "date": "2026-08-14",
-        "updated": "2026-08-14",
+        "updated": "2026-12-04",
         "topic": "Faqe interneti",
         "work": "intimo-bruna",
         "service": ("/web-design/", "Faqe interneti"),
@@ -927,6 +951,17 @@ POSTS = [
                 "asaj, në vend që të blesh arkën që ta shesin të gjithë sepse "
                 "e kanë të gjitha dyqanet e tjera.</p>",
             ]),
+            ("Çfarë tjetër i duhet një dyqani të brendshmesh", [
+                "<p><a href=\"/seo/\">SEO</a> për pyetjet që klientët i bëjnë "
+                "me turp në banak: si del një masë, si merren masat, si "
+                "ndryshojnë 2 modele. Një faqe që u përgjigjet lexohet natën "
+                "vonë, në telefon, pa njeri pranë.</p>",
+                "<p>Një <a href=\"/prices/\">CRM i thjeshtë</a> me kush ka "
+                "kërkuar cilën masë, që kush pret një masë të rikthehet në "
+                "dyqan ta mësojë i pari. Një <a href=\"/prices/\">logo</a> aq e "
+                "qetë sa të shkojë mbi qesen me të cilën del klienti nga "
+                "dyqani.</p>",
+            ]),
         ],
         "payoff": "Na thuaj si të mbërritën vërtet 10 porositë e fundit, dhe "
                   "ta themi nëse një arkë do të të kishte ndihmuar.",
@@ -965,10 +1000,10 @@ POSTS = [
     # ==================================================== INDUSTRY: HEATING ===
     {
         "slug": "heating-and-cooling-trades",
-        "src": "467ba02a",
+        "src": "4d58cd36",
         "ask": ("instalues kondicionerësh", "Durrës"),
         "date": "2026-08-14",
-        "updated": "2026-08-14",
+        "updated": "2026-12-04",
         "topic": "Kërkim lokal",
         "work": "pro-affy",
         "service": ("/seo/", "SEO dhe kërkim lokal"),
@@ -1025,6 +1060,17 @@ POSTS = [
                 "ende mend. Asgjë nga këto nuk kushton, dhe të gjitha duan "
                 "kohë që të numërojnë.</p>",
             ]),
+            ("Çfarë tjetër i duhet një firme ngrohjeje dhe ftohjeje", [
+                "<p><a href=\"/seo/\">SEO çdo muaj</a> gjatë muajve të qetë, që "
+                "faqet të jenë gati para javës së parë të ftohtë. Një <a "
+                "href=\"/prices/\">logo</a> që lexohet në anën e furgonit nga "
+                "trotuari përballë.</p>",
+                "<p>Një kujtesë për çdo klient kur i vjen radha servisit "
+                "vjetor, e dërguar nga një <a href=\"/prices/\">automatizim</a> "
+                "e jo sipas mendjes. Manualet e kondicionerëve dhe kaldajave që "
+                "vendos, <a href=\"/prices/\">në shqip</a> me skemat e "
+                "ruajtura, për t'ia lënë klientit pas punës.</p>",
+            ]),
         ],
         "payoff": "Na thuaj cili është muaji yt më i qetë, dhe ta themi çfarë "
                   "ia vlen ta kesh mbaruar para se të vijë i ftohti.",
@@ -1061,10 +1107,10 @@ POSTS = [
     # ================================================ INDUSTRY: RESTAURANTS ===
     {
         "slug": "restaurants-and-cafes",
-        "src": "e3dd2f42",
+        "src": "bce12df1",
         "ask": ("restorant", "Durrës"),
         "date": "2026-08-14",
-        "updated": "2026-08-14",
+        "updated": "2026-12-04",
         "topic": "Kërkim lokal",
         "work": None,
         "service": ("/seo/", "SEO dhe kërkim lokal"),
@@ -1120,6 +1166,18 @@ POSTS = [
                 "<p>Asnjëra nga këto nuk është projekt, dhe të gjitha janë "
                 "pjesa që lexohet.</p>",
             ]),
+            ("Çfarë tjetër i duhet një restoranti", [
+                "<p>Menuja <a href=\"/prices/\">në italisht dhe anglisht</a> "
+                "pranë shqipes, e faqosur si origjinali, për turistët e verës "
+                "që përndryshe porosisin me gisht. <a href=\"/meta-ads/\">Meta "
+                "ads</a> brenda disa kilometrave, në orët kur njerëzit vendosin "
+                "ku do hanë.</p>",
+                "<p><a href=\"/geo/\">Kërkimi me AI</a>, sepse disa udhëtarë "
+                "tani e pyesin ChatGPT ku të hanë, dhe përgjigjja ndërtohet nga "
+                "ajo që është shkruar për çdo lokal. Një <a "
+                "href=\"/prices/\">logo</a> që funksionon mbi tabelë, në menu "
+                "dhe në faturë.</p>",
+            ]),
         ],
         "payoff": "Na dërgo menunë ashtu si e gjen klienti, dhe ta themi cilat "
                   "gjellë janë të padukshme.",
@@ -1161,10 +1219,10 @@ POSTS = [
     # ===================================================== INDUSTRY: HOTELS ===
     {
         "slug": "hotels-and-guesthouses",
-        "src": "87895a95",
+        "src": "d37565a7",
         "ask": ("hotel", "Durrës"),
         "date": "2026-08-14",
-        "updated": "2026-08-14",
+        "updated": "2026-12-04",
         "topic": "Kërkimi me AI",
         "work": "vila-flamuri",
         "service": ("/geo/", "Kërkimi me AI"),
@@ -1226,6 +1284,17 @@ POSTS = [
                 "sepse një mysafir në mes të rrugës me valixhe kërkon në hartë "
                 "dhe askund tjetër.</p>",
             ]),
+            ("Çfarë tjetër i duhet një hoteli të vogël", [
+                "<p><a href=\"/meta-ads/\">Meta ads</a> para sezonit, drejt "
+                "qyteteve nga erdhën mysafirët e vitit të kaluar. Një <a "
+                "href=\"/prices/\">logo</a> për tabelën buzë rrugës, varësen e "
+                "çelësit dhe konfirmimin e rezervimit.</p>",
+                "<p>Informacioni për dhomat, rregullat e shtëpisë dhe menuja e "
+                "mëngjesit <a href=\"/prices/\">në italisht, anglisht dhe "
+                "shqip</a>, të faqosura siç janë sot. <a href=\"/seo/\">SEO çdo "
+                "muaj</a> mes sezoneve, që skeda në hartë dhe faqet e dhomave "
+                "të jenë të përditësuara kur fillon kërkimi.</p>",
+            ]),
         ],
         "payoff": "Na thuaj afërsisht sa nga rezervimet e tua vijnë përmes një "
                   "agjencie, dhe ta themi për cilat po paguaje dy herë.",
@@ -1265,10 +1334,10 @@ POSTS = [
     # ================================================ INDUSTRY: HAIRDRESSERS ===
     {
         "slug": "hairdressers-and-salons",
-        "src": "af288639",
+        "src": "cb286e13",
         "ask": ("parukeri", "Durrës"),
         "date": "2026-08-14",
-        "updated": "2026-08-14",
+        "updated": "2026-12-04",
         "topic": "Faqe interneti",
         "work": None,
         "service": ("/web-design/", "Faqe interneti"),
@@ -1327,6 +1396,17 @@ POSTS = [
                 "që shfletohet para se dikush të vendosë të të besojë "
                 "kokën.</p>",
             ]),
+            ("Çfarë tjetër i duhet një salloni", [
+                "<p>Një mesazh për çdo klient kur mbushen 6 javët e zakonshme, "
+                "i dërguar nga një <a href=\"/prices/\">automatizim</a> nga "
+                "lista jote e jo nga një aplikacion që u tregon edhe sallone të "
+                "tjera. <a href=\"/meta-ads/\">Meta ads</a> të bëra me fotot e "
+                "punës tënde, që u shfaqen njerëzve aty pranë.</p>",
+                "<p>Një <a href=\"/prices/\">logo</a> që lexohet mbi një kartë "
+                "takimi, në pasqyrë dhe si foto profili. Një <a "
+                "href=\"/prices/\">listë çmimesh</a> e shtypur për banakun, e "
+                "njëjtë me atë në faqe dhe e faqosur me logon.</p>",
+            ]),
         ],
         "payoff": "Na thuaj si rezervon sot një kliente e rregullt, dhe ta "
                   "themi sa po të kushton ajo mënyrë.",
@@ -1364,10 +1444,10 @@ POSTS = [
     # ==================================================== INDUSTRY: DENTISTS ===
     {
         "slug": "dentists-and-clinics",
-        "src": "c8ba8a13",
+        "src": "6ab3eed2",
         "ask": ("dentist", "Durrës"),
         "date": "2026-08-14",
-        "updated": "2026-08-14",
+        "updated": "2026-12-04",
         "topic": "Faqe interneti",
         "work": None,
         "service": ("/web-design/", "Faqe interneti"),
@@ -1428,6 +1508,19 @@ POSTS = [
                 "<p>Të dy gjenden në hartë dhe jo përmes faqes, që e bën "
                 "profilin gjysmën më të lirë të kësaj pune.</p>",
             ]),
+            ("Çfarë tjetër i duhet një klinike", [
+                "<p>Fletët e trajtimeve dhe të kujdesit pas tyre <a "
+                "href=\"/prices/\">në italisht dhe anglisht</a>, të faqosura si "
+                "origjinalet, për pacientët që udhëtojnë për t'u kuruar. <a "
+                "href=\"/geo/\">Kërkimi me AI</a>, sepse disa nga këta pacientë "
+                "e pyesin ChatGPT për një klinikë para se të pyesin dikë që "
+                "njohin.</p>",
+                "<p>Një <a href=\"/prices/\">CRM i thjeshtë</a> në telefonin e "
+                "recepsionit, çdo kërkesë me hapin e radhës dhe një kujtesë, që "
+                "një ofertë e kërkuar në mars të mos harrohet deri në maj. Një "
+                "<a href=\"/prices/\">logo</a> aq e qetë sa për sallën e "
+                "pritjes dhe kartën e takimit.</p>",
+            ]),
         ],
         "payoff": "Kërkoje klinikën tënde si do ta kërkonte një pacient, me "
                   "emrin që do t'i kishte dhënë një shok, dhe na thuaj çfarë "
@@ -1467,10 +1560,10 @@ POSTS = [
     # ================================================== INDUSTRY: CAR REPAIR ===
     {
         "slug": "car-repair-and-garages",
-        "src": "3b7ddd06",
+        "src": "cabe3d20",
         "ask": ("servis makinash", "Durrës"),
         "date": "2026-08-14",
-        "updated": "2026-08-14",
+        "updated": "2026-12-04",
         "topic": "Kërkim lokal",
         "work": None,
         "service": ("/seo/", "SEO dhe kërkim lokal"),
@@ -1527,6 +1620,18 @@ POSTS = [
                 "nisësh, dhe të thuash çfarë nuk do ta bësh vlejnë më shumë se "
                 "çdo gjë që një faqe mund të pretendojë për cilësinë.</p>",
             ]),
+            ("Çfarë tjetër i duhet një servisi makinash", [
+                "<p>Një <a href=\"/systems/\">sistem për punët dhe pjesët</a> "
+                "që mban historinë e çdo makine: çfarë u bë, cilat pjesë u "
+                "vunë, sa ishte oferta. Një gjurmë e shkruar e tillë është edhe "
+                "përgjigja ndaj dyshimit me të cilin jeton ky zanat.</p>",
+                "<p>Një kujtesë kur i vjen afati servisit ose kolaudimit të një "
+                "klienti, e dërguar nga një <a "
+                "href=\"/prices/\">automatizim</a>. <a href=\"/meta-ads/\">Meta "
+                "ads</a> para verës për kontrollin e kondicionerit dhe para "
+                "dimrit për gomat, dhe një <a href=\"/prices/\">logo</a> për "
+                "tabelën mbi derë.</p>",
+            ]),
         ],
         "payoff": "Na thuaj 3 ankesat që dëgjon më shpesh në telefon, fjalë "
                   "për fjalë, dhe të tregojmë çfarë po shkruajnë njerëzit.",
@@ -1560,10 +1665,10 @@ POSTS = [
     # =============================================== INDUSTRY: ESTATE AGENTS ===
     {
         "slug": "estate-agents",
-        "src": "db20a696",
+        "src": "1c1710c2",
         "ask": ("agjenci imobiliare", "Durrës"),
         "date": "2026-08-14",
-        "updated": "2026-08-14",
+        "updated": "2026-12-04",
         "topic": "Meta ads",
         "work": "census-properties",
         "service": ("/meta-ads/", "Meta ads"),
@@ -1619,6 +1724,18 @@ POSTS = [
                 "Fotografitë e këqija nuk të kushtojnë vetëm atë shitje. Të "
                 "kushtojnë porosinë tjetër, nga dikush që i pa dhe vendosi në "
                 "heshtje.</p>",
+            ]),
+            ("Çfarë tjetër i duhet një agjencie imobiliare", [
+                "<p>Një <a href=\"/prices/\">CRM i thjeshtë</a> për shitësit, "
+                "jo vetëm për blerësit: çdo kërkesë vlerësimi në një listë të "
+                "vetme, me telefonatën e radhës dhe një kujtesë. Kërkim pronash "
+                "me hartë dhe listë të preferuarash, siç ka <a "
+                "href=\"/work/census-properties/\">Census Properties</a> në 3 "
+                "gjuhë.</p>",
+                "<p><a href=\"/seo/\">SEO</a> për faqet e lagjeve që lexon një "
+                "shitës para se të zgjedhë agjentin. Një <a "
+                "href=\"/prices/\">broshurë</a> e shtypur për çdo pronë që e "
+                "meriton, e faqosur me fotot e tua.</p>",
             ]),
         ],
         "payoff": "Na thuaj nga erdhën 3 porositë e tua të fundit, dhe ta "
@@ -4123,10 +4240,10 @@ POSTS = [
 
     {
         "slug": "lawyers-and-notaries",
-        "src": "f42ba92b",
+        "src": "f31cffbc",
         "ask": ("avokat", "Durrës"),
         "date": "2026-08-22",
-        "updated": "2026-08-22",
+        "updated": "2026-12-04",
         "topic": "Kërkim lokal",
         "work": None,
         "service": ("/seo/", "SEO dhe kërkim lokal"),
@@ -4186,6 +4303,19 @@ POSTS = [
                 "rreshti. Secili është një gjë që dikush e kërkon me "
                 "emër.</p>",
             ]),
+            ("Çfarë tjetër i duhet një zyre ligjore", [
+                "<p><a href=\"/geo/\">Kërkimi me AI</a>: disa njerëz tani ia "
+                "bëjnë pyetjen ligjore fillimisht ChatGPT, dhe zyra që i ka "
+                "përgjigjet me shkrim është ajo që ai mund të tregojë. <a "
+                "href=\"/seo/\">SEO çdo muaj</a>, që çdo faqe për një dokument "
+                "të mbetet e saktë kur ndryshon një tarifë ose një "
+                "procedurë.</p>",
+                "<p>Një <a href=\"/prices/\">automatizim</a> që e fut çdo "
+                "kërkesë nga faqja në një listë të vetme me ditën kur erdhi, që "
+                "asgjë të mos presë e palexuar në email. Një <a "
+                "href=\"/prices/\">logo</a> aq serioze sa për letrën me kokë "
+                "dhe tabelën te dera.</p>",
+            ]),
         ],
         "payoff": "Na dërgo adresën dhe të themi për cilat dokumente je i "
                   "gjetshëm dhe për cilat jo.",
@@ -4220,10 +4350,10 @@ POSTS = [
 
     {
         "slug": "gyms-and-fitness-studios",
-        "src": "a0b5f808",
+        "src": "02fae36c",
         "ask": ("palestër", "Durrës"),
         "date": "2026-08-22",
-        "updated": "2026-08-22",
+        "updated": "2026-12-04",
         "topic": "Kërkim lokal",
         "work": None,
         "service": ("/seo/", "SEO dhe kërkim lokal"),
@@ -4282,6 +4412,17 @@ POSTS = [
                 "<p>Kërkimi do muaj që të lëvizë. Ta publikosh një faqe "
                 "javën që të duhet është ta publikosh një sezon vonë.</p>",
             ]),
+            ("Çfarë tjetër i duhet një palestre", [
+                "<p>Një <a href=\"/web-design/\">faqe interneti</a> me çmimin, "
+                "orarin dhe fotot e sallës, gjërat që sipas këtij artikulli "
+                "njerëzit i kontrollojnë të parat. Një <a href=\"/prices/\">CRM "
+                "i thjeshtë</a> me ata që erdhën për provë, me një kujtesë për "
+                "t'i marrë në telefon brenda javës.</p>",
+                "<p><a href=\"/seo/\">SEO çdo muaj</a> që nga tetori, që faqet "
+                "e janarit të gjenden kur vjen janari. Një <a "
+                "href=\"/prices/\">logo</a> që shkon mbi një bluzë, një shishe "
+                "uji dhe vitrinën.</p>",
+            ]),
         ],
         "payoff": "Na dërgo adresën dhe të themi çfarë nuk arrin të zbulojë "
                   "ai që po zgjedh mes teje dhe vendit ngjitur.",
@@ -4315,10 +4456,10 @@ POSTS = [
 
     {
         "slug": "builders-and-contractors",
-        "src": "8eb2ca6f",
+        "src": "d8792fe7",
         "ask": ("kompani ndërtimi", "Durrës"),
         "date": "2026-08-22",
-        "updated": "2026-08-22",
+        "updated": "2026-12-04",
         "topic": "Kërkim lokal",
         "work": None,
         "service": ("/seo/", "SEO dhe kërkim lokal"),
@@ -4377,6 +4518,18 @@ POSTS = [
                 "<p>Të përgjigjesh me shkrim është mënyra më e lirë për t'u "
                 "ndarë nga ata që e bëjnë të vështirë të besosh këtë "
                 "sektor.</p>",
+            ]),
+            ("Çfarë tjetër i duhet një ndërtuesi", [
+                "<p><a href=\"/meta-ads/\">Meta ads</a> që u tregojnë një "
+                "kuzhinë ose një banjë të përfunduar pronarëve të rrugëve "
+                "përreth, sa kohë fqinjët e kujtojnë ende skelën. Një <a "
+                "href=\"/prices/\">logo</a> për furgonin, tabelën jashtë "
+                "punimeve dhe ofertën.</p>",
+                "<p>Ofertat, materialet dhe pagesat e çdo pune në <a "
+                "href=\"/systems/\">një vend të vetëm në telefon</a>, në vend "
+                "të 3 fletoreve. Një <a href=\"/prices/\">katalog</a> i "
+                "përfundimeve që ofron, nga pllakat te dyert, për klientin që "
+                "zgjedh në shtëpi.</p>",
             ]),
         ],
         "payoff": "Na dërgo adresën dhe të themi për cilat punë mund të "
@@ -7144,10 +7297,10 @@ POSTS = [
     # =============================================== INDUSTRY: HOLIDAY LETS ===
     {
         "slug": "holiday-apartments",
-        "src": "13fd4a46",
+        "src": "45c099e4",
         "ask": ("apartamente pushimi", "Durrës"),
         "date": "2026-10-07",
-        "updated": "2026-10-07",
+        "updated": "2026-12-04",
         "topic": "Faqe interneti",
         "work": "vila-flamuri",
         "service": ("/web-design/", "Faqe interneti"),
@@ -7217,6 +7370,19 @@ POSTS = [
                 "<p>Faqja që ia vlen të ndërtohet është ajo që e merr "
                 "marrëdhënien mbrapsht, dhe këtë e bën duke qenë më e lehtë "
                 "për t'i shkruar se sa është shpallja për t'u rihapur.</p>",
+            ]),
+            ("Çfarë tjetër i duhet një pronari apartamentesh", [
+                "<p>Një <a href=\"/prices/\">CRM i thjeshtë</a> me mysafirët e "
+                "kaluar, i mbajtur nga ti e jo nga portali, që mesazhi për "
+                "verën e ardhshme t'u shkojë drejt atyre që kanë qëndruar. Një "
+                "<a href=\"/prices/\">asistent AI</a> në faqe që u përgjigjet "
+                "pyetjeve për parkimin, rrugën për te plazhi dhe orarin e "
+                "hyrjes, dhe pyetjet për rezervime ia kalon WhatsApp-it "
+                "tënd.</p>",
+                "<p><a href=\"/meta-ads/\">Meta ads</a> në fund të dimrit, kur "
+                "shumë familje fillojnë të planifikojnë verën. <a "
+                "href=\"/geo/\">Kërkimi me AI</a>, për mysafirin që i kërkon "
+                "ChatGPT një apartament pranë plazhit në Durrës.</p>",
             ]),
         ],
         "payoff": "Na thuaj sa prej mysafirëve të sezonit të kaluar kishin "
@@ -7358,10 +7524,10 @@ POSTS = [
     },
     {
         "slug": "taxis-and-transfers",
-        "src": "442a11b1",
+        "src": "463f0457",
         "ask": ("taksi", "Durrës"),
         "date": "2026-10-07",
-        "updated": "2026-10-07",
+        "updated": "2026-12-04",
         "topic": "Kërkim lokal",
         "work": None,
         "service": ("/seo/", "SEO dhe kërkim lokal"),
@@ -7424,6 +7590,18 @@ POSTS = [
                 "23:40 bën një kërkim tjetër. Do një emër, një çmim dhe një "
                 "përgjigje para se të hipë, dhe ai rezervim është ende i hapur për "
                 "një taksi me faqe.</p>",
+            ]),
+            ("Çfarë tjetër i duhet një shërbimi transferte", [
+                "<p><a href=\"/geo/\">Kërkimi me AI</a>, sepse një vizitor mund "
+                "ta pyesë ChatGPT si të shkojë nga aeroporti i Tiranës në "
+                "Durrës dhe të marrë emrin e parë që i jep. <a "
+                "href=\"/meta-ads/\">Meta ads</a> në Itali në pranverë, kur "
+                "rezervohen fluturimet e verës.</p>",
+                "<p>Një <a href=\"/prices/\">automatizim</a> që e kthen çdo "
+                "kërkesë rezervimi në një takim në kalendar me numrin e "
+                "fluturimit, që asnjë ulje të mos humbasë. Një <a "
+                "href=\"/prices/\">logo</a> për derën e makinës dhe tabelën që "
+                "ngrihet te mbërritjet.</p>",
             ]),
         ],
         "payoff": "Na dërgo 3 kurset që bën më shpesh dhe sa merr për secilin, "

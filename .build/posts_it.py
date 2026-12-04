@@ -652,10 +652,10 @@ POSTS = [
     # ====================================================== INDUSTRY: WATCH ===
     {
         "slug": "watch-shops-and-jewellers",
-        "src": "9c591945",
+        "src": "ab66c833",
         "ask": ("negozio di orologi", "Durazzo"),
         "date": "2026-08-14",
-        "updated": "2026-11-19",
+        "updated": "2026-12-04",
         "topic": "Ricerca locale",
         "work": "iglisi-watch",
         "service": ("/seo/", "SEO e ricerca locale"),
@@ -724,6 +724,19 @@ POSTS = [
                 "agosto 2026, e la ricerca non sta ferma, quindi il tuo "
                 "controllo mostrerà altro.</p>",
             ]),
+            ("Cos'altro può servire a un negozio di orologi", [
+                "<p>Un <a href=\"/prices/\">catalogo</a> stampato dei pezzi "
+                "disponibili, per chi vuole pensarci a casa. <a "
+                "href=\"/meta-ads/\">Meta ads</a> quando arriva una nuova marca "
+                "o un gruppo di pezzi usati, mostrate a chi può arrivare in "
+                "auto.</p>",
+                "<p>Quando un orologio venduto al banco deve sparire anche dal "
+                "sito, serve un <a href=\"/systems/\">software fatto per il "
+                "negozio</a>, ed è quello che usa Iglisi Watch. Manuali e "
+                "certificati di garanzia si possono <a "
+                "href=\"/prices/\">portare in albanese</a> mantenendo "
+                "l'impaginazione.</p>",
+            ]),
         ],
         "payoff": "Dicci quale metà del tuo negozio è ferma, le riparazioni o "
                   "le vendite, e ti diciamo quale ricerca ti manca.",
@@ -766,10 +779,10 @@ POSTS = [
     # ==================================================== INDUSTRY: FASHION ===
     {
         "slug": "fashion-boutiques",
-        "src": "6dfdd1cf",
+        "src": "53d73cf7",
         "ask": ("boutique di abbigliamento", "Durazzo"),
         "date": "2026-08-14",
-        "updated": "2026-08-14",
+        "updated": "2026-12-04",
         "topic": "Siti web",
         "work": "victoria-boutique",
         "service": ("/web-design/", "Siti web"),
@@ -825,6 +838,18 @@ POSTS = [
                 "un'altra persona, il sito sarà fuori tempo entro la prossima "
                 "stagione e non ci puoi fare niente.</p>",
             ]),
+            ("Cos'altro può servire a una boutique", [
+                "<p><a href=\"/meta-ads/\">Meta ads</a> nella settimana in cui "
+                "arriva una nuova collezione, che portano ai capi già sul sito "
+                "e non alla home. Un <a href=\"/prices/\">logo</a> che si legge "
+                "ancora su una shopper, su un'etichetta e sullo schermo di un "
+                "telefono.</p>",
+                "<p>Un lookbook per ogni stagione, impaginato come un <a "
+                "href=\"/prices/\">catalogo</a> con le tue foto e mandato alle "
+                "clienti abituali su WhatsApp. La <a href=\"/seo/\">SEO</a> per "
+                "le marche che tieni, perché molti scrivono il nome di una "
+                "marca prima di conoscere quello di un negozio.</p>",
+            ]),
         ],
         "payoff": "Mandaci la fotografia di qualcosa che hai messo in vetrina "
                   "questa settimana, e ti diciamo quanto ci vorrebbe a metterla "
@@ -865,10 +890,10 @@ POSTS = [
     # =================================================== INDUSTRY: LINGERIE ===
     {
         "slug": "lingerie-shops",
-        "src": "43afefd6",
+        "src": "1233ca11",
         "ask": ("negozio di intimo", "Durazzo"),
         "date": "2026-08-14",
-        "updated": "2026-08-14",
+        "updated": "2026-12-04",
         "topic": "Siti web",
         "work": "intimo-bruna",
         "service": ("/web-design/", "Siti web"),
@@ -926,6 +951,17 @@ POSTS = [
                 "di comprare il carrello che ti vendono tutti perché ce "
                 "l'hanno tutti gli altri negozi.</p>",
             ]),
+            ("Cos'altro può servire a un negozio di intimo", [
+                "<p>La <a href=\"/seo/\">SEO</a> per le domande che le clienti "
+                "non fanno volentieri al banco: come veste una taglia, come "
+                "prendere le misure, che differenza c'è tra 2 modelli. Una "
+                "pagina che risponde viene letta di sera, sul telefono, senza "
+                "nessuno accanto.</p>",
+                "<p>Un <a href=\"/prices/\">CRM semplice</a> con chi ha chiesto "
+                "quale taglia, così chi aspetta che torni disponibile lo sa "
+                "prima di tutti. Un <a href=\"/prices/\">logo</a> abbastanza "
+                "discreto per la borsa con cui si esce dal negozio.</p>",
+            ]),
         ],
         "payoff": "Dicci come ti sono arrivati davvero gli ultimi 10 ordini, e "
                   "ti diciamo se un carrello ti sarebbe servito.",
@@ -965,10 +1001,10 @@ POSTS = [
     # ==================================================== INDUSTRY: HEATING ===
     {
         "slug": "heating-and-cooling-trades",
-        "src": "467ba02a",
+        "src": "4d58cd36",
         "ask": ("installatore di condizionatori", "Durazzo"),
         "date": "2026-08-14",
-        "updated": "2026-08-14",
+        "updated": "2026-12-04",
         "topic": "Ricerca locale",
         "work": "pro-affy",
         "service": ("/seo/", "SEO e ricerca locale"),
@@ -1027,6 +1063,18 @@ POSTS = [
                 "si ricordano. Niente di tutto questo costa, e tutto ha "
                 "bisogno di tempo per contare.</p>",
             ]),
+            ("Cos'altro può servire a una ditta di riscaldamento e climatizzazione", [
+                "<p>La <a href=\"/seo/\">SEO mensile</a> nei mesi tranquilli, "
+                "così le pagine sono pronte prima della prima settimana di "
+                "freddo. Un <a href=\"/prices/\">logo</a> che si legge sulla "
+                "fiancata di un furgone dall'altro lato della strada.</p>",
+                "<p>Un promemoria a ogni cliente quando scade la manutenzione "
+                "annuale, mandato da un'<a href=\"/prices/\">automazione</a> e "
+                "non affidato alla memoria. I manuali dei condizionatori e "
+                "delle caldaie che installi, <a href=\"/prices/\">in "
+                "albanese</a> con gli schemi intatti, da lasciare dopo il "
+                "lavoro.</p>",
+            ]),
         ],
         "payoff": "Dicci qual è il tuo mese più vuoto, e ti diciamo cosa "
                   "conviene avere finito prima che arrivi il freddo.",
@@ -1062,10 +1110,10 @@ POSTS = [
     # ================================================ INDUSTRY: RESTAURANTS ===
     {
         "slug": "restaurants-and-cafes",
-        "src": "e3dd2f42",
+        "src": "bce12df1",
         "ask": ("ristorante", "Durazzo"),
         "date": "2026-08-14",
-        "updated": "2026-08-14",
+        "updated": "2026-12-04",
         "topic": "Ricerca locale",
         "work": None,
         "service": ("/seo/", "SEO e ricerca locale"),
@@ -1121,6 +1169,18 @@ POSTS = [
                 "<p>Niente di tutto questo è un progetto, e tutto questo è la "
                 "parte che viene letta.</p>",
             ]),
+            ("Cos'altro può servire a un ristorante", [
+                "<p>Il menu <a href=\"/prices/\">in italiano e in inglese</a> "
+                "accanto all'albanese, impaginato come l'originale, per i "
+                "turisti d'estate che altrimenti ordinano indicando col dito. "
+                "<a href=\"/meta-ads/\">Meta ads</a> entro pochi chilometri, "
+                "nelle ore in cui si decide dove mangiare.</p>",
+                "<p>La <a href=\"/geo/\">ricerca AI</a>, perché alcuni "
+                "viaggiatori ormai chiedono a ChatGPT dove mangiare, e la "
+                "risposta nasce da ciò che è scritto su ogni locale. Un <a "
+                "href=\"/prices/\">logo</a> che funziona sull'insegna, sul menu "
+                "e sullo scontrino.</p>",
+            ]),
         ],
         "payoff": "Mandaci il menù come lo trova un cliente, e ti diciamo "
                   "quali piatti sono invisibili.",
@@ -1162,10 +1222,10 @@ POSTS = [
     # ===================================================== INDUSTRY: HOTELS ===
     {
         "slug": "hotels-and-guesthouses",
-        "src": "87895a95",
+        "src": "d37565a7",
         "ask": ("hotel", "Durazzo"),
         "date": "2026-08-14",
-        "updated": "2026-08-14",
+        "updated": "2026-12-04",
         "topic": "Ricerca AI",
         "work": "vila-flamuri",
         "service": ("/geo/", "Ricerca AI"),
@@ -1229,6 +1289,18 @@ POSTS = [
                 "scheda sulla mappa, compilata per bene, perché un ospite in "
                 "mezzo alla strada con la valigia cerca sulla mappa e basta.</p>",
             ]),
+            ("Cos'altro può servire a un piccolo hotel", [
+                "<p><a href=\"/meta-ads/\">Meta ads</a> prima della stagione, "
+                "mirate alle città da cui sono arrivati gli ospiti dell'anno "
+                "scorso. Un <a href=\"/prices/\">logo</a> per l'insegna sulla "
+                "strada, il portachiavi e la conferma di prenotazione.</p>",
+                "<p>Le informazioni sulle camere, le regole della casa e il "
+                "menu della colazione <a href=\"/prices/\">in italiano, inglese "
+                "e albanese</a>, impaginati come sono adesso. La <a "
+                "href=\"/seo/\">SEO mensile</a> tra una stagione e l'altra, "
+                "così la scheda sulla mappa e le pagine delle camere sono "
+                "aggiornate quando si comincia a cercare.</p>",
+            ]),
         ],
         "payoff": "Dicci più o meno che quota delle tue prenotazioni arriva da "
                   "un'agenzia, e ti diciamo per quali stavi pagando due volte.",
@@ -1267,10 +1339,10 @@ POSTS = [
     # ================================================ INDUSTRY: HAIRDRESSERS ===
     {
         "slug": "hairdressers-and-salons",
-        "src": "af288639",
+        "src": "cb286e13",
         "ask": ("parrucchiere", "Durazzo"),
         "date": "2026-08-14",
-        "updated": "2026-08-14",
+        "updated": "2026-12-04",
         "topic": "Siti web",
         "work": None,
         "service": ("/web-design/", "Siti web"),
@@ -1331,6 +1403,18 @@ POSTS = [
                 "sulla pagina. È anche quello che si scorre prima di decidere "
                 "di affidarti la testa.</p>",
             ]),
+            ("Cos'altro può servire a un salone", [
+                "<p>Un messaggio a ogni cliente quando sono passate le sue "
+                "solite 6 settimane, mandato da un'<a "
+                "href=\"/prices/\">automazione</a> dalla tua lista e non da "
+                "un'app che intanto mostra anche altri saloni. <a "
+                "href=\"/meta-ads/\">Meta ads</a> fatte con le foto del tuo "
+                "lavoro, mostrate a chi abita vicino.</p>",
+                "<p>Un <a href=\"/prices/\">logo</a> che si legge su un "
+                "biglietto d'appuntamento, sullo specchio e in una foto "
+                "profilo. Un <a href=\"/prices/\">listino</a> stampato per il "
+                "banco, uguale a quello del sito e impaginato con il logo.</p>",
+            ]),
         ],
         "payoff": "Dicci come prenota oggi una cliente abituale, e ti diciamo "
                   "quanto ti costa quella abitudine.",
@@ -1367,10 +1451,10 @@ POSTS = [
     # ==================================================== INDUSTRY: DENTISTS ===
     {
         "slug": "dentists-and-clinics",
-        "src": "c8ba8a13",
+        "src": "6ab3eed2",
         "ask": ("dentista", "Durazzo"),
         "date": "2026-08-14",
-        "updated": "2026-08-14",
+        "updated": "2026-12-04",
         "topic": "Siti web",
         "work": None,
         "service": ("/web-design/", "Siti web"),
@@ -1434,6 +1518,20 @@ POSTS = [
                 "sito, il che rende la scheda la metà più economica di questo "
                 "lavoro.</p>",
             ]),
+            ("Cos'altro può servire a uno studio dentistico", [
+                "<p>Le schede sui trattamenti e sulle cure dopo l'intervento <a "
+                "href=\"/prices/\">in italiano e in inglese</a>, impaginate "
+                "come gli originali, per i pazienti che viaggiano per curarsi. "
+                "La <a href=\"/geo/\">ricerca AI</a>, perché alcuni di quei "
+                "pazienti chiedono di uno studio a ChatGPT prima che a chi "
+                "conoscono.</p>",
+                "<p>Un <a href=\"/prices/\">CRM semplice</a> sul telefono della "
+                "reception, ogni richiesta con il passo successivo e un "
+                "promemoria, così un preventivo chiesto a marzo non è "
+                "dimenticato a maggio. Un <a href=\"/prices/\">logo</a> "
+                "abbastanza calmo per la sala d'attesa e il biglietto "
+                "dell'appuntamento.</p>",
+            ]),
         ],
         "payoff": "Cerca il tuo studio come lo cercherebbe un paziente, con il "
                   "nome che gli avrebbe dato un amico, e dicci cosa hai "
@@ -1473,10 +1571,10 @@ POSTS = [
     # ================================================== INDUSTRY: CAR REPAIR ===
     {
         "slug": "car-repair-and-garages",
-        "src": "3b7ddd06",
+        "src": "cabe3d20",
         "ask": ("officina meccanica", "Durazzo"),
         "date": "2026-08-14",
-        "updated": "2026-08-14",
+        "updated": "2026-12-04",
         "topic": "Ricerca locale",
         "work": None,
         "service": ("/seo/", "SEO e ricerca locale"),
@@ -1534,6 +1632,19 @@ POSTS = [
                 "cominciare e dire cosa non farai valgono più di qualsiasi "
                 "cosa una pagina possa dichiarare sulla qualità.</p>",
             ]),
+            ("Cos'altro può servire a un'officina", [
+                "<p>Un <a href=\"/systems/\">sistema per lavori e ricambi</a> "
+                "che tiene la storia di ogni auto: cosa è stato fatto, quali "
+                "pezzi sono stati montati, quanto era il preventivo. Una "
+                "traccia scritta così è anche la risposta al sospetto con cui "
+                "vive questo mestiere.</p>",
+                "<p>Un promemoria quando scade il tagliando o la revisione di "
+                "un cliente, mandato da un'<a "
+                "href=\"/prices/\">automazione</a>. <a href=\"/meta-ads/\">Meta "
+                "ads</a> prima dell'estate per il controllo del climatizzatore "
+                "e prima dell'inverno per le gomme, e un <a "
+                "href=\"/prices/\">logo</a> per l'insegna sopra la porta.</p>",
+            ]),
         ],
         "payoff": "Dicci le 3 lamentele che senti più spesso al telefono, "
                   "parola per parola, e ti facciamo vedere cosa sta digitando "
@@ -1570,10 +1681,10 @@ POSTS = [
     # =============================================== INDUSTRY: ESTATE AGENTS ===
     {
         "slug": "estate-agents",
-        "src": "db20a696",
+        "src": "1c1710c2",
         "ask": ("agenzia immobiliare", "Durazzo"),
         "date": "2026-08-14",
-        "updated": "2026-08-14",
+        "updated": "2026-12-04",
         "topic": "Meta ads",
         "work": "census-properties",
         "service": ("/meta-ads/", "Meta ads"),
@@ -1633,6 +1744,18 @@ POSTS = [
                 "brutte fotografie non ti costano solo quella vendita. Ti "
                 "costano l'incarico successivo, di qualcuno che le ha viste e "
                 "ha deciso in silenzio.</p>",
+            ]),
+            ("Cos'altro può servire a un'agenzia immobiliare", [
+                "<p>Un <a href=\"/prices/\">CRM semplice</a> per chi vende "
+                "oltre che per chi compra: ogni richiesta di valutazione in un "
+                "solo elenco, con la prossima telefonata e un promemoria. Una "
+                "ricerca immobili con mappa e preferiti, che <a "
+                "href=\"/work/census-properties/\">Census Properties</a> ha in "
+                "3 lingue.</p>",
+                "<p>La <a href=\"/seo/\">SEO</a> per le pagine di quartiere che "
+                "un venditore legge prima di scegliere l'agente. Una <a "
+                "href=\"/prices/\">brochure</a> stampata per ogni immobile che "
+                "la merita, impaginata con le tue foto.</p>",
             ]),
         ],
         "payoff": "Dicci da dove sono arrivati i tuoi ultimi 3 incarichi, e ti "
@@ -4161,10 +4284,10 @@ POSTS = [
 
     {
         "slug": "lawyers-and-notaries",
-        "src": "f42ba92b",
+        "src": "f31cffbc",
         "ask": ("avvocato", "Durazzo"),
         "date": "2026-08-22",
-        "updated": "2026-08-22",
+        "updated": "2026-12-04",
         "topic": "Ricerca locale",
         "work": None,
         "service": ("/seo/", "SEO e ricerca locale"),
@@ -4225,6 +4348,19 @@ POSTS = [
                 "<p>Metti i servizi come voci separate invece che una riga. "
                 "Ognuno è una cosa che qualcuno cerca per nome.</p>",
             ]),
+            ("Cos'altro può servire a uno studio legale", [
+                "<p>La <a href=\"/geo/\">ricerca AI</a>: alcuni ormai fanno "
+                "prima la domanda legale a ChatGPT, e lo studio che ha le "
+                "risposte per iscritto è quello che può indicare. La <a "
+                "href=\"/seo/\">SEO mensile</a>, così ogni pagina su un "
+                "documento resta giusta quando cambia una tariffa o una "
+                "procedura.</p>",
+                "<p>Un'<a href=\"/prices/\">automazione</a> che mette ogni "
+                "richiesta dal sito in un solo elenco con il giorno in cui è "
+                "arrivata, così niente resta non letto in una casella email. Un "
+                "<a href=\"/prices/\">logo</a> abbastanza sobrio per la carta "
+                "intestata e la targa sulla porta.</p>",
+            ]),
         ],
         "payoff": "Mandaci l'indirizzo e ti diciamo per quali documenti sei "
                   "trovabile e per quali no.",
@@ -4262,10 +4398,10 @@ POSTS = [
 
     {
         "slug": "gyms-and-fitness-studios",
-        "src": "a0b5f808",
+        "src": "02fae36c",
         "ask": ("palestra", "Durazzo"),
         "date": "2026-08-22",
-        "updated": "2026-08-22",
+        "updated": "2026-12-04",
         "topic": "Ricerca locale",
         "work": None,
         "service": ("/seo/", "SEO e ricerca locale"),
@@ -4324,6 +4460,17 @@ POSTS = [
                 "pagina la settimana in cui ti serve è pubblicarla una "
                 "stagione tardi.</p>",
             ]),
+            ("Cos'altro può servire a una palestra", [
+                "<p>Un <a href=\"/web-design/\">sito</a> con il prezzo, gli "
+                "orari e le foto della sala, le cose che secondo questo "
+                "articolo si controllano per prime. Un <a href=\"/prices/\">CRM "
+                "semplice</a> con chi ha fatto la prova, e un promemoria per "
+                "chiamare ciascuno entro la settimana.</p>",
+                "<p>La <a href=\"/seo/\">SEO mensile</a> da ottobre, così le "
+                "pagine di gennaio si trovano quando arriva gennaio. Un <a "
+                "href=\"/prices/\">logo</a> che funziona su una maglietta, una "
+                "borraccia e la vetrina.</p>",
+            ]),
         ],
         "payoff": "Mandaci l'indirizzo e ti diciamo cosa non riesce a "
                   "scoprire chi sta scegliendo tra te e il posto accanto.",
@@ -4357,10 +4504,10 @@ POSTS = [
 
     {
         "slug": "builders-and-contractors",
-        "src": "8eb2ca6f",
+        "src": "d8792fe7",
         "ask": ("impresa edile", "Durazzo"),
         "date": "2026-08-22",
-        "updated": "2026-08-22",
+        "updated": "2026-12-04",
         "topic": "Ricerca locale",
         "work": None,
         "service": ("/seo/", "SEO e ricerca locale"),
@@ -4420,6 +4567,18 @@ POSTS = [
                 "<p>Rispondere per iscritto è il modo più economico di "
                 "separarti da chi rende difficile fidarsi di questo "
                 "settore.</p>",
+            ]),
+            ("Cos'altro può servire a un'impresa edile", [
+                "<p><a href=\"/meta-ads/\">Meta ads</a> che mostrano una cucina "
+                "o un bagno finiti ai proprietari delle vie intorno, finché i "
+                "vicini si ricordano ancora dei ponteggi. Un <a "
+                "href=\"/prices/\">logo</a> per il furgone, il cartello fuori "
+                "dal cantiere e il preventivo.</p>",
+                "<p>Preventivi, materiali e pagamenti di ogni lavoro in <a "
+                "href=\"/systems/\">un solo posto sul telefono</a>, invece di 3 "
+                "quaderni. Un <a href=\"/prices/\">catalogo</a> delle finiture "
+                "che offri, dalle piastrelle alle porte, per il cliente che "
+                "sceglie a casa.</p>",
             ]),
         ],
         "payoff": "Mandaci l'indirizzo e ti diciamo per quali lavori "
@@ -7237,10 +7396,10 @@ POSTS = [
     # =============================================== INDUSTRY: HOLIDAY LETS ===
     {
         "slug": "holiday-apartments",
-        "src": "13fd4a46",
+        "src": "45c099e4",
         "ask": ("appartamenti per le vacanze", "Durazzo"),
         "date": "2026-10-07",
-        "updated": "2026-10-07",
+        "updated": "2026-12-04",
         "topic": "Siti web",
         "work": "vila-flamuri",
         "service": ("/web-design/", "Siti web"),
@@ -7312,6 +7471,19 @@ POSTS = [
                 "<p>Il sito che vale la pena costruire è quello che si "
                 "riprende il rapporto, e lo fa essendo più facile da scrivere "
                 "di quanto sia riaprire l'annuncio.</p>",
+            ]),
+            ("Cos'altro può servire a chi affitta appartamenti", [
+                "<p>Un <a href=\"/prices/\">CRM semplice</a> con gli ospiti "
+                "passati, tenuto da te e non dal portale, così il messaggio "
+                "sulla prossima estate arriva dritto a chi è già stato da te. "
+                "Un <a href=\"/prices/\">assistente AI</a> sul sito che "
+                "risponde su parcheggio, strada per la spiaggia e orari del "
+                "check-in, e passa le domande sulle prenotazioni al tuo "
+                "WhatsApp.</p>",
+                "<p><a href=\"/meta-ads/\">Meta ads</a> a fine inverno, quando "
+                "molte famiglie cominciano a organizzare l'estate. La <a "
+                "href=\"/geo/\">ricerca AI</a>, per l'ospite che chiede a "
+                "ChatGPT un appartamento vicino al mare a Durazzo.</p>",
             ]),
         ],
         "payoff": "Dicci quanti ospiti della scorsa stagione erano già stati "
@@ -7453,10 +7625,10 @@ POSTS = [
     },
     {
         "slug": "taxis-and-transfers",
-        "src": "442a11b1",
+        "src": "463f0457",
         "ask": ("taxi", "Durazzo"),
         "date": "2026-10-07",
-        "updated": "2026-10-07",
+        "updated": "2026-12-04",
         "topic": "Ricerca locale",
         "work": None,
         "service": ("/seo/", "SEO e ricerca locale"),
@@ -7522,6 +7694,18 @@ POSTS = [
                 "alle 23:40 fa un'altra ricerca. Vuole un nome, un prezzo e una "
                 "risposta prima di imbarcarsi, e quella prenotazione è ancora aperta "
                 "a un taxi con una pagina.</p>",
+            ]),
+            ("Cos'altro può servire a un servizio di transfer", [
+                "<p>La <a href=\"/geo/\">ricerca AI</a>, perché un turista può "
+                "chiedere a ChatGPT come andare dall'aeroporto di Tirana a "
+                "Durazzo e prendere il primo nome che gli dà. <a "
+                "href=\"/meta-ads/\">Meta ads</a> in Italia in primavera, "
+                "mentre si prenotano i voli per l'estate.</p>",
+                "<p>Un'<a href=\"/prices/\">automazione</a> che trasforma ogni "
+                "richiesta di prenotazione in un appuntamento in calendario con "
+                "il numero del volo, così nessun atterraggio sfugge. Un <a "
+                "href=\"/prices/\">logo</a> per la portiera e per il cartello "
+                "alzato agli arrivi.</p>",
             ]),
         ],
         "payoff": "Mandaci le 3 corse che fai più spesso e quanto chiedi per "
