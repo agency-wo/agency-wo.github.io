@@ -200,7 +200,7 @@ The map is your Google Business Profile and on a phone it sits above everything 
 Can you work on a site somebody else built?
 Yes, most of our work is. If the platform makes the necessary fixes impossible we'll say so straight away, rather than bill you monthly for work it won't let us do.
 What does this cost?
-€700, one time. That covers the faults on the site, what each page says, and the Google Business Profile. Several branches in three languages is a larger job, and you get that number after we look. The profile on its own starts at €80. All the prices are on one page.
+€700, one time. That covers the faults on the site, what each page says, and the Google Business Profile. Several branches in three languages is a larger job, and you get that number after we look. The profile on its own starts at €80. Keeping the work going after that is €300 a month, or €3,000 for a year. All the prices are on one page.
 Do you only work in Durres?
 Durres is where we are and where our clients are, which is why the proof on this site comes from here. The work itself is remote, so Tirana and the rest of Albania are the same job at the same rate, and we do it in Italian for businesses selling into Italy.
 Updated 4 December 2026
@@ -1436,9 +1436,9 @@ Ours is €700, one time. Four things decide any larger number, and a studio tha
 By minarank studio - 30 August 2026
 What actually moves the number
 How many pages your range genuinely needs. How much competition already sits on the words you want. Whether the site you have can be repaired or has to be rebuilt. And how many languages you publish, because each one is a separate piece of writing and a separate thing to keep current.
-Change any of those four and the figure moves a long way. That is why our price list has one SEO price, for the first job, and none by the month.
-Why the printed price is for one job
-The first job is nearly the same for everybody: the faults on the site, what each page says, and the Google Business Profile. That can have a price, and ours is €700, one time. Competing for words month after month cannot, because it depends on who already sits above you.
+Change any of those four and the figure moves a long way. That is why our price list has a price for the first job and one for the months after it, but none for competing on crowded words.
+What the printed prices cover
+The first job is nearly the same for everybody: the faults on the site, what each page says, and the Google Business Profile. That can have a price, and ours is €700, one time. So can the work each month after it: €300. Competing for crowded words cannot, because it depends on who already sits above you.
 Some of the first work costs nothing at all, and we say which parts those are before any money is discussed.
 How to read a quote you have been given
 Ask what happens in month one and what happens in month six, and see whether the answers differ. Ask what you own at the end. Ask who does the writing. A studio that sells with a senior and delivers with somebody junior is common enough that the question is fair.
@@ -1451,7 +1451,7 @@ Questions worth asking
 Is it cheaper because you are not in Italy?
 Usually, and we would rather say that plainly than pretend the reason is something more flattering. Costs are lower here. What you should compare is the work and what you own at the end, not the postcode it was done from.
 Do you charge monthly or per project?
-Once, for work that has an end: the €700 is paid one time. Competing for words has no end, because the businesses above you keep working too, so that is quoted after the audit.
+Both. The first job is €700, one time. After it, the monthly work is €300 and stops whenever you say, or €3,000 for a year. Competing for crowded words is quoted after the audit.
 What do I own if we stop?
 The domain, the code and every account, in your name from day one. That is the only arrangement that leaves you free to walk away from us without asking permission first.
 Can I start with something small?
@@ -5199,6 +5199,8 @@ No website
 Add to it
 SEOThe faults on the site, what each page says, and your Google Business Profile.
 €700one time
+Monthly SEOFaults fixed as they appear, the profile kept current, pages improved, and a note each month. €3,000 for a year.
+€300a month
 Google Business ProfileCategories, services, hours, photos and the questions people ask. SEO already includes it.
 from €80one time
 A logoVector files for print, and a small version for a browser tab.
@@ -5238,7 +5240,8 @@ Stock that matches the counter. A watch sold in the shop leaves Iglisi Watch's s
 Project pages, film and a company profile. Toni Konstruksion shows its buildings with their areas, opens on its own drone film and has a PDF in each language.
 What does SEO cost from us?
 SEO is €700, one time. It covers the faults on the site, what each page says, and your Google Business Profile with its categories, services, hours and photographs. How that work is done has its own page.
-It does not repeat by the month. New pages and more writing get a quote when you want them.
+After that, monthly SEO is €300. We fix what Search Console shows, keep your Google Business Profile current and improve the pages people already find you on. Each month you get a short note of what moved and what did not, and you can stop any month.
+A contract for a year is €3,000, two months less than paying month by month. New pages and more writing get a quote when you want them.
 The Google Business Profile on its own, without the site, starts at €80.
 What does a logo cost?
 A logo costs €120. You get vector files that print sharply at any size, and a smaller version that stays readable in a browser tab. The tests a logo has to pass are written out, with three we drew.

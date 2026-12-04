@@ -810,6 +810,10 @@ PAGES = [
                         "one time",
                         "The faults on the site, what each page says, and your "
                         "Google Business Profile."),
+                       ("Monthly SEO",
+                        "a month",
+                        "Faults fixed as they appear, the profile kept current, pages "
+                        "improved, and a note each month. €3,000 for a year."),
                        ("Google Business Profile",
                         "one time",
                         "Categories, services, hours, photos and the questions "
@@ -905,8 +909,15 @@ PAGES = [
                "categories, services, hours and photographs. <a "
                "href=\"/seo/\">How that work is done</a> has its own page."),
               ("p",
-               "It does not repeat by the month. New pages and more writing "
-               "get a quote when you want them."),
+               "After that, monthly SEO is €300. We fix what Search Console "
+               "shows, keep your Google Business Profile current and improve "
+               "the pages people already find you on. Each month you get a "
+               "short note of what moved and what did not, and you can stop "
+               "any month."),
+              ("p",
+               "A contract for a year is €3,000, two months less than paying "
+               "month by month. New pages and more writing get a quote when "
+               "you want them."),
               ("p",
                "The Google Business Profile on its own, without the site, "
                "starts at €80."),

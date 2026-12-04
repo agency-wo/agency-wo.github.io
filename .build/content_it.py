@@ -34,7 +34,7 @@ SERVICES = [
     # ------------------------------------------------------------------ SEO --
     {
         "slug": "seo",
-        "src": "d2d8998c",
+        "src": "6b8abaa1",
         "nav": "SEO",
         "schema_name": "Ottimizzazione per i motori di ricerca e ricerca locale",
         # 23 characters, the same as the English, and 41 with the suffix
@@ -172,7 +172,8 @@ SERVICES = [
              "700 €, una volta sola. Comprende i difetti del sito, quello che "
              "dice ogni pagina, e la scheda Google. Più filiali in tre lingue "
              "sono un lavoro più grande, e quel numero lo hai dopo che abbiamo "
-             "guardato. La scheda da sola parte da 80 €. "
+             "guardato. La scheda da sola parte da 80 €. Continuare il lavoro "
+             "dopo costa 300 € al mese, o 3.000 € per un anno. "
              "<a href=\"/prices/\">Tutti i prezzi</a> stanno su una "
              "pagina."),
             ("Lavorate solo a Durazzo?",

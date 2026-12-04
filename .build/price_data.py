@@ -6,7 +6,7 @@ steps). A data module: importing it does nothing."""
 # holds the words around them; js/prices.js reads them off data-cost and adds.
 # (cost, per, from): per is how it repeats, from says it is a starting price.
 PRICES = {"site": (400, 800, 1600),
-          "adds": ((700, "once", False), (80, "once", True), (120, "once", False),
+          "adds": ((700, "once", False), (300, "month", False), (80, "once", True), (120, "once", False),
                    (40, "page", False), (400, "month", True))}
 
 MONEY = {"en": ("€{n}", ","), "it": ("{n} €", "."), "sq": ("{n} €", ".")}

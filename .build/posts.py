@@ -5253,7 +5253,7 @@ POSTS = [
     {
         "slug": "what-seo-costs-in-italy",
         "date": "2026-08-30",
-        "updated": "2026-12-03",
+        "updated": "2026-12-04",
         "topic": "Local search",
         "work": None,
         "service": ("/seo/", "SEO and local search"),
@@ -5278,14 +5278,16 @@ POSTS = [
                 "has to be rebuilt. And how many languages you publish, because each one is "
                 "a separate piece of writing and a separate thing to keep current.</p>",
                 "<p>Change any of those four and the figure moves a long way. "
-                "That is why <a href=\"/prices/\">our price list</a> has one SEO "
-                "price, for the first job, and none by the month.</p>",
+                "That is why <a href=\"/prices/\">our price list</a> has a price for "
+                "the first job and one for the months after it, but none "
+                "for competing on crowded words.</p>",
             ]),
-            ("Why the printed price is for one job", [
+            ("What the printed prices cover", [
                 "<p>The first job is nearly the same for everybody: the faults "
                 "on the site, what each page says, and the Google Business "
                 "Profile. That can have a price, and ours is €700, one time. "
-                "Competing for words month after month cannot, because it "
+                "So can the work each month after it: €300. "
+                "Competing for crowded words cannot, because it "
                 "depends on who already sits above you.</p>",
                 "<p>Some of the first work costs nothing at all, and we say "
                 "which parts those are before any money is discussed.</p>",
@@ -5318,9 +5320,9 @@ POSTS = [
              "is the work and what you own at the end, not the postcode it was done "
              "from."),
             ("Do you charge monthly or per project?",
-             "Once, for work that has an end: the €700 is paid one time. "
-             "Competing for words has no end, because the businesses above you "
-             "keep working too, so that is quoted after the audit."),
+             "Both. The first job is €700, one time. After it, the monthly "
+             "work is €300 and stops whenever you say, or €3,000 for a "
+             "year. Competing for crowded words is quoted after the audit."),
             ("What do I own if we stop?",
              "The domain, the code and every account, in your name from day one. That is "
              "the only arrangement that leaves you free to walk away from us without "

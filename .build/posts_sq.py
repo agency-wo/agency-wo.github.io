@@ -5300,9 +5300,9 @@ POSTS = [
     },
     {
         "slug": "what-seo-costs-in-italy",
-        "src": "73e0a352",
+        "src": "616847cd",
         "date": "2026-08-30",
-        "updated": "2026-12-03",
+        "updated": "2026-12-04",
         "topic": "Kërkim lokal",
         "work": None,
         "service": ("/seo/", "SEO dhe kërkim lokal"),
@@ -5327,13 +5327,15 @@ POSTS = [
                 "boton, sepse secila është shkrim më vete dhe një gjë më shumë për t'u "
                 "mbajtur e përditësuar.</p>",
                 "<p>Ndrysho njërën nga ato të katra dhe shifra lëviz shumë. Prandaj <a href=\"/prices/\">lista jonë e çmimeve</a> ka një "
-                "çmim të vetëm për SEO, atë të punës së parë, dhe asnjë mujor.</p>",
+                "çmim për punën e parë dhe një për muajt pas saj, por asnjë "
+                "për konkurrimin mbi fjalët më të kërkuara.</p>",
             ]),
-            ("Pse çmimi i shkruar vlen për një punë", [
+            ("Çfarë mbulojnë çmimet e shkruara", [
                 "<p>Puna e parë është gati e njëjta për të gjithë: difektet e "
                 "faqes, çfarë thotë çdo nënfaqe, dhe profili i Google. Ajo "
                 "mund të ketë një çmim, dhe i yni është 700 €, vetëm një herë. "
-                "Të konkurrosh mbi fjalët muaj pas muaji jo, sepse varet nga "
+                "Mund ta ketë edhe puna e çdo muaji pas saj: 300 €. "
+                "Të konkurrosh mbi fjalët më të kërkuara jo, sepse varet nga "
                 "kush rri tashmë mbi ty.</p>",
                 "<p>Një pjesë e punës së parë nuk kushton asgjë, dhe themi "
                 "cila është para se të flitet për para.</p>",
@@ -5365,10 +5367,10 @@ POSTS = [
              "krahasosh është puna dhe çfarë të mbetet në fund, jo kodi postar nga i "
              "cili u bë."),
             ("Punoni me tarifë mujore apo me projekt?",
-             "Një herë, për punën që ka një fund: 700 € paguhen vetëm një "
-             "herë. Të konkurrosh mbi fjalët nuk mbaron, sepse edhe bizneset "
-             "sipër teje vazhdojnë të punojnë, ndaj ajo merr ofertë pas "
-             "auditimit."),
+             "Të dyja. Puna e parë kushton 700 €, vetëm një herë. Pas saj, "
+             "puna mujore kushton 300 € dhe ndalet kur ta thuash ti, ose "
+             "3.000 € për një vit. Konkurrimi mbi fjalët më të kërkuara merr "
+             "ofertë pas auditimit."),
             ("Çfarë më mbetet nëse ndalemi?",
              "Domeni, kodi dhe çdo llogari, në emrin tënd që ditën e parë. Është e "
              "vetmja marrëveshje që të lë të lirë të ikësh nga ne pa i kërkuar leje "
