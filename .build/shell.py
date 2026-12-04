@@ -1192,7 +1192,7 @@ def footer(lang, page_url=None, cta_heading=None, cta_note=None):
           <p>{c.FOOT_META.replace("{brand}", BRAND).replace("{dot}", DOT)}</p>
           <p class="foot-trust">{trust_line(lang)} {DOT} <a href="{LINKEDIN_URL}" target="_blank" rel="noopener">LinkedIn</a> {DOT} <a href="{GBP_REVIEW_URL}"\
  target="_blank" rel="noopener">{c.REVIEW_CTA}</a></p>
-          <p>{c.FOOT_COPYRIGHT.replace("{brand}", BRAND)}</p>
+          <p>{c.FOOT_COPYRIGHT.replace("{brand}", BRAND)} {DOT} <a href="{localise("/privacy/", lang)}">{c.FOOT_LEGAL[0]}</a> {DOT} <a href="{localise("/terms/", lang)}">{c.FOOT_LEGAL[1]}</a></p>
 {switcher(lang, page_url)}        </div>
       </footer>
       <!-- /SHARED:FOOTER -->

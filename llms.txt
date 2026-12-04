@@ -131,7 +131,9 @@ with its hreflang alternates, is in https://minarankstudio.com/sitemap.xml.
 - [What is a map listing?](https://minarankstudio.com/glossary/map-listing/): The box with your hours and reviews that sits above the ordinary results, who controls it, and why it usually matters more than the website for a business people walk into.
 - [What is ranking?](https://minarankstudio.com/glossary/ranking/): Why a single position number is usually misleading, what it hides, and the two figures worth watching instead of it.
 - [What is SEO?](https://minarankstudio.com/glossary/seo/): SEO in plain language, for somebody who runs a shop rather than a marketing department. What the work actually consists of, and how to tell which part your site is missing.
+- [Privacy notice](https://minarankstudio.com/privacy/): What this site collects, why, who else handles it, how long it is kept, and how to have your details deleted. No cookies, no tracking.
 - [SAP ABAP developer for S/4HANA](https://minarankstudio.com/sap/): An SAP ABAP developer for S/4HANA and ECC: new processes, conversions, interfaces, reports and support. Remote, in English or Italian, €20 an hour.
+- [Terms of use and work](https://minarankstudio.com/terms/): The terms for using this site and for working with us: who we work for, what the free audit is, how a project is agreed and who owns the result.
 
 The prose of every page below, in one file, is at
 https://minarankstudio.com/llms-full.txt.

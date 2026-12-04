@@ -167,6 +167,7 @@ REVIEW_CTA = "Worked with us? Say so on Google."
 # Italian says Durazzo and Albanian says Durrës.
 CLOCK_LABEL = "Local time in Durres"
 FOOT_COPYRIGHT = "&#169; 2026 {brand}"
+FOOT_LEGAL = ["Privacy", "Terms"]  # the footer links to /privacy/ and /terms/ (2026-12-04)
 
 # -- shared section headings the generators emit ---------------------------
 # These are single words and short phrases, which is exactly the class check 35

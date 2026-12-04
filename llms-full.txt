@@ -131,7 +131,7 @@ If your ad budget is too small to be worth managing, we say so instead
 of taking it. If you need a better offer rather than better marketing,
 that is the answer you get, and it costs us the job most often.
 How we work
-Updated 3 December 2026
+Updated 4 December 2026
 Questions
 Before you send anything
 What does this cost?
@@ -5779,6 +5779,52 @@ Can I do any of it myself?
 Yes, and the most valuable part is the part only you can do: asking pleased customers for reviews, and writing down what you actually know about your trade. Neither needs an agency.
 Updated 3 December 2026
 
+## Privacy notice
+https://minarankstudio.com/privacy/
+
+What we do with your details.
+This site sets no cookies and tracks nobody. What we hold is what you send us, and this page says where it goes.
+Who is responsible
+minarank studio, a web and search studio based in Durres, Albania, decides how the details described here are used. For anything about your data, write to info@minarankstudio.com or on WhatsApp.
+What we collect
+The audit form: your website address, business name, trade and town, your name, your email or WhatsApp number, and the first page you opened on this site.
+Messages you send us by email or WhatsApp, with whatever you write in them.
+Server records: as on any website, our host and network see your IP address and browser when a page loads, in order to deliver it and keep it secure.
+Nothing else. There are no cookies, no analytics and no advertising pixels, and the fonts and scripts load from this site itself. The first page you opened waits in your browser tab until you close it, and reaches us only if you send the form.
+Why we use them
+To make the audit you asked for and to answer you. It is a step you requested before any agreement, and that is the legal basis.
+To keep the site working and secure. That is our legitimate interest, and the only use of the server records.
+To do the work, if you then hire us.
+We do not sell your details, add them to a mailing list or use them for advertising.
+Who else handles them
+Web3Forms (India) receives the form and emails it to us. Its data processing agreement allows it to keep a copy for up to 3 years.
+Cloudflare (United States) runs our domain and email, holds audit requests in a queue until we start them, and serves the link to your finished audit.
+GitHub (United States) hosts this site.
+Google and Groq (United States) run the AI models that help us analyse your website. They receive its public pages and your business name, trade and town, never your name, email or number.
+WhatsApp carries the conversation if you write to us there, under its own terms.
+Our email provider stores the messages we exchange.
+Some of them are outside the EU and Albania. Each handles your details under its own data processing terms, and we will send you the safeguards that apply to any of them if you ask.
+How long we keep them
+An audit request and its audit: up to 12 months if no work follows. Then both are deleted and the link to the audit stops working.
+Work we do together: for as long as it lasts, and afterwards only what the law requires us to keep.
+Messages: deleted with the request they belong to, unless they became part of work we did together.
+Server records: kept by our host and network for their own short security periods.
+Your rights
+You can ask to see what we hold about you, to correct it, to delete it, to limit or object to how we use it, and to receive a copy you can take elsewhere. Write to info@minarankstudio.com. We answer within one month, and one line from you is enough to delete everything.
+If you think we got something wrong, you can complain to the data protection authority where you live or work: in Italy the Garante per la protezione dei dati personali, in Albania the Information and Data Protection Commissioner.
+Children
+This site and its audits are meant for businesses. We do not knowingly collect details about anyone under 16.
+Changes to this notice
+When what we do with your details changes, this page changes first, and the date at the bottom moves with it.
+Updated 4 December 2026
+Contact
+minarank studio, Durres, Albania
+info@minarankstudio.com
+WhatsApp
+Also
+Terms of use and work
+Contact
+
 ## SAP ABAP developer for S/4HANA
 https://minarankstudio.com/sap/
 
@@ -5904,3 +5950,43 @@ Custom software
 All prices
 Your ABAP code after ECC
 Start a project
+
+## Terms of use and work
+https://minarankstudio.com/terms/
+
+The terms we work on.
+Short on purpose. Whatever is not covered here goes into the written plan for your project, and that plan is the agreement.
+Who runs this site
+minarank studio, a web and search studio based in Durres, Albania, reachable at info@minarankstudio.com and on WhatsApp. The same contacts answer every question about these terms.
+Who we work for
+Businesses and professionals, for their work. Our services are offered to businesses only, not to consumers.
+The free audit
+The audit is our opinion of your website and how it is found, based on what is public on the day we make it. It is free, it commits you to nothing, and it is not a promise of rankings, visitors or sales. We may decline a request, for example for a site that is not a business.
+How a project is agreed
+Before any work starts, you receive a written plan with the price, what is included, the rounds of changes and the dates. Work starts when you accept it in writing, and if the plan and these terms ever disagree, the plan wins.
+The figures on the prices page are starting prices. The price that counts is the one in your plan.
+Changes and extra work
+The rounds of changes in your plan are included. Anything beyond them, or asked for after delivery, is quoted first and done only when you agree, at the hourly rate on the prices page.
+Who owns what
+Yours: the domain, the content and the code written for your project, from the day it is delivered.
+Ours: the tools and components we had before your project or use across projects. You keep a permanent right to use them in what we built for you.
+Third parties': fonts, libraries and services stay under their own licences, which we choose so that you can keep using them.
+Our portfolio: we may show finished work on this site. Ask, and we take yours down.
+Monthly SEO
+Monthly SEO stops at the end of any month if you tell us before the next one begins. A yearly contract runs for its full year, which is why it costs less.
+What we cannot promise
+Google, Meta and the AI assistants are run by other companies and change without notice. We promise the work in your plan, done with care, not a position in their results. Our liability for a project is limited to what was paid for it, except where the law does not allow that limit.
+What you send us
+You confirm that the texts, photographs and logos you give us are yours to use, and that the facts about your business are true. We check claims before publishing them, and we may refuse one we cannot support.
+Using this site
+The writing and images on this site are ours unless a source is named. Quoting a short passage with a link back is welcome. The articles are general information, dated when written, and not legal, tax or financial advice.
+Law and disputes
+These terms follow Albanian law. If something goes wrong we try to settle it by talking first, and if that fails, the courts of Durres decide.
+Updated 4 December 2026
+Contact
+minarank studio, Durres, Albania
+info@minarankstudio.com
+WhatsApp
+Also
+Privacy notice
+All prices

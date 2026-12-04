@@ -793,8 +793,20 @@ def sap_ld(rec, lang):
         crumb_node(url, rec["nav"], lang))
 
 
+def legal_ld(rec, lang):
+    """/privacy/ and /terms/ (2026-12-04): a plain WebPage about the studio and its crumb.
+    No FAQ and no offer: the pages state terms, they do not sell."""
+    url = S + shell.localise(rec["url"], lang)
+    org = S + shell.localise("/", lang) + "#org"
+    return graph(
+        {"@type": "WebPage", "@id": url + "#page", "url": url,
+         "name": rec["title"], "about": {"@id": org}, "inLanguage": lang},
+        crumb_node(url, rec["nav"], lang))
+
+
 LD = {"/systems/": systems_ld, "/audit/": systems_ld, "/sap/": sap_ld,
-      "/studio/": studio_ld, "/prices/": prices_ld, "/start/": start_ld}
+      "/studio/": studio_ld, "/prices/": prices_ld, "/start/": start_ld,
+      "/privacy/": legal_ld, "/terms/": legal_ld}
 
 
 # ------------------------------------------------------------------ emit ----

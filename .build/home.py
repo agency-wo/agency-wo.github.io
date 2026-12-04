@@ -448,7 +448,7 @@ FORM = {
     "send": "Send it",
     "alt": "Or <a href=\"{email_href}\">email us</a>, or" + NL +
            "<a href=\"{wa_href}\">WhatsApp</a>.",
-    "fine": "We use it for the audit, nothing else.",
+    "fine": "We use it for the audit, nothing else. <a href=\"/privacy/\">How we handle it</a>.",
     # 2026-11-19: what comes back, shown before it is asked for (/audit/#sample).
     "sample": "See a page from a real audit.",
 }

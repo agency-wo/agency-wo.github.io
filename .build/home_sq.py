@@ -358,7 +358,7 @@ PAGE = {
 # panel is narrow, the 4 error messages are read aloud when a field is invalid,
 # and each one says what to do rather than what went wrong.
 FORM = {
-    "src": "aa021ffc",
+    "src": "888de882",
 
     # "auditim i faqes" is banned, so the audit is named and its object follows
     # separately. This is also NOT chrome_sq.BAND_CTA ("Merr një auditim
@@ -392,6 +392,6 @@ FORM = {
     "send": "Dërgoje",
     "alt": "Ose <a href=\"{email_href}\">na shkruaj një email</a>, ose" + NL +
            "<a href=\"{wa_href}\">WhatsApp</a>.",
-    "fine": "E përdorim për auditimin, asgjë tjetër.",
+    "fine": "E përdorim për auditimin, asgjë tjetër. <a href=\"/privacy/\">Si e trajtojmë</a>.",
     "sample": "Shiko një faqe nga një auditim i vërtetë.",
 }

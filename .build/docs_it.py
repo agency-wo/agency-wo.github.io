@@ -513,7 +513,7 @@ PAGES = [
     # inglese: sono nomi propri, elencati in glossary.KEEP_ENGLISH.
     {
         "url": "/audit/",
-     "src": "56a53914",
+     "src": "9318d2dd",
         "nav": "L'audit",
         # 30 caratteri sui 52 che il budget lascia dopo " · minarank studio".
         "title": "Cosa misura l'audit gratuito",
@@ -560,12 +560,9 @@ PAGES = [
             "send": "Mandalo",
             "alt": "Preferisci scrivere? {email}," + NL +
                    "oppure <a href=\"{wa_href}\">WhatsApp</a>.",
-            "fine": "Teniamo l'indirizzo, il tuo nome, la tua email o il tuo numero e la pagina "
-                    "da cui" + NL +
-                    "sei arrivato. Servono per fare l'audit e per risponderti, "
-                    "e non vanno" + NL +
-                    "altrove. Il modulo passa da Web3Forms. Una riga a "
-                    "{email_delete}" + NL +
+            "fine": "Teniamo l'indirizzo, il tuo nome, la tua email o il tuo numero e la pagina da cui" + NL +
+                    "sei arrivato, per fare l'audit e risponderti. Il modulo passa da Web3Forms, e" + NL +
+                    "<a href=\"/privacy/\">l'informativa sulla privacy</a> dice chi altro li tratta. Una riga a {email_delete}" + NL +
                     "cancella tutto.",
         },
         "blocks": [
@@ -971,7 +968,7 @@ PAGES = [
     # ---------------------------------------------------------------- START --
     {
         "url": "/start/",
-     "src": "d5f9624b",
+     "src": "14c4c46f",
         "nav": "Inizia un progetto",
         "title": "Audit gratuito del sito",
         # 159 characters, down from 171, which overflowed the snippet.
@@ -1033,9 +1030,9 @@ PAGES = [
             "alt": "Preferisci non compilare un modulo? Scrivi a" + NL +
                    "{email} oppure" + NL +
                    "<a href=\"{wa_href}\">mandaci un messaggio su WhatsApp</a>.",
-            "fine": "Teniamo nome, email o numero, sito e la pagina da cui arrivi," + NL +
-                    "solo per fare questo audit e risponderti. Il modulo gira su Web3Forms, non passiamo" + NL +
-                    "i tuoi dati a nessun altro, e una riga a" + NL +
+            "fine": "Teniamo il tuo nome, la tua email o il numero, il sito e la pagina da cui" + NL +
+                    "sei arrivato, solo per fare questo audit e risponderti. Il modulo usa Web3Forms, e" + NL +
+                    "<a href=\"/privacy/\">l'informativa sulla privacy</a> elenca chiunque altro li tratti. Una riga a" + NL +
                     "{email_delete}" + NL +
                     "li cancella.",
         },
@@ -1132,5 +1129,217 @@ PAGES = [
         ]),
         "cta": "Oppure dicci solo ciao.",
         "cta_note": "Un paragrafo su cosa offri basta per cominciare.",
+    },
+    # -------------------------------------------------------------- PRIVACY --
+    {
+        "url": "/privacy/",
+     "src": "8cb8602a",
+        "nav": "Privacy",
+        "title": "Informativa sulla privacy",
+        "description": "Cosa raccoglie questo sito, perché, chi altro lo tratta, per "
+                       "quanto lo conserviamo e come far cancellare i tuoi dati. Niente "
+                       "cookie, nessun tracciamento.",
+        "og_desc": "Niente cookie, nessun tracciamento, e una riga per far cancellare i tuoi dati.",
+        "h1": "Cosa facciamo con i tuoi dati.",
+        "standfirst": "Questo sito non usa cookie e non traccia nessuno. Teniamo solo "
+                      "quello che ci mandi, e questa pagina dice dove va.",
+        "blocks": [
+            ("h2", "Chi è il titolare"),
+            ("p", "{brand}, studio web e di ricerca con sede a Durazzo, in Albania, "
+                  "decide come vengono usati i dati descritti qui. Per qualsiasi cosa "
+                  "sui tuoi dati, scrivi a {email_delete} o su <a "
+                  "href=\"{wa_href}\">WhatsApp</a>."),
+
+            ("h2", "Cosa raccogliamo"),
+            ("ul", ["<strong>Il modulo dell'audit:</strong> l'indirizzo del tuo sito, "
+                    "il nome dell'attività, il settore e la città, il tuo nome, la tua "
+                    "email o il numero WhatsApp, e la prima pagina che hai aperto su "
+                    "questo sito.",
+                    "<strong>I messaggi</strong> che ci mandi via email o WhatsApp, con "
+                    "quello che ci scrivi.",
+                    "<strong>I registri del server:</strong> come su ogni sito, il "
+                    "nostro hosting e la nostra rete vedono il tuo indirizzo IP e il "
+                    "browser quando si carica una pagina, per consegnarla e tenerla "
+                    "sicura."]),
+            ("p", "Nient'altro. Non ci sono cookie, statistiche o pixel pubblicitari, e "
+                  "font e script si caricano da questo sito. La prima pagina che hai "
+                  "aperto resta nella scheda del browser finché non la chiudi, e ci "
+                  "arriva solo se invii il modulo."),
+
+            ("h2", "Perché li usiamo"),
+            ("ul", ["<strong>Per preparare l'audit che hai chiesto e risponderti.</strong> "
+                    "È un passo che hai richiesto prima di qualsiasi accordo, e questa "
+                    "è la base giuridica.",
+                    "<strong>Per far funzionare il sito in sicurezza.</strong> È un "
+                    "nostro legittimo interesse, e l'unico uso dei registri del server.",
+                    "<strong>Per svolgere il lavoro,</strong> se poi ci incarichi."]),
+            ("p", "Non vendiamo i tuoi dati, non li aggiungiamo a liste di contatti e "
+                  "non li usiamo per la pubblicità."),
+
+            ("h2", "Chi altro li tratta"),
+            ("ul", ["<strong>Web3Forms</strong> (India) riceve il modulo e ce lo invia "
+                    "per email. Il suo accordo sul trattamento dei dati le consente di "
+                    "conservarne una copia fino a 3 anni.",
+                    "<strong>Cloudflare</strong> (Stati Uniti) gestisce il nostro "
+                    "dominio e la posta, tiene le richieste di audit in coda finché non "
+                    "le avviamo, e serve il link all'audit finito.",
+                    "<strong>GitHub</strong> (Stati Uniti) ospita questo sito.",
+                    "<strong>Google e Groq</strong> (Stati Uniti) fanno girare i modelli "
+                    "di AI che ci aiutano ad analizzare il tuo sito. Ricevono le sue "
+                    "pagine pubbliche e il nome, il settore e la città della tua "
+                    "attività, mai il tuo nome, la tua email o il tuo numero.",
+                    "<strong>WhatsApp</strong> porta la conversazione se ci scrivi lì, "
+                    "secondo le sue condizioni.",
+                    "<strong>Il nostro fornitore di posta</strong> conserva i messaggi "
+                    "che ci scambiamo."]),
+            ("p", "Alcuni si trovano fuori dall'UE e dall'Albania. Ognuno tratta i tuoi "
+                  "dati secondo le proprie condizioni sul trattamento, e se ce lo chiedi "
+                  "ti mandiamo le garanzie che valgono per ciascuno."),
+
+            ("h2", "Per quanto li conserviamo"),
+            ("ul", ["<strong>Una richiesta di audit e il suo audit:</strong> fino a 12 "
+                    "mesi se non segue nessun lavoro. Poi vengono cancellati entrambi e "
+                    "il link all'audit smette di funzionare.",
+                    "<strong>Il lavoro fatto insieme:</strong> finché dura, e dopo solo "
+                    "ciò che la legge ci obbliga a conservare.",
+                    "<strong>I messaggi:</strong> cancellati con la richiesta a cui "
+                    "appartengono, a meno che non siano diventati parte di un lavoro "
+                    "fatto insieme.",
+                    "<strong>I registri del server:</strong> conservati dal nostro "
+                    "hosting e dalla nostra rete per i loro brevi periodi di "
+                    "sicurezza."]),
+
+            ("h2", "I tuoi diritti"),
+            ("p", "Puoi chiedere di vedere cosa conserviamo su di te, di correggerlo, di "
+                  "cancellarlo, di limitarne o opporti all'uso, e di riceverne una copia "
+                  "da portare altrove. Scrivi a {email_delete}. Rispondiamo entro un "
+                  "mese, e una riga basta per cancellare tutto."),
+            ("p", "Se pensi che abbiamo sbagliato qualcosa, puoi rivolgerti all'autorità "
+                  "per la protezione dei dati del paese in cui vivi o lavori: in Italia "
+                  "il <a href=\"https://www.garanteprivacy.it/\" target=\"_blank\" "
+                  "rel=\"noopener\">Garante per la protezione dei dati personali</a>, in "
+                  "Albania il <a href=\"https://idp.al/\" target=\"_blank\" "
+                  "rel=\"noopener\">Commissario per il diritto all'informazione e la "
+                  "protezione dei dati personali</a>."),
+
+            ("h2", "Minori"),
+            ("p", "Questo sito e i suoi audit sono pensati per le attività. Non "
+                  "raccogliamo consapevolmente dati di persone con meno di 16 anni."),
+
+            ("h2", "Modifiche a questa informativa"),
+            ("p", "Quando cambia ciò che facciamo con i tuoi dati, questa pagina cambia "
+                  "per prima, e la data in fondo si aggiorna."),
+        ],
+        "aside": ("Dettagli", [
+            ("Contatti", [
+                ("p", "{brand}, Durazzo, Albania<br>" + NL +
+                      "{email}<br>" + NL +
+                      "<a href=\"{wa_href}\">WhatsApp</a>"),
+            ]),
+            ("Vedi anche", [
+                ("links", [("/terms/", "Termini d'uso e di lavoro"), ("/start/", "Contatti")]),
+            ]),
+        ]),
+        "cta": "Qualcosa non è chiaro?",
+        "cta_note": "Chiedici. Lo stesso indirizzo risponde alle domande sui tuoi dati e "
+                    "sul tuo sito.",
+    },
+    # ---------------------------------------------------------------- TERMS --
+    {
+        "url": "/terms/",
+     "src": "960da7ff",
+        "nav": "Termini",
+        "title": "Termini d'uso e di lavoro",
+        "description": "I termini per usare questo sito e lavorare con noi: per chi "
+                       "lavoriamo, cos'è l'audit gratuito, come si concorda un progetto e "
+                       "di chi è il risultato.",
+        "og_desc": "Per chi lavoriamo, cos'è l'audit e di chi è il risultato.",
+        "h1": "Le condizioni con cui lavoriamo.",
+        "standfirst": "Brevi di proposito. Quello che qui non c'è va nel piano scritto "
+                      "del tuo progetto, e quel piano è l'accordo.",
+        "blocks": [
+            ("h2", "Chi gestisce questo sito"),
+            ("p", "{brand}, studio web e di ricerca con sede a Durazzo, in Albania, "
+                  "raggiungibile a {email} e su <a href=\"{wa_href}\">WhatsApp</a>. Gli "
+                  "stessi contatti rispondono a ogni domanda su questi termini."),
+
+            ("h2", "Per chi lavoriamo"),
+            ("p", "Attività e professionisti, per il loro lavoro. I nostri servizi sono "
+                  "offerti solo alle imprese, non ai consumatori."),
+
+            ("h2", "L'audit gratuito"),
+            ("p", "L'audit è la nostra opinione sul tuo sito e su come viene trovato, "
+                  "basata su ciò che è pubblico il giorno in cui lo facciamo. È "
+                  "gratuito, non ti impegna a nulla e non promette posizioni, visite o "
+                  "vendite. Possiamo rifiutare una richiesta, per esempio per un sito "
+                  "che non è di un'attività."),
+
+            ("h2", "Come si concorda un progetto"),
+            ("p", "Prima che inizi qualsiasi lavoro ricevi un piano scritto con il "
+                  "prezzo, cosa include, i giri di modifiche e le date. Il lavoro parte "
+                  "quando lo accetti per iscritto, e se il piano e questi termini non "
+                  "coincidono, vale il piano."),
+            ("p", "Le cifre della <a href=\"/prices/\">pagina dei prezzi</a> sono prezzi "
+                  "di partenza. Conta il prezzo scritto nel tuo piano."),
+
+            ("h2", "Modifiche e lavoro extra"),
+            ("p", "I giri di modifiche del piano sono inclusi. Quello che va oltre, o che "
+                  "chiedi dopo la consegna, ti viene preventivato prima e fatto solo se "
+                  "sei d'accordo, alla tariffa oraria della pagina dei prezzi."),
+
+            ("h2", "Di chi è cosa"),
+            ("ul", ["<strong>Tuo:</strong> il dominio, i contenuti e il codice scritto "
+                    "per il tuo progetto, dal giorno della consegna.",
+                    "<strong>Nostro:</strong> gli strumenti e i componenti che avevamo "
+                    "prima del tuo progetto o che usiamo in più progetti. Mantieni un "
+                    "diritto permanente di usarli in ciò che abbiamo costruito per te.",
+                    "<strong>Di terzi:</strong> font, librerie e servizi restano sotto le "
+                    "loro licenze, che scegliamo in modo che tu possa continuare a "
+                    "usarli.",
+                    "<strong>Il nostro portfolio:</strong> possiamo mostrare i lavori "
+                    "finiti su questo sito. Chiedicelo e togliamo il tuo."]),
+
+            ("h2", "SEO mensile"),
+            ("p", "La SEO mensile si ferma alla fine di qualsiasi mese, se ce lo dici "
+                  "prima che inizi il successivo. Un contratto annuale dura tutto "
+                  "l'anno, ed è per questo che costa meno."),
+
+            ("h2", "Cosa non possiamo promettere"),
+            ("p", "Google, Meta e gli assistenti AI sono gestiti da altre aziende e "
+                  "cambiano senza preavviso. Promettiamo il lavoro del piano, fatto con "
+                  "cura, non una posizione nei loro risultati. La nostra responsabilità "
+                  "per un progetto è limitata a quanto pagato per esso, salvo dove la "
+                  "legge non consente questo limite."),
+
+            ("h2", "Quello che ci mandi"),
+            ("p", "Confermi di poter usare i testi, le foto e i loghi che ci dai, e che i "
+                  "fatti sulla tua attività sono veri. Controlliamo le affermazioni prima "
+                  "di pubblicarle, e possiamo rifiutarne una che non possiamo "
+                  "sostenere."),
+
+            ("h2", "Usare questo sito"),
+            ("p", "Testi e immagini di questo sito sono nostri, salvo dove è indicata una "
+                  "fonte. Citare un breve passaggio con un link è benvenuto. Gli articoli "
+                  "sono informazione generale, datata quando è scritta, e non consulenza "
+                  "legale, fiscale o finanziaria."),
+
+            ("h2", "Legge e controversie"),
+            ("p", "Questi termini seguono la legge albanese. Se qualcosa va storto "
+                  "proviamo prima a risolverlo parlandone, e se non basta decide il "
+                  "tribunale di Durazzo."),
+        ],
+        "aside": ("Dettagli", [
+            ("Contatti", [
+                ("p", "{brand}, Durazzo, Albania<br>" + NL +
+                      "{email}<br>" + NL +
+                      "<a href=\"{wa_href}\">WhatsApp</a>"),
+            ]),
+            ("Vedi anche", [
+                ("links", [("/privacy/", "Informativa sulla privacy"), ("/prices/", "Tutti i prezzi")]),
+            ]),
+        ]),
+        "cta": "Vuoi questi termini con le tue cifre?",
+        "cta_note": "Ogni piano che mandiamo li ripete con il prezzo e le date del tuo "
+                    "progetto. Si parte dall'audit gratuito o da un messaggio.",
     },
 ]

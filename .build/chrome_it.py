@@ -83,6 +83,7 @@ SRC = {
     "FOOT_COPYRIGHT": "387ea80f",
     "FOOT_HEADINGS": "8a193087",
     "FOOT_LABELS": "d06e4fe8",
+    "FOOT_LEGAL": "fd375bd3",
     "FOOT_META": "77f25e44",
     "HEAD_CTA": "d17fa7ec",
     "JS_ERROR": "e3741a63",
@@ -277,6 +278,7 @@ REVIEW_CTA = "Hai lavorato con noi? Dillo su Google."
 FOOT_META = "{brand} {dot} Durazzo, Albania {dot} Lavoriamo in italiano, inglese e albanese"
 CLOCK_LABEL = "Ora locale a Durazzo"
 FOOT_COPYRIGHT = "&#169; 2026 {brand}"
+FOOT_LEGAL = ["Privacy", "Termini"]
 
 # -- shared section headings the generators emit ---------------------------
 # These are single words and short phrases, which is exactly the class check 35

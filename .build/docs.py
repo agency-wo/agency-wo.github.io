@@ -575,11 +575,9 @@ PAGES = [
             "send": "Send it",
             "alt": "Rather just write? {email}," + NL +
                    "or <a href=\"{wa_href}\">WhatsApp</a>.",
-            "fine": "We keep the address, your name, your email or number and the page "
-                    "you came" + NL +
-                    "in on. They run the audit and the reply, and go nowhere "
-                    "else. The form" + NL +
-                    "posts to Web3Forms. One line to {email_delete}" + NL +
+            "fine": "We keep the address, your name, your email or number and the page you came" + NL +
+                    "in on, to run the audit and the reply. The form posts to Web3Forms, and" + NL +
+                    "<a href=\"/privacy/\">the privacy notice</a> says who else handles them. One line to {email_delete}" + NL +
                     "removes the lot.",
         },
         "blocks": [
@@ -1060,8 +1058,8 @@ PAGES = [
                    "{email} or" + NL +
                    "<a href=\"{wa_href}\">message on WhatsApp</a>.",
             "fine": "We keep your name, email or number, website and the page you" + NL +
-                    "arrived on, only to run this audit and reply. The form runs on Web3Forms, we pass your" + NL +
-                    "details to nobody else, and one line to" + NL +
+                    "arrived on, only to run this audit and reply. The form runs on Web3Forms, and" + NL +
+                    "<a href=\"/privacy/\">the privacy notice</a> lists everyone else who handles them. One line to" + NL +
                     "{email_delete}" + NL +
                     "deletes them.",
         },
@@ -1170,5 +1168,218 @@ PAGES = [
         ]),
         "cta": "Or just say hello.",
         "cta_note": "A paragraph about what you offer is enough to start.",
+    },
+    # -------------------------------------------------------------- PRIVACY --
+    # 2026-12-04 (the owner: "want to be legally okay with this website"). Says what the
+    # site really does: one form through Web3Forms, no cookies, no analytics, the landing
+    # page held in sessionStorage. The flow behind the form (email routing, the intake
+    # queue, the audit's AI step, the audit link) was read from the Minafy code that day.
+    # Retention: 12 months, which the queue and the audit links must honour (WAITING.md).
+    {
+        "url": "/privacy/",
+        "nav": "Privacy",
+        "title": "Privacy notice",
+        "description": "What this site collects, why, who else handles it, how long it "
+                       "is kept, and how to have your details deleted. No cookies, no "
+                       "tracking.",
+        "og_desc": "No cookies, no tracking, and one line to have your details deleted.",
+        "h1": "What we do with your details.",
+        "standfirst": "This site sets no cookies and tracks nobody. What we hold is what "
+                      "you send us, and this page says where it goes.",
+        "blocks": [
+            ("h2", "Who is responsible"),
+            ("p", "{brand}, a web and search studio based in Durres, Albania, decides "
+                  "how the details described here are used. For anything about your "
+                  "data, write to {email_delete} or on <a href=\"{wa_href}\">WhatsApp</a>."),
+
+            ("h2", "What we collect"),
+            ("ul", ["<strong>The audit form:</strong> your website address, business "
+                    "name, trade and town, your name, your email or WhatsApp number, and "
+                    "the first page you opened on this site.",
+                    "<strong>Messages</strong> you send us by email or WhatsApp, with "
+                    "whatever you write in them.",
+                    "<strong>Server records:</strong> as on any website, our host and "
+                    "network see your IP address and browser when a page loads, in "
+                    "order to deliver it and keep it secure."]),
+            ("p", "Nothing else. There are no cookies, no analytics and no advertising "
+                  "pixels, and the fonts and scripts load from this site itself. The "
+                  "first page you opened waits in your browser tab until you close it, "
+                  "and reaches us only if you send the form."),
+
+            ("h2", "Why we use them"),
+            ("ul", ["<strong>To make the audit you asked for and to answer you.</strong> "
+                    "It is a step you requested before any agreement, and that is the "
+                    "legal basis.",
+                    "<strong>To keep the site working and secure.</strong> That is our "
+                    "legitimate interest, and the only use of the server records.",
+                    "<strong>To do the work,</strong> if you then hire us."]),
+            ("p", "We do not sell your details, add them to a mailing list or use them "
+                  "for advertising."),
+
+            ("h2", "Who else handles them"),
+            ("ul", ["<strong>Web3Forms</strong> (India) receives the form and emails it "
+                    "to us. Its data processing agreement allows it to keep a copy for "
+                    "up to 3 years.",
+                    "<strong>Cloudflare</strong> (United States) runs our domain and "
+                    "email, holds audit requests in a queue until we start them, and "
+                    "serves the link to your finished audit.",
+                    "<strong>GitHub</strong> (United States) hosts this site.",
+                    "<strong>Google and Groq</strong> (United States) run the AI models "
+                    "that help us analyse your website. They receive its public pages "
+                    "and your business name, trade and town, never your name, email or "
+                    "number.",
+                    "<strong>WhatsApp</strong> carries the conversation if you write to "
+                    "us there, under its own terms.",
+                    "<strong>Our email provider</strong> stores the messages we "
+                    "exchange."]),
+            ("p", "Some of them are outside the EU and Albania. Each handles your "
+                  "details under its own data processing terms, and we will send you "
+                  "the safeguards that apply to any of them if you ask."),
+
+            ("h2", "How long we keep them"),
+            ("ul", ["<strong>An audit request and its audit:</strong> up to 12 months "
+                    "if no work follows. Then both are deleted and the link to the "
+                    "audit stops working.",
+                    "<strong>Work we do together:</strong> for as long as it lasts, and "
+                    "afterwards only what the law requires us to keep.",
+                    "<strong>Messages:</strong> deleted with the request they belong "
+                    "to, unless they became part of work we did together.",
+                    "<strong>Server records:</strong> kept by our host and network for "
+                    "their own short security periods."]),
+
+            ("h2", "Your rights"),
+            ("p", "You can ask to see what we hold about you, to correct it, to delete "
+                  "it, to limit or object to how we use it, and to receive a copy you "
+                  "can take elsewhere. Write to {email_delete}. We answer within one "
+                  "month, and one line from you is enough to delete everything."),
+            ("p", "If you think we got something wrong, you can complain to the data "
+                  "protection authority where you live or work: in Italy the <a "
+                  "href=\"https://www.garanteprivacy.it/\" target=\"_blank\" "
+                  "rel=\"noopener\">Garante per la protezione dei dati personali</a>, "
+                  "in Albania the <a href=\"https://idp.al/\" target=\"_blank\" "
+                  "rel=\"noopener\">Information and Data Protection Commissioner</a>."),
+
+            ("h2", "Children"),
+            ("p", "This site and its audits are meant for businesses. We do not "
+                  "knowingly collect details about anyone under 16."),
+
+            ("h2", "Changes to this notice"),
+            ("p", "When what we do with your details changes, this page changes first, "
+                  "and the date at the bottom moves with it."),
+        ],
+        "aside": ("Details", [
+            ("Contact", [
+                ("p", "{brand}, Durres, Albania<br>" + NL +
+                      "{email}<br>" + NL +
+                      "<a href=\"{wa_href}\">WhatsApp</a>"),
+            ]),
+            ("Also", [
+                ("links", [("/terms/", "Terms of use and work"), ("/start/", "Contact")]),
+            ]),
+        ]),
+        "cta": "Something here unclear?",
+        "cta_note": "Ask us. The same address answers questions about your details and "
+                    "about your website.",
+    },
+    # ---------------------------------------------------------------- TERMS --
+    # 2026-12-04, with /privacy/. The terms a client would otherwise only meet in the
+    # plan, said once: businesses only, the audit is an opinion, the plan is the
+    # agreement, what is whose. Figures stay on /prices/ (rule 25), never retyped here.
+    # "Ours" (tools reused across projects) is what lets an engine be offered to others.
+    {
+        "url": "/terms/",
+        "nav": "Terms",
+        "title": "Terms of use and work",
+        "description": "The terms for using this site and for working with us: who we "
+                       "work for, what the free audit is, how a project is agreed and "
+                       "who owns the result.",
+        "og_desc": "Who we work for, what the audit is, and who owns the result.",
+        "h1": "The terms we work on.",
+        "standfirst": "Short on purpose. Whatever is not covered here goes into the "
+                      "written plan for your project, and that plan is the agreement.",
+        "blocks": [
+            ("h2", "Who runs this site"),
+            ("p", "{brand}, a web and search studio based in Durres, Albania, reachable "
+                  "at {email} and on <a href=\"{wa_href}\">WhatsApp</a>. The same "
+                  "contacts answer every question about these terms."),
+
+            ("h2", "Who we work for"),
+            ("p", "Businesses and professionals, for their work. Our services are "
+                  "offered to businesses only, not to consumers."),
+
+            ("h2", "The free audit"),
+            ("p", "The audit is our opinion of your website and how it is found, based "
+                  "on what is public on the day we make it. It is free, it commits you "
+                  "to nothing, and it is not a promise of rankings, visitors or sales. "
+                  "We may decline a request, for example for a site that is not a "
+                  "business."),
+
+            ("h2", "How a project is agreed"),
+            ("p", "Before any work starts, you receive a written plan with the price, "
+                  "what is included, the rounds of changes and the dates. Work starts "
+                  "when you accept it in writing, and if the plan and these terms ever "
+                  "disagree, the plan wins."),
+            ("p", "The figures on <a href=\"/prices/\">the prices page</a> are starting "
+                  "prices. The price that counts is the one in your plan."),
+
+            ("h2", "Changes and extra work"),
+            ("p", "The rounds of changes in your plan are included. Anything beyond "
+                  "them, or asked for after delivery, is quoted first and done only when "
+                  "you agree, at the hourly rate on the prices page."),
+
+            ("h2", "Who owns what"),
+            ("ul", ["<strong>Yours:</strong> the domain, the content and the code "
+                    "written for your project, from the day it is delivered.",
+                    "<strong>Ours:</strong> the tools and components we had before your "
+                    "project or use across projects. You keep a permanent right to use "
+                    "them in what we built for you.",
+                    "<strong>Third parties':</strong> fonts, libraries and services stay "
+                    "under their own licences, which we choose so that you can keep "
+                    "using them.",
+                    "<strong>Our portfolio:</strong> we may show finished work on this "
+                    "site. Ask, and we take yours down."]),
+
+            ("h2", "Monthly SEO"),
+            ("p", "Monthly SEO stops at the end of any month if you tell us before the "
+                  "next one begins. A yearly contract runs for its full year, which is "
+                  "why it costs less."),
+
+            ("h2", "What we cannot promise"),
+            ("p", "Google, Meta and the AI assistants are run by other companies and "
+                  "change without notice. We promise the work in your plan, done with "
+                  "care, not a position in their results. Our liability for a project is "
+                  "limited to what was paid for it, except where the law does not allow "
+                  "that limit."),
+
+            ("h2", "What you send us"),
+            ("p", "You confirm that the texts, photographs and logos you give us are "
+                  "yours to use, and that the facts about your business are true. We "
+                  "check claims before publishing them, and we may refuse one we cannot "
+                  "support."),
+
+            ("h2", "Using this site"),
+            ("p", "The writing and images on this site are ours unless a source is "
+                  "named. Quoting a short passage with a link back is welcome. The "
+                  "articles are general information, dated when written, and not legal, "
+                  "tax or financial advice."),
+
+            ("h2", "Law and disputes"),
+            ("p", "These terms follow Albanian law. If something goes wrong we try to "
+                  "settle it by talking first, and if that fails, the courts of Durres "
+                  "decide."),
+        ],
+        "aside": ("Details", [
+            ("Contact", [
+                ("p", "{brand}, Durres, Albania<br>" + NL +
+                      "{email}<br>" + NL +
+                      "<a href=\"{wa_href}\">WhatsApp</a>"),
+            ]),
+            ("Also", [
+                ("links", [("/privacy/", "Privacy notice"), ("/prices/", "All prices")]),
+            ]),
+        ]),
+        "cta": "Want these terms with your figures in them?",
+        "cta_note": "Every plan we send repeats them with your project's price and "
+                    "dates. It starts with the free audit or a message.",
     },
 ]

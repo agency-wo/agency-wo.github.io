@@ -503,7 +503,7 @@ PAGES = [
     # anglisht: janë emra të përveçëm, në glossary.KEEP_ENGLISH.
     {
         "url": "/audit/",
-     "src": "56a53914",
+     "src": "9318d2dd",
         "nav": "Auditimi",
         # 25 shkronja nga 52 që lë buxheti pas " · minarank studio".
         "title": "Çfarë mat auditimi falas",
@@ -550,12 +550,9 @@ PAGES = [
             "send": "Dërgoje",
             "alt": "Do më mirë të shkruash? {email}," + NL +
                    "ose <a href=\"{wa_href}\">WhatsApp</a>.",
-            "fine": "Mbajmë adresën, emrin tënd, email-in ose numrin tënd dhe faqen nga ku "
-                    "erdhe." + NL +
-                    "Shërbejnë për të bërë auditimin dhe për të të kthyer "
-                    "përgjigje, dhe nuk" + NL +
-                    "shkojnë gjetkë. Formulari kalon nga Web3Forms. Një rresht "
-                    "te {email_delete}" + NL +
+            "fine": "Mbajmë adresën, emrin tënd, email-in ose numrin tënd dhe faqen nga ku erdhe," + NL +
+                    "për të bërë auditimin dhe për të të kthyer përgjigje. Formulari kalon nga Web3Forms, dhe" + NL +
+                    "<a href=\"/privacy/\">njoftimi për privatësinë</a> tregon kush tjetër i përpunon. Një rresht te {email_delete}" + NL +
                     "i fshin të gjitha.",
         },
         "blocks": [
@@ -957,7 +954,7 @@ PAGES = [
     # ---------------------------------------------------------------- START --
     {
         "url": "/start/",
-     "src": "d5f9624b",
+     "src": "14c4c46f",
         "nav": "Nis një projekt",
         "title": "Auditim falas",
         # 158 characters, down from 181, the worst overflow on the site.
@@ -1022,8 +1019,8 @@ PAGES = [
                    "<a href=\"{wa_href}\">na dërgo mesazh në WhatsApp</a>.",
             "fine": "I mbajmë emrin, email-in ose numrin, faqen dhe adresën nga ku" + NL +
                     "erdhe, vetëm për të bërë këtë auditim dhe për t'u përgjigjur. Formulari punon me" + NL +
-                    "Web3Forms, të dhënat e tua nuk ia japim askujt tjetër, dhe" + NL +
-                    "një rresht te {email_delete}" + NL +
+                    "Web3Forms, dhe <a href=\"/privacy/\">njoftimi për privatësinë</a> rendit këdo tjetër që i përpunon. Një rresht te" + NL +
+                    "{email_delete}" + NL +
                     "i fshin.",
         },
         "blocks": [
@@ -1120,5 +1117,215 @@ PAGES = [
         ]),
         "cta": "Ose thjesht përshëndet.",
         "cta_note": "Një paragraf për atë që ofron mjafton për të nisur.",
+    },
+    # -------------------------------------------------------------- PRIVACY --
+    {
+        "url": "/privacy/",
+     "src": "8cb8602a",
+        "nav": "Privatësia",
+        "title": "Njoftimi për privatësinë",
+        "description": "Çfarë mbledh kjo faqe, pse, kush tjetër i përpunon, sa kohë i "
+                       "mbajmë dhe si t'i fshish të dhënat e tua. Pa cookie, pa gjurmim.",
+        "og_desc": "Pa cookie, pa gjurmim, dhe një rresht mjafton për t'i fshirë të dhënat e tua.",
+        "h1": "Çfarë bëjmë me të dhënat e tua.",
+        "standfirst": "Kjo faqe nuk vendos cookie dhe nuk gjurmon askënd. Mbajmë vetëm "
+                      "atë që na dërgon, dhe kjo faqe tregon ku shkon.",
+        "blocks": [
+            ("h2", "Kush është përgjegjës"),
+            ("p", "{brand}, studio për faqe interneti dhe kërkim me seli në Durrës, "
+                  "Shqipëri, vendos si përdoren të dhënat e përshkruara këtu. Për çdo "
+                  "gjë që lidhet me të dhënat e tua, shkruaj te {email_delete} ose në <a "
+                  "href=\"{wa_href}\">WhatsApp</a>."),
+
+            ("h2", "Çfarë mbledhim"),
+            ("ul", ["<strong>Formulari i auditimit:</strong> adresa e faqes tënde, "
+                    "emri i biznesit, zanati dhe qyteti, emri yt, email-i ose numri i "
+                    "WhatsApp-it, dhe faqja e parë që hape në këtë sit.",
+                    "<strong>Mesazhet</strong> që na dërgon me email ose në WhatsApp, "
+                    "me çfarëdo që shkruan në to.",
+                    "<strong>Regjistrat e serverit:</strong> si në çdo faqe interneti, "
+                    "hostimi dhe rrjeti ynë shohin adresën IP dhe shfletuesin tënd kur "
+                    "ngarkohet një faqe, për ta dërguar dhe për ta mbajtur të "
+                    "sigurt."]),
+            ("p", "Asgjë tjetër. Nuk ka cookie, statistika apo piksela reklamash, dhe "
+                  "shkronjat e skriptet ngarkohen nga vetë kjo faqe. Faqja e parë që "
+                  "hape qëndron në skedën e shfletuesit derisa ta mbyllësh, dhe na vjen "
+                  "vetëm nëse e dërgon formularin."),
+
+            ("h2", "Pse i përdorim"),
+            ("ul", ["<strong>Për të bërë auditimin që kërkove dhe për të të "
+                    "përgjigjur.</strong> Është një hap që e kërkove ti para çdo "
+                    "marrëveshjeje, dhe kjo është baza ligjore.",
+                    "<strong>Për ta mbajtur faqen në punë dhe të sigurt.</strong> Ky "
+                    "është interesi ynë i ligjshëm, dhe i vetmi përdorim i regjistrave "
+                    "të serverit.",
+                    "<strong>Për të bërë punën,</strong> nëse pastaj na e beson."]),
+            ("p", "Nuk i shesim të dhënat e tua, nuk i shtojmë në lista postare dhe nuk "
+                  "i përdorim për reklama."),
+
+            ("h2", "Kush tjetër i përpunon"),
+            ("ul", ["<strong>Web3Forms</strong> (Indi) e merr formularin dhe na e "
+                    "dërgon me email. Marrëveshja e saj për përpunimin e të dhënave i "
+                    "lejon të mbajë një kopje deri në 3 vjet.",
+                    "<strong>Cloudflare</strong> (Shtetet e Bashkuara) drejton domenin "
+                    "dhe email-in tonë, i mban kërkesat për auditim në radhë derisa t'i "
+                    "nisim, dhe shërben lidhjen te auditimi i përfunduar.",
+                    "<strong>GitHub</strong> (Shtetet e Bashkuara) e hoston këtë faqe.",
+                    "<strong>Google dhe Groq</strong> (Shtetet e Bashkuara) drejtojnë "
+                    "modelet e AI që na ndihmojnë të analizojmë faqen tënde. Marrin "
+                    "faqet e saj publike dhe emrin, zanatin e qytetin e biznesit, kurrë "
+                    "emrin, email-in apo numrin tënd.",
+                    "<strong>WhatsApp</strong> e bart bisedën nëse na shkruan atje, "
+                    "sipas kushteve të veta.",
+                    "<strong>Ofruesi ynë i email-it</strong> ruan mesazhet që "
+                    "shkëmbejmë."]),
+            ("p", "Disa prej tyre janë jashtë BE-së dhe Shqipërisë. Secili i përpunon "
+                  "të dhënat e tua sipas kushteve të veta për përpunimin, dhe nëse na "
+                  "pyet, të dërgojmë garancitë që vlejnë për secilin."),
+
+            ("h2", "Sa kohë i mbajmë"),
+            ("ul", ["<strong>Një kërkesë për auditim dhe auditimi i saj:</strong> deri "
+                    "në 12 muaj nëse nuk vijon asnjë punë. Pastaj fshihen të dyja dhe "
+                    "lidhja te auditimi nuk punon më.",
+                    "<strong>Puna që bëjmë bashkë:</strong> sa të zgjasë, dhe më pas "
+                    "vetëm ajo që ligji na detyron të mbajmë.",
+                    "<strong>Mesazhet:</strong> fshihen bashkë me kërkesën ku bëjnë "
+                    "pjesë, përveç nëse u bënë pjesë e një pune që bëmë bashkë.",
+                    "<strong>Regjistrat e serverit:</strong> i mbajnë hostimi dhe rrjeti "
+                    "ynë për periudhat e tyre të shkurtra të sigurisë."]),
+
+            ("h2", "Të drejtat e tua"),
+            ("p", "Mund të kërkosh të shohësh çfarë mbajmë për ty, ta korrigjosh, ta "
+                  "fshish, të kufizosh ose të kundërshtosh përdorimin, dhe të marrësh "
+                  "një kopje që ta çosh gjetiu. Shkruaj te {email_delete}. Përgjigjemi "
+                  "brenda një muaji, dhe një rresht yti mjafton për të fshirë "
+                  "gjithçka."),
+            ("p", "Nëse mendon se kemi gabuar diçka, mund të ankohesh te autoriteti për "
+                  "mbrojtjen e të dhënave ku jeton ose punon: në Shqipëri te <a "
+                  "href=\"https://idp.al/\" target=\"_blank\" rel=\"noopener\">Komisioneri "
+                  "për të Drejtën e Informimit dhe Mbrojtjen e të Dhënave Personale</a>, "
+                  "në Itali te <a href=\"https://www.garanteprivacy.it/\" "
+                  "target=\"_blank\" rel=\"noopener\">Garante per la protezione dei dati "
+                  "personali</a>."),
+
+            ("h2", "Fëmijët"),
+            ("p", "Kjo faqe dhe auditimet e saj janë për biznese. Nuk mbledhim me "
+                  "dijeni të dhëna për askënd nën 16 vjeç."),
+
+            ("h2", "Ndryshimet në këtë njoftim"),
+            ("p", "Kur ndryshon ajo që bëjmë me të dhënat e tua, ndryshon së pari kjo "
+                  "faqe, dhe data në fund lëviz bashkë me të."),
+        ],
+        "aside": ("Detaje", [
+            ("Kontakt", [
+                ("p", "{brand}, Durrës, Shqipëri<br>" + NL +
+                      "{email}<br>" + NL +
+                      "<a href=\"{wa_href}\">WhatsApp</a>"),
+            ]),
+            ("Shih edhe", [
+                ("links", [("/terms/", "Kushtet e përdorimit dhe të punës"), ("/start/", "Kontakt")]),
+            ]),
+        ]),
+        "cta": "Diçka nuk është e qartë?",
+        "cta_note": "Na pyet. E njëjta adresë u përgjigjet pyetjeve për të dhënat e tua "
+                    "dhe për faqen tënde.",
+    },
+    # ---------------------------------------------------------------- TERMS --
+    {
+        "url": "/terms/",
+     "src": "960da7ff",
+        "nav": "Kushtet",
+        "title": "Kushtet e përdorimit dhe të punës",
+        "description": "Kushtet për përdorimin e kësaj faqeje dhe për punën me ne: për "
+                       "kë punojmë, çfarë është auditimi falas, si bihet dakord për një "
+                       "projekt dhe kujt i përket rezultati.",
+        "og_desc": "Për kë punojmë, çfarë është auditimi dhe kujt i përket rezultati.",
+        "h1": "Kushtet me të cilat punojmë.",
+        "standfirst": "Të shkurtra me qëllim. Çdo gjë që nuk mbulohet këtu shkon në "
+                      "planin e shkruar të projektit tënd, dhe ai plan është marrëveshja.",
+        "blocks": [
+            ("h2", "Kush e drejton këtë faqe"),
+            ("p", "{brand}, studio për faqe interneti dhe kërkim me seli në Durrës, "
+                  "Shqipëri, që e gjen te {email} dhe në <a "
+                  "href=\"{wa_href}\">WhatsApp</a>. Të njëjtat kontakte u përgjigjen të "
+                  "gjitha pyetjeve për këto kushte."),
+
+            ("h2", "Për kë punojmë"),
+            ("p", "Për biznese dhe profesionistë, për punën e tyre. Shërbimet tona u "
+                  "ofrohen vetëm bizneseve, jo konsumatorëve."),
+
+            ("h2", "Auditimi falas"),
+            ("p", "Auditimi është mendimi ynë për faqen tënde dhe si gjendet ajo, "
+                  "bazuar në atë që është publike ditën kur e bëjmë. Është falas, nuk "
+                  "të detyron për asgjë dhe nuk premton pozicione, vizita apo shitje. "
+                  "Mund ta refuzojmë një kërkesë, për shembull për një faqe që nuk "
+                  "është biznes."),
+
+            ("h2", "Si bihet dakord për një projekt"),
+            ("p", "Para se të nisë çdo punë, merr një plan të shkruar me çmimin, çfarë "
+                  "përfshin, raundet e ndryshimeve dhe datat. Puna nis kur e pranon me "
+                  "shkrim, dhe nëse plani e këto kushte nuk përputhen, vlen plani."),
+            ("p", "Shifrat në <a href=\"/prices/\">faqen e çmimeve</a> janë çmime "
+                  "fillestare. Vlen çmimi i shkruar në planin tënd."),
+
+            ("h2", "Ndryshimet dhe puna shtesë"),
+            ("p", "Raundet e ndryshimeve në plan janë të përfshira. Çdo gjë përtej "
+                  "tyre, ose e kërkuar pas dorëzimit, të ofertohet më parë dhe bëhet "
+                  "vetëm kur bie dakord, me tarifën për orë në faqen e çmimeve."),
+
+            ("h2", "Kujt i përket çfarë"),
+            ("ul", ["<strong>Yti:</strong> domeni, përmbajtja dhe kodi i shkruar për "
+                    "projektin tënd, nga dita e dorëzimit.",
+                    "<strong>Yni:</strong> mjetet dhe pjesët që kishim para projektit "
+                    "tënd ose që përdorim në shumë projekte. Ti ruan të drejtën e "
+                    "përhershme t'i përdorësh në atë që ndërtuam për ty.",
+                    "<strong>Të palëve të treta:</strong> shkronjat, libraritë dhe "
+                    "shërbimet mbeten nën licencat e tyre, që i zgjedhim që ti të "
+                    "vazhdosh t'i përdorësh.",
+                    "<strong>Portofoli ynë:</strong> mund ta tregojmë punën e përfunduar "
+                    "në këtë faqe. Na thuaj dhe e heqim tëndën."]),
+
+            ("h2", "SEO mujore"),
+            ("p", "SEO mujore ndalet në fund të çdo muaji, nëse na thua para se të nisë "
+                  "muaji tjetër. Një kontratë vjetore zgjat gjithë vitin, prandaj kushton "
+                  "më pak."),
+
+            ("h2", "Çfarë nuk mund të premtojmë"),
+            ("p", "Google, Meta dhe asistentët e AI drejtohen nga kompani të tjera dhe "
+                  "ndryshojnë pa njoftim. Premtojmë punën e planit, të bërë me kujdes, jo "
+                  "një pozicion në rezultatet e tyre. Përgjegjësia jonë për një projekt "
+                  "kufizohet te shuma e paguar për të, përveç kur ligji nuk e lejon këtë "
+                  "kufi."),
+
+            ("h2", "Ajo që na dërgon"),
+            ("p", "Konfirmon se tekstet, fotot dhe logot që na jep ke të drejtë t'i "
+                  "përdorësh, dhe se faktet për biznesin tënd janë të vërteta. I "
+                  "kontrollojmë pretendimet para se t'i publikojmë, dhe mund të "
+                  "refuzojmë një që nuk e mbështesim dot."),
+
+            ("h2", "Përdorimi i kësaj faqeje"),
+            ("p", "Tekstet dhe figurat në këtë faqe janë tonat, përveç kur përmendet një "
+                  "burim. Citimi i një pjese të shkurtër me lidhje kthimi është i "
+                  "mirëpritur. Artikujt janë informacion i përgjithshëm, me datën kur u "
+                  "shkruan, dhe jo këshillë ligjore, tatimore apo financiare."),
+
+            ("h2", "Ligji dhe mosmarrëveshjet"),
+            ("p", "Këto kushte ndjekin ligjin shqiptar. Nëse diçka shkon keq, përpiqemi "
+                  "ta zgjidhim fillimisht duke folur, dhe nëse kjo nuk mjafton, vendos "
+                  "gjykata e Durrësit."),
+        ],
+        "aside": ("Detaje", [
+            ("Kontakt", [
+                ("p", "{brand}, Durrës, Shqipëri<br>" + NL +
+                      "{email}<br>" + NL +
+                      "<a href=\"{wa_href}\">WhatsApp</a>"),
+            ]),
+            ("Shih edhe", [
+                ("links", [("/privacy/", "Njoftimi për privatësinë"), ("/prices/", "Të gjitha çmimet")]),
+            ]),
+        ]),
+        "cta": "I do këto kushte me shifrat e tua?",
+        "cta_note": "Çdo plan që dërgojmë i përsërit me çmimin dhe datat e projektit "
+                    "tënd. Fillon me auditimin falas ose me një mesazh.",
     },
 ]

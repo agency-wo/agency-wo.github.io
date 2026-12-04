@@ -506,6 +506,54 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://minarankstudio.com/glossary/seo/"/>
   </url>
   <url>
+    <loc>https://minarankstudio.com/privacy/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://minarankstudio.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://minarankstudio.com/it/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://minarankstudio.com/sq/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://minarankstudio.com/privacy/"/>
+  </url>
+  <url>
+    <loc>https://minarankstudio.com/it/privacy/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://minarankstudio.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://minarankstudio.com/it/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://minarankstudio.com/sq/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://minarankstudio.com/privacy/"/>
+  </url>
+  <url>
+    <loc>https://minarankstudio.com/sq/privacy/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://minarankstudio.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://minarankstudio.com/it/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://minarankstudio.com/sq/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://minarankstudio.com/privacy/"/>
+  </url>
+  <url>
+    <loc>https://minarankstudio.com/terms/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://minarankstudio.com/terms/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://minarankstudio.com/it/terms/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://minarankstudio.com/sq/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://minarankstudio.com/terms/"/>
+  </url>
+  <url>
+    <loc>https://minarankstudio.com/it/terms/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://minarankstudio.com/terms/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://minarankstudio.com/it/terms/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://minarankstudio.com/sq/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://minarankstudio.com/terms/"/>
+  </url>
+  <url>
+    <loc>https://minarankstudio.com/sq/terms/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://minarankstudio.com/terms/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://minarankstudio.com/it/terms/"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://minarankstudio.com/sq/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://minarankstudio.com/terms/"/>
+  </url>
+  <url>
     <loc>https://minarankstudio.com/work/census-properties/</loc>
     <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://minarankstudio.com/work/census-properties/"/>
