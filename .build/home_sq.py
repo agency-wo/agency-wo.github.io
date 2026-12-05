@@ -125,7 +125,7 @@ TRADES = [
 ]
 
 PAGE = {
-    "src": "4648897c",
+    "src": "8e1dc6a1",
 
     # 43 characters against the 52 the title budget leaves once gen_home.py has
     # put "minarank studio ·" in front of it. Follows the English (2026-11-22:
@@ -134,9 +134,9 @@ PAGE = {
     # the Albanian queries in Search Console's top 10, and Tirana stays.
     "title": "faqe interneti dhe SEO në Durrës dhe Tiranë",
     "description": "Pikërisht tani, dikush pranë teje kërkon atë që "
-                   "shet. Sigurohemi që të të gjejnë në Google, "
+                   "shet ose shërbimin që ofron. Sigurohemi që të të gjejnë në Google, "
                    "në hartë dhe në ChatGPT. Durrës, Shqipëri.",
-    "og_desc": "Pikërisht tani, dikush pranë teje po kërkon atë që shet.",
+    "og_desc": "Pikërisht tani, dikush pranë teje po kërkon atë që shet ose shërbimin që ofron.",
     # The language list leads with Albanian, which is the decision chrome_sq.py
     # already made for FOOT_META: the reader of this page gets his answer in
     # the first word instead of the third.
@@ -155,8 +155,9 @@ PAGE = {
     # you offer" because it was flattery the reader could disprove, and this
     # carried the same claim. "atë që shet" is the phrase SERVICES row 1
     # already uses.
-    "hero_claim": "Pikërisht tani, dikush pranë teje po kërkon atë që shet.",
-    "hero_say": "Ne sigurohemi që të të gjejnë në Google.",
+    # "ose shërbimin që ofron" and "dhe në kërkimin me AI" follow the English, 2026-12-05.
+    "hero_claim": "Pikërisht tani, dikush pranë teje po kërkon atë që shet ose shërbimin që ofron.",
+    "hero_say": "Ne sigurohemi që të të gjejnë në Google dhe në kërkimin me AI.",
     "hero_sub": "Faqe interneti, kërkim në Google dhe harta, kërkim me AI, Meta" + NL +
                 "ads dhe softuer me porosi, për biznese në Shqipëri dhe Itali." + NL +
                 "Punojmë në shqip, anglisht dhe italisht.",

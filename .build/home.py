@@ -117,10 +117,10 @@ PAGE = {
     # takes the words Google already ranks it for, after the brand, and no other
     # title opens with them.
     "title": "web designer in Durres, SEO and AI search",
-    "description": "Right now, somebody nearby is searching for what you sell. "
-                   "We make sure they find you on Google, on the map, and in what "
-                   "ChatGPT says. Durres, Albania.",
-    "og_desc": "Right now, somebody nearby is searching for what you sell.",
+    "description": "Right now, somebody nearby is searching for what you sell or the "
+                   "service you offer. We make sure they find you on Google, on the map "
+                   "and in ChatGPT. Durres, Albania.",
+    "og_desc": "Right now, somebody nearby is searching for what you sell or the service you offer.",
     "org_desc": "Digital presence for small businesses: search, AI search, websites, "
                 "ads, custom software, logos and catalogues. English, Italian and "
                 "Albanian.",
@@ -135,8 +135,12 @@ PAGE = {
     # place to put a claim that cannot be defended. "what you sell" is true of
     # every reader, and the next line already supplies the argument: they are
     # searching, and we make sure they find you.
-    "hero_claim": "Right now, somebody nearby is searching for what you sell.",
-    "hero_say": "We make sure they find you on Google.",
+    # "or the service you offer" added 2026-12-05 (the user): a garage, a dentist or
+    # an accountant sells a service, and "what you sell" read as shops only.
+    "hero_claim": "Right now, somebody nearby is searching for what you sell or the service you offer.",
+    # "and in AI search" added 2026-12-05 (the user: "google and AI engines, not only
+    # google"); "AI search" is the name the services row already gives it.
+    "hero_say": "We make sure they find you on Google and in AI search.",
     # Named all five services, the buyers and the market on 2026-11-19 (the
     # conversion research): until then the first screen said only "find you on
     # Google", so a visitor who came for a website, an app or Meta ads met those

@@ -126,7 +126,7 @@ TRADES = [
 ]
 
 PAGE = {
-    "src": "4648897c",
+    "src": "8e1dc6a1",
 
     # 43 characters against the 52 the title budget leaves once gen_home.py has
     # put "minarank studio ·" in front of it. Follows the English (2026-11-22:
@@ -134,9 +134,9 @@ PAGE = {
     # an Italian buyer searches for Italy, not for Durazzo.
     "title": "web designer, SEO e ricerca AI per l'Italia",
     "description": "Proprio adesso qualcuno qui vicino cerca quello che "
-                   "vendi. Facciamo in modo che ti trovino su Google, sulla mappa "
-                   "e su ChatGPT. Durazzo, Albania.",
-    "og_desc": "Proprio adesso qualcuno qui vicino sta cercando quello che vendi.",
+                   "vendi o il servizio che offri. Facciamo in modo che ti trovino su "
+                   "Google, sulla mappa e su ChatGPT. Durazzo, Albania.",
+    "og_desc": "Proprio adesso qualcuno qui vicino sta cercando quello che vendi o il servizio che offri.",
     # The language list leads with Italian, which is the decision chrome_it.py
     # already made for FOOT_META: the reader of this page gets his answer in
     # the first word instead of the third.
@@ -157,8 +157,9 @@ PAGE = {
     # you offer" because it was flattery the reader could disprove, and the
     # Italian carried the same claim, so it goes for the same reason. "quello
     # che vendi" is the phrase SERVICES row 1 already uses.
-    "hero_claim": "Proprio adesso qualcuno qui vicino sta cercando quello che vendi.",
-    "hero_say": "Facciamo in modo che ti trovino su Google.",
+    # "o il servizio che offri" and "e nella ricerca AI" follow the English, 2026-12-05.
+    "hero_claim": "Proprio adesso qualcuno qui vicino sta cercando quello che vendi o il servizio che offri.",
+    "hero_say": "Facciamo in modo che ti trovino su Google e nella ricerca AI.",
     "hero_sub": "Siti web, ricerca Google e mappa, ricerca AI, Meta ads e" + NL +
                 "software su misura, per attività in Albania e in Italia. Lavoriamo" + NL +
                 "in italiano, inglese e albanese.",
