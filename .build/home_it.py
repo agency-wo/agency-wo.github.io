@@ -126,7 +126,7 @@ TRADES = [
 ]
 
 PAGE = {
-    "src": "9dc004b6",
+    "src": "4648897c",
 
     # 43 characters against the 52 the title budget leaves once gen_home.py has
     # put "minarank studio ·" in front of it. Follows the English (2026-11-22:
@@ -162,12 +162,11 @@ PAGE = {
     "hero_sub": "Siti web, ricerca Google e mappa, ricerca AI, Meta ads e" + NL +
                 "software su misura, per attività in Albania e in Italia. Lavoriamo" + NL +
                 "in italiano, inglese e albanese.",
-    "hero_proof": "<a href=\"{proof_href}\">Un negozio che seguiamo</a>: {proof_calls} telefonate e" + NL +
-                  # Mirrors the English, which stopped saying "direction
-                  # requests" on 2026-10-24 and started saying what they are.
-                  # Mirrors the English, which dropped the date range on 2026-10-24.
-                  "{proof_directions} persone che hanno chiesto a Google come "
-                  "arrivare, in cinque mesi, da maggio a ottobre 2026.",
+    # The caption of the hero's call card since 2026-12-04, mirroring the English:
+    # the figures are drawn above it, so the sentence keeps the source, the months
+    # and the link.
+    "hero_proof": "La scheda Google di <a href=\"{proof_href}\">un negozio che seguiamo</a>," + NL +
+                  "da maggio a ottobre 2026.",
     # "hero_who" was here until 2026-10-24, mirroring the English that is now
     # gone: the WhatsApp control sat on top of it at 390 and 360, and it came
     # closest of anything on the page to stating team size, which rule 27 does

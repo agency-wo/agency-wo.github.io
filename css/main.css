@@ -1053,6 +1053,31 @@ button.btn:disabled:hover { background: none; color: var(--ink); }
   .gsc-mini figcaption { margin-top: 0; }
 }
 
+.call-card { margin: var(--s-5) 0 0; padding: var(--s-5); background: var(--surface);
+  border: 1px solid var(--edge); max-width: 30rem; }
+.call-figs { list-style: none; margin: 0; padding: 0; display: grid;
+  grid-template-columns: 1fr 1fr; gap: var(--s-4); }
+.call-figs li { display: grid; grid-template-columns: auto 1fr; align-items: center;
+  column-gap: var(--s-3); row-gap: 2px; }
+.call-ic { grid-row: 1 / span 2; width: 40px; height: 40px; display: grid;
+  place-items: center; border: 1.5px solid currentColor; border-radius: 50%; }
+.call-ic svg { width: 20px; height: 20px; }
+.call-calls .call-ic { color: var(--red); }
+.call-route .call-ic { color: var(--slate); }
+.call-n { font-family: var(--font-display); font-weight: 500; font-size: 2.25rem;
+  line-height: 1; color: var(--ink); }
+.call-l { font-size: var(--fs-small); color: var(--slate); line-height: 1.3; }
+.call-card figcaption { margin-top: var(--s-4); padding-top: var(--s-3);
+  border-top: 1px solid var(--edge); font-size: var(--fs-small); color: var(--slate); }
+@media (max-width: 600px) {
+  .call-card { padding: var(--s-4); }
+  .call-figs { gap: var(--s-3); }
+  .call-ic { width: 34px; height: 34px; }
+  .call-ic svg { width: 18px; height: 18px; }
+  .call-n { font-size: 1.9rem; }
+  .call-card figcaption { margin-top: var(--s-3); }
+}
+
 .hero-claim { display: block; margin-top: var(--s-8); font-weight: 500;
   font-size: clamp(1.375rem, 2.4vw, 2rem); line-height: 1.22;
   letter-spacing: -0.012em; max-width: 30ch; text-wrap: balance; }

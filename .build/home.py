@@ -151,7 +151,17 @@ PAGE = {
     # figures are tokens filled from the Iglisi record in clients.py, so they
     # cannot drift from the case page; the date is the record's "taken" date,
     # and the link is the self-check rule 23 asks for.
-    "hero_proof": "<a href=\"{proof_href}\">A shop we built for</a>: {proof_calls} calls and" + NL +
+    # Since 2026-12-04 this is the CAPTION of the hero's call card: the two figures
+    # are drawn above it from the same Iglisi record (gen_home.call_card), so the
+    # sentence no longer repeats them and keeps only what the card cannot say,
+    # whose listing, the months, and the link to the case (rule 23). The notes
+    # below are the history of the sentence it replaced:
+    #   "<a href=\"{proof_href}\">A shop we built for</a>: {proof_calls} calls and"
+    #   "{proof_directions} people asking Google how to get there, in five
+    #   months, May to October 2026."
+    "hero_proof": "The Google listing of <a href=\"{proof_href}\">a shop we built for</a>," + NL +
+                  "May to October 2026.",
+                  # History of the replaced sentence:
                   # "people asking Google how to get there" rather than
                   # "direction requests", 2026-10-24. Same number, same source,
                   # plainer words, and it says what the number is: somebody
@@ -175,8 +185,6 @@ PAGE = {
                   # The months were added on 2026-11-19: "in five months" with no
                   # dates read as current once watch.al's search traffic fell
                   # from 7 September. The length still leads; the dates follow.
-                  "{proof_directions} people asking Google how to get there, "
-                  "in five months, May to October 2026.",
     # "hero_who" was here until 2026-10-24: "The person who reads your site is
     # the person who builds the fix." Two reasons it went, and either would
     # have done. It was the only sentence on the page that said "the person"

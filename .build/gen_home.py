@@ -86,6 +86,35 @@ SIZES_SHOT_LARGE = "(min-width: 1000px) 570px, 90vw"
 # It is a function and not the constant it was because {turnaround} is stated
 # once per language now, and a dict built at import would have served the first
 # language's promise to all three.
+# The hero's proof as a card (the user, 2026-12-04, picking suggestion 2 of 5: the
+# calls and the people asking the way, drawn, rather than a sentence). The two
+# figures and their labels are the Iglisi record's profile stats in the page's
+# language, the same strings the case page prints, so the card cannot disagree
+# with it; the caption carries the date and the link to the case (rule 23).
+# A slot for a mini screenshot of the profile's own figures waits on the owner's
+# screenshot; until then the card is the figures alone, with nothing implied.
+CALL_ICONS = (
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" '
+    'stroke-linejoin="round"><path d="M6.6 3.5h2.6l1.3 4-2 1.3a12 12 0 0 0 6.7 6.7l1.3-2 '
+    '4 1.3v2.6a2 2 0 0 1-2.2 2A17.5 17.5 0 0 1 4.5 5.7a2 2 0 0 1 2.1-2.2z"/></svg>',
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" '
+    'stroke-linejoin="round" stroke-linecap="round"><path d="M12 2.8 21.2 12 12 21.2 2.8 12z"/>'
+    '<path d="M9.5 14.5v-2a1.5 1.5 0 0 1 1.5-1.5h4"/><path d="m13 8.5 2 2.5-2 2.5"/></svg>',
+)
+
+
+def call_card(lang, h):
+    pr = [c for c in i18n.load("clients", "CLIENTS", lang) if c["slug"] == "iglisi-watch"][0]["profile"]
+    figs = NL.join(
+        f'                <li class="call-{k}"><span class="call-ic" aria-hidden="true">{CALL_ICONS[i]}</span>'
+        f'<span class="call-n">{l10n.dec(n, lang)}</span><span class="call-l">{fill(label, lang)}</span></li>'
+        for i, (k, (n, label)) in enumerate(zip(("calls", "route"), pr["stats"][:2])))
+    return (f'            <figure class="hero-proof call-card">{NL}'
+            f'              <ul class="call-figs">{NL}{figs}{NL}              </ul>{NL}'
+            f'              <figcaption>{txt(14, h["hero_proof"], lang)}</figcaption>{NL}'
+            f'            </figure>')
+
+
 def tokens(lang):
     return {
         "{brand}": shell.BRAND,
@@ -490,7 +519,7 @@ def render(lang):
         <div class="hero-split">
           <div class="hero-rest">
             <p class="hero-say">{txt(14, h["hero_say"], lang)}</p>
-            <p class="hero-proof">{txt(14, h["hero_proof"], lang)}</p>
+{call_card(lang, h)}
             <p class="hero-sub">{txt(14, h["hero_sub"], lang)}</p>
             <p class="status"><span class="dot" aria-hidden="true"></span>
               {fill(i18n.load("home", "AVAILABILITY", lang), lang)}</p>
